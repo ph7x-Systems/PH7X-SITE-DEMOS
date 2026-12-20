@@ -1,0 +1,10 @@
+{
+  "name": "quote-gateway",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@opentelemetry/sdk-trace-base": "2.2.0",
+    "amqplib": "0.10.9",
+    "redis": "5.10.0"
+  }
+}

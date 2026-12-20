@@ -1,0 +1,39 @@
+{
+  "utc": "2026-12-20T19:01:06.654050+00:00",
+  "os": "Ubuntu 26.04.1 LTS",
+  "kernel": "7.0.0-48-generic",
+  "arch": "x86_64",
+  "cpus": 16,
+  "model": "AMD Ryzen 7 160 with Radeon Graphics",
+  "load_start": [
+    1.6298828125,
+    0.8203125,
+    0.7041015625
+  ],
+  "python": "3.12.16",
+  "node": "v22.23.5",
+  "sdk": "10.0.405",
+  "docker": "29.10.2",
+  "compose": "5.8.1",
+  "runtimes": [
+    "Microsoft.AspNetCore.App 10.0.16",
+    "Microsoft.NETCore.App 10.0.16"
+  ],
+  "db": "postgres (PostgreSQL) 17.12",
+  "cache": "v=7.4.12",
+  "broker": "4.4.2",
+  "sources": {
+    "measure.py": "c3955de5c1c3058d4df2371ab228d131045306af31526824c4c9b790706231e1",
+    "docker-compose.yml": "28ef8a50a74a3d388c188ede22f1b6e7954953fdd3940f425c0d286e1f791f35",
+    "requirements.txt": "4eea565420ec10ae4a1bac36d2c1fda242c4953e93b646b48aedff512d996ef7",
+    "experiments/protocol.md": "fa1d01d8bf4ea666ab86bbed904d0e4cc2dfd3cd4af96f2490134ceff71467f6",
+    "experiments/design.json": "dbb0c17cd4eac8090cd94c24fde47e798242e9a926ec003181e3683dcdbf21d8",
+    "src/Program.cs": "6139ef4f71463ded3752956118807da749795737d454889f83346a14261fe473",
+    "src/package-lock.json": "1487cf7692bfc01ea072da698285ecd7ff7a5e150634eb8163d6c8a844c762cc",
+    "src/Quotes.csproj": "dee16947220eef10a661b7d738f69887474ea3534ae367fc9eac62b2a796cc6e",
+    "src/gateway.ts": "a2e76c17aa2272709e6f6153b53208e429ba7dda88a590f61844a136fccf71f8",
+    "src/package.json": "e2dd52a36c46684905a2045ca005e53b371c8e075e5dfa66a6f1fbcde60a37e4",
+    "src/NuGet.Config": "c273d9d468d9c8049588f11a36761ddf249a06837f39b1bd1141907334fc4c1d",
+    "src/packages.lock.json": "7b1f313520d4d1f68c0374a6488b10d6236df8bbb25a55cf74c396538480e91e"
+  }
+}

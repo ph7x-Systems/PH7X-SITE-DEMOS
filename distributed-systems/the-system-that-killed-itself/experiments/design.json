@@ -1,0 +1,22 @@
+{
+  "seed": 1729, "blocks": 3,
+  "default": {"mode":"paced","rate":90,"seconds":7,"pool":4,"tries":3,"timeout":55,"cool":0,"bound":0,"cache":"","fault":true,"expire":false,"rescue":false},
+  "cases": {
+    "users2": {"mode":"closed","users":2,"tries":1,"fault":false,"seconds":3},
+    "users4": {"mode":"closed","users":4,"tries":1,"fault":false,"seconds":3},
+    "users8": {"mode":"closed","users":8,"tries":1,"fault":false,"seconds":3},
+    "users16": {"mode":"closed","users":16,"tries":1,"fault":false,"seconds":3},
+    "steady":{"fault":false},
+    "retry":{},
+    "once":{"tries":1},
+    "long":{"timeout":180},
+    "breaker":{"cool":400},
+    "bounded":{"bound":8},
+    "small":{"pool":2},
+    "large":{"pool":8},
+    "stampede":{"cache":"independent","timeout":150},
+    "shared":{"cache":"shared","timeout":150},
+    "rescue":{"rescue":true},
+    "controlled":{"bound":8,"expire":true,"tries":1}
+  }
+}

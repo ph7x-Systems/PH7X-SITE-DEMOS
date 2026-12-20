@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="537" viewBox="0 0 460 537" role="img"><title>Services</title><desc>{&quot;cases&quot;: [[&quot;follow&quot;, &quot;retry&quot;]], &quot;conditions&quot;: &quot;Shared host. SQL delay 25 ms, 100 ms in [2,3) s for pulse cases. Times relative to reset.&quot;, &quot;configurations&quot;: [{&quot;bound&quot;: 0, &quot;cache&quot;: &quot;&quot;, &quot;cool&quot;: 0, &quot;expire&quot;: false, &quot;fault&quot;: true, &quot;mode&quot;: &quot;paced&quot;, &quot;pool&quot;: 4, &quot;rate&quot;: 90, &quot;rescue&quot;: false, &quot;seconds&quot;: 7, &quot;timeout&quot;: 120, &quot;tries&quot;: 3}], &quot;inputs&quot;: [&quot;results/follow/1-retry.json&quot;, &quot;results/follow/2-retry.json&quot;, &quot;results/follow/3-retry.json&quot;], &quot;limitation&quot;: &quot;Median and range. Process RSS or container charge.&quot;, &quot;machine&quot;: {&quot;follow&quot;: {&quot;arch&quot;: &quot;x86_64&quot;, &quot;broker&quot;: &quot;4.4.2&quot;, &quot;cache&quot;: &quot;v=7.4.12&quot;, &quot;compose&quot;: &quot;5.8.1&quot;, &quot;cpus&quot;: 16, &quot;db&quot;: &quot;postgres (PostgreSQL) 17.12&quot;, &quot;docker&quot;: &quot;29.10.2&quot;, &quot;kernel&quot;: &quot;7.0.0-48-generic&quot;, &quot;load_start&quot;: [1.86767578125, 1.4345703125, 1.04052734375], &quot;model&quot;: &quot;AMD Ryzen 7 160 with Radeon Graphics&quot;, &quot;node&quot;: &quot;v22.23.5&quot;, &quot;os&quot;: &quot;Ubuntu 26.04.1 LTS&quot;, &quot;python&quot;: &quot;3.12.16&quot;, &quot;runtimes&quot;: [&quot;Microsoft.AspNetCore.App 10.0.16&quot;, &quot;Microsoft.NETCore.App 10.0.16&quot;], &quot;sdk&quot;: &quot;10.0.405&quot;, &quot;sources&quot;: {&quot;docker-compose.yml&quot;: &quot;28ef8a50a74a3d388c188ede22f1b6e7954953fdd3940f425c0d286e1f791f35&quot;, &quot;experiments/design.json&quot;: &quot;dbb0c17cd4eac8090cd94c24fde47e798242e9a926ec003181e3683dcdbf21d8&quot;, &quot;experiments/protocol.md&quot;: &quot;fa1d01d8bf4ea666ab86bbed904d0e4cc2dfd3cd4af96f2490134ceff71467f6&quot;, &quot;measure.py&quot;: &quot;c3955de5c1c3058d4df2371ab228d131045306af31526824c4c9b790706231e1&quot;, &quot;requirements.txt&quot;: &quot;4eea565420ec10ae4a1bac36d2c1fda242c4953e93b646b48aedff512d996ef7&quot;, &quot;src/NuGet.Config&quot;: &quot;c273d9d468d9c8049588f11a36761ddf249a06837f39b1bd1141907334fc4c1d&quot;, &quot;src/Program.cs&quot;: &quot;6139ef4f71463ded3752956118807da749795737d454889f83346a14261fe473&quot;, &quot;src/Quotes.csproj&quot;: &quot;dee16947220eef10a661b7d738f69887474ea3534ae367fc9eac62b2a796cc6e&quot;, &quot;src/gateway.ts&quot;: &quot;a2e76c17aa2272709e6f6153b53208e429ba7dda88a590f61844a136fccf71f8&quot;, &quot;src/package-lock.json&quot;: &quot;1487cf7692bfc01ea072da698285ecd7ff7a5e150634eb8163d6c8a844c762cc&quot;, &quot;src/package.json&quot;: &quot;e2dd52a36c46684905a2045ca005e53b371c8e075e5dfa66a6f1fbcde60a37e4&quot;, &quot;src/packages.lock.json&quot;: &quot;7b1f313520d4d1f68c0374a6488b10d6236df8bbb25a55cf74c396538480e91e&quot;}, &quot;utc&quot;: &quot;2026-12-20T19:08:06.246651+00:00&quot;}}, &quot;observations&quot;: 305, &quot;requests&quot;: 1890, &quot;trials&quot;: 3}</desc><style>
+svg{--paper:#fff;--ink:#17151e;--soft:#565161;--line:#d5d0dd;--violet:#6d08d1;--sea:#006c6e;--rose:#ad3658;--wash:#f6f1fd}
+@media(prefers-color-scheme:dark){
+svg{--paper:#16141e;--ink:#faf8ff;--soft:#c7c1d5;--line:#484353;--violet:#cdabff;--sea:#69e0d1;--rose:#ff9daf;--wash:#302540}}
+text{font-family:Geist,Arial,sans-serif;font-variant-numeric:tabular-nums}
+</style><rect width="100%" height="100%" fill="var(--paper)"/><text x="18" y="31" text-anchor="start" fill="var(--ink)" font-size="21" font-weight="700">06   Who stayed busy?</text>
+<text x="18" y="57" text-anchor="start" fill="var(--soft)" font-size="16" font-weight="450">Retry   /   120 ms   /   start through final drain</text>
+<text x="190" y="92" text-anchor="middle" fill="var(--soft)" font-size="16" font-weight="600">Mean cores</text>
+<text x="357" y="92" text-anchor="middle" fill="var(--soft)" font-size="16" font-weight="600">Peak MiB</text>
+<text x="16" y="135" text-anchor="start" fill="var(--ink)" font-size="16" font-weight="600">Node</text>
+<rect x="120" y="115" width="139" height="6" fill="var(--line)"/>
+<rect x="120" y="115" width="11.636747296677088" height="6" fill="var(--violet)"/>
+<text x="189" y="142" text-anchor="middle" fill="var(--violet)" font-size="17" font-weight="650">0.101</text>
+<text x="189" y="160" text-anchor="middle" fill="var(--soft)" font-size="14" font-weight="450">0.096–0.161</text>
+<rect x="287" y="115" width="139" height="6" fill="var(--line)"/>
+<rect x="287" y="115" width="107.81814166492317" height="6" fill="var(--sea)"/>
+<text x="356" y="142" text-anchor="middle" fill="var(--sea)" font-size="17" font-weight="650">130.3</text>
+<text x="356" y="160" text-anchor="middle" fill="var(--soft)" font-size="14" font-weight="450">126.7–130.7</text>
+<text x="16" y="191" text-anchor="start" fill="var(--ink)" font-size="16" font-weight="600">ASP.NET</text>
+<rect x="120" y="171" width="139" height="6" fill="var(--line)"/>
+<rect x="120" y="171" width="17.015075879174912" height="6" fill="var(--violet)"/>
+<text x="189" y="198" text-anchor="middle" fill="var(--violet)" font-size="17" font-weight="650">0.147</text>
+<text x="189" y="216" text-anchor="middle" fill="var(--soft)" font-size="14" font-weight="450">0.139–0.166</text>
+<rect x="287" y="171" width="139" height="6" fill="var(--line)"/>
+<rect x="287" y="171" width="84.71125369040146" height="6" fill="var(--sea)"/>
+<text x="356" y="198" text-anchor="middle" fill="var(--sea)" font-size="17" font-weight="650">102.4</text>
+<text x="356" y="216" text-anchor="middle" fill="var(--soft)" font-size="14" font-weight="450">101.7–102.7</text>
+<text x="16" y="247" text-anchor="start" fill="var(--ink)" font-size="16" font-weight="600">Postgres</text>
+<rect x="120" y="227" width="139" height="6" fill="var(--line)"/>
+<rect x="120" y="227" width="11.64812001693426" height="6" fill="var(--violet)"/>
+<text x="189" y="254" text-anchor="middle" fill="var(--violet)" font-size="17" font-weight="650">0.101</text>
+<text x="189" y="272" text-anchor="middle" fill="var(--soft)" font-size="14" font-weight="450">0.092–0.106</text>
+<rect x="287" y="227" width="139" height="6" fill="var(--line)"/>
+<rect x="287" y="227" width="77.78661924355487" height="6" fill="var(--sea)"/>
+<text x="356" y="254" text-anchor="middle" fill="var(--sea)" font-size="17" font-weight="650">94.0</text>
+<text x="356" y="272" text-anchor="middle" fill="var(--soft)" font-size="14" font-weight="450">93.8–95.0</text>
+<text x="16" y="303" text-anchor="start" fill="var(--ink)" font-size="16" font-weight="600">RabbitMQ</text>
+<rect x="120" y="283" width="139" height="6" fill="var(--line)"/>
+<rect x="120" y="283" width="91.52014252726846" height="6" fill="var(--violet)"/>
+<text x="189" y="310" text-anchor="middle" fill="var(--violet)" font-size="17" font-weight="650">0.791</text>
+<text x="189" y="328" text-anchor="middle" fill="var(--soft)" font-size="14" font-weight="450">0.691–1.201</text>
+<rect x="287" y="283" width="139" height="6" fill="var(--line)"/>
+<rect x="287" y="283" width="138.60255247925238" height="6" fill="var(--sea)"/>
+<text x="356" y="310" text-anchor="middle" fill="var(--sea)" font-size="17" font-weight="650">167.6</text>
+<text x="356" y="328" text-anchor="middle" fill="var(--soft)" font-size="14" font-weight="450">165.3–168.0</text>
+<text x="16" y="359" text-anchor="start" fill="var(--ink)" font-size="16" font-weight="600">Redis</text>
+<rect x="120" y="339" width="139" height="6" fill="var(--line)"/>
+<rect x="120" y="339" width="0.6156914985658677" height="6" fill="var(--violet)"/>
+<text x="189" y="366" text-anchor="middle" fill="var(--violet)" font-size="17" font-weight="650">0.005</text>
+<text x="189" y="384" text-anchor="middle" fill="var(--soft)" font-size="14" font-weight="450">0.005–0.007</text>
+<rect x="287" y="339" width="139" height="6" fill="var(--line)"/>
+<rect x="287" y="339" width="3.8096798939953973" height="6" fill="var(--sea)"/>
+<text x="356" y="366" text-anchor="middle" fill="var(--sea)" font-size="17" font-weight="650">4.6</text>
+<text x="356" y="384" text-anchor="middle" fill="var(--soft)" font-size="14" font-weight="450">4.4–4.6</text>
+<text x="16" y="415" text-anchor="start" fill="var(--ink)" font-size="16" font-weight="600">Python</text>
+<rect x="120" y="395" width="139" height="6" fill="var(--line)"/>
+<rect x="120" y="395" width="5.57390416731592" height="6" fill="var(--violet)"/>
+<text x="189" y="422" text-anchor="middle" fill="var(--violet)" font-size="17" font-weight="650">0.048</text>
+<text x="189" y="440" text-anchor="middle" fill="var(--soft)" font-size="14" font-weight="450">0.046–0.050</text>
+<rect x="287" y="395" width="139" height="6" fill="var(--line)"/>
+<rect x="287" y="395" width="29.436966780575123" height="6" fill="var(--sea)"/>
+<text x="356" y="422" text-anchor="middle" fill="var(--sea)" font-size="17" font-weight="650">35.6</text>
+<text x="356" y="440" text-anchor="middle" fill="var(--soft)" font-size="14" font-weight="450">34.6–36.0</text>
+<line x1="18" y1="453" x2="442" y2="453" stroke="var(--line)" stroke-width="1"/>
+<text x="18" y="476" text-anchor="start" fill="var(--soft)" font-size="15" font-weight="450">Median and range. Process RSS or container charge.</text>
+<text x="18" y="499" text-anchor="start" fill="var(--soft)" font-size="15" font-weight="450">3 runs  /  1,890 requests  /  results/follow</text>
+<text x="18" y="521" text-anchor="start" fill="var(--soft)" font-size="15" font-weight="450">AMD Ryzen 7 160   ·   .NET 10.0.16   ·   Node v22.23.5</text></svg>
