@@ -1,0 +1,700 @@
+{
+  "captured_at_utc": "2026-12-20T15:31:06.006301+00:00",
+  "cpu": "AMD Ryzen 7 160 with Radeon Graphics",
+  "source_sha256": {
+    "node/benchmark.mjs": "d913026ecf0501886d99a6a50d392750c08448eac88de0b1c5a73c72b851c944",
+    "csharp/SwitchVsIf.csproj": "6a06403d3b3842ebedb8b2a9c666eb7ed3a8766e3e0440fb5623091ee7825c41",
+    "csharp/Program.cs": "5359814c3d8577d78ea6b9cabebcfa5a196407e232b4dbdd8940f01341751b8b"
+  },
+  "method": "Nine timed rounds per process; medians of nine, then medians of three fresh processes.",
+  "node": {
+    "summary": [
+      {
+        "workload": "number, mixed",
+        "if_ns_per_lookup": 9.02,
+        "switch_ns_per_lookup": 9.72
+      },
+      {
+        "workload": "number, hot first case",
+        "if_ns_per_lookup": 5.27,
+        "switch_ns_per_lookup": 7.05
+      },
+      {
+        "workload": "number, hot last case",
+        "if_ns_per_lookup": 5.7,
+        "switch_ns_per_lookup": 6.83
+      },
+      {
+        "workload": "string, mixed",
+        "if_ns_per_lookup": 9.49,
+        "switch_ns_per_lookup": 9.5
+      },
+      {
+        "workload": "string, hot first case",
+        "if_ns_per_lookup": 5.52,
+        "switch_ns_per_lookup": 5.52
+      },
+      {
+        "workload": "string, hot last case",
+        "if_ns_per_lookup": 6.36,
+        "switch_ns_per_lookup": 6.39
+      }
+    ],
+    "runs": [
+      {
+        "node": "v22.23.5",
+        "v8": "12.4.254.21-node.57",
+        "platform": "linux",
+        "arch": "x64",
+        "cpu": "AMD Ryzen 7 160 with Radeon Graphics",
+        "operations_per_trial": 4194304,
+        "warmups": 3,
+        "rounds": 9,
+        "input_size": 65536,
+        "consumed": 2662342656,
+        "results": [
+          {
+            "workload": "number, mixed",
+            "if_ns_per_lookup": 9.09,
+            "switch_ns_per_lookup": 9.79,
+            "switch_vs_if": 0.93,
+            "if_range": [
+              8.97,
+              9.36
+            ],
+            "switch_range": [
+              9.6,
+              9.84
+            ],
+            "checksum": 17780224
+          },
+          {
+            "workload": "number, hot first case",
+            "if_ns_per_lookup": 5.23,
+            "switch_ns_per_lookup": 7,
+            "switch_vs_if": 0.75,
+            "if_range": [
+              5.2,
+              5.29
+            ],
+            "switch_range": [
+              6.96,
+              7.02
+            ],
+            "checksum": 5999808
+          },
+          {
+            "workload": "number, hot last case",
+            "if_ns_per_lookup": 5.73,
+            "switch_ns_per_lookup": 6.83,
+            "switch_vs_if": 0.84,
+            "if_range": [
+              5.7,
+              5.75
+            ],
+            "switch_range": [
+              6.81,
+              6.84
+            ],
+            "checksum": 31685440
+          },
+          {
+            "workload": "string, mixed",
+            "if_ns_per_lookup": 9.38,
+            "switch_ns_per_lookup": 9.41,
+            "switch_vs_if": 1,
+            "if_range": [
+              9.36,
+              9.45
+            ],
+            "switch_range": [
+              9.3,
+              9.47
+            ],
+            "checksum": 17780224
+          },
+          {
+            "workload": "string, hot first case",
+            "if_ns_per_lookup": 5.46,
+            "switch_ns_per_lookup": 5.52,
+            "switch_vs_if": 0.99,
+            "if_range": [
+              5.41,
+              5.55
+            ],
+            "switch_range": [
+              5.48,
+              5.56
+            ],
+            "checksum": 5999808
+          },
+          {
+            "workload": "string, hot last case",
+            "if_ns_per_lookup": 6.36,
+            "switch_ns_per_lookup": 6.35,
+            "switch_vs_if": 1,
+            "if_range": [
+              5.69,
+              6.66
+            ],
+            "switch_range": [
+              5.88,
+              6.44
+            ],
+            "checksum": 31685440
+          }
+        ]
+      },
+      {
+        "node": "v22.23.5",
+        "v8": "12.4.254.21-node.57",
+        "platform": "linux",
+        "arch": "x64",
+        "cpu": "AMD Ryzen 7 160 with Radeon Graphics",
+        "operations_per_trial": 4194304,
+        "warmups": 3,
+        "rounds": 9,
+        "input_size": 65536,
+        "consumed": 2662342656,
+        "results": [
+          {
+            "workload": "number, mixed",
+            "if_ns_per_lookup": 9.01,
+            "switch_ns_per_lookup": 9.71,
+            "switch_vs_if": 0.93,
+            "if_range": [
+              8.97,
+              9.02
+            ],
+            "switch_range": [
+              9.67,
+              9.76
+            ],
+            "checksum": 17780224
+          },
+          {
+            "workload": "number, hot first case",
+            "if_ns_per_lookup": 5.28,
+            "switch_ns_per_lookup": 7.05,
+            "switch_vs_if": 0.75,
+            "if_range": [
+              5.26,
+              5.73
+            ],
+            "switch_range": [
+              6.98,
+              7.09
+            ],
+            "checksum": 5999808
+          },
+          {
+            "workload": "number, hot last case",
+            "if_ns_per_lookup": 5.67,
+            "switch_ns_per_lookup": 6.81,
+            "switch_vs_if": 0.83,
+            "if_range": [
+              5.65,
+              5.74
+            ],
+            "switch_range": [
+              6.46,
+              6.9
+            ],
+            "checksum": 31685440
+          },
+          {
+            "workload": "string, mixed",
+            "if_ns_per_lookup": 9.57,
+            "switch_ns_per_lookup": 9.54,
+            "switch_vs_if": 1,
+            "if_range": [
+              9.48,
+              9.6
+            ],
+            "switch_range": [
+              9.45,
+              9.81
+            ],
+            "checksum": 17780224
+          },
+          {
+            "workload": "string, hot first case",
+            "if_ns_per_lookup": 5.52,
+            "switch_ns_per_lookup": 5.52,
+            "switch_vs_if": 1,
+            "if_range": [
+              5.49,
+              6.31
+            ],
+            "switch_range": [
+              5.48,
+              6.22
+            ],
+            "checksum": 5999808
+          },
+          {
+            "workload": "string, hot last case",
+            "if_ns_per_lookup": 6.36,
+            "switch_ns_per_lookup": 6.39,
+            "switch_vs_if": 1,
+            "if_range": [
+              5.68,
+              6.62
+            ],
+            "switch_range": [
+              5.66,
+              6.46
+            ],
+            "checksum": 31685440
+          }
+        ]
+      },
+      {
+        "node": "v22.23.5",
+        "v8": "12.4.254.21-node.57",
+        "platform": "linux",
+        "arch": "x64",
+        "cpu": "AMD Ryzen 7 160 with Radeon Graphics",
+        "operations_per_trial": 4194304,
+        "warmups": 3,
+        "rounds": 9,
+        "input_size": 65536,
+        "consumed": 2662342656,
+        "results": [
+          {
+            "workload": "number, mixed",
+            "if_ns_per_lookup": 9.02,
+            "switch_ns_per_lookup": 9.72,
+            "switch_vs_if": 0.93,
+            "if_range": [
+              9,
+              9.09
+            ],
+            "switch_range": [
+              9.27,
+              9.8
+            ],
+            "checksum": 17780224
+          },
+          {
+            "workload": "number, hot first case",
+            "if_ns_per_lookup": 5.27,
+            "switch_ns_per_lookup": 7.05,
+            "switch_vs_if": 0.75,
+            "if_range": [
+              5.22,
+              5.3
+            ],
+            "switch_range": [
+              7.04,
+              7.22
+            ],
+            "checksum": 5999808
+          },
+          {
+            "workload": "number, hot last case",
+            "if_ns_per_lookup": 5.7,
+            "switch_ns_per_lookup": 6.9,
+            "switch_vs_if": 0.83,
+            "if_range": [
+              5.68,
+              5.75
+            ],
+            "switch_range": [
+              6.84,
+              6.96
+            ],
+            "checksum": 31685440
+          },
+          {
+            "workload": "string, mixed",
+            "if_ns_per_lookup": 9.49,
+            "switch_ns_per_lookup": 9.5,
+            "switch_vs_if": 1,
+            "if_range": [
+              9.44,
+              9.55
+            ],
+            "switch_range": [
+              9.43,
+              9.62
+            ],
+            "checksum": 17780224
+          },
+          {
+            "workload": "string, hot first case",
+            "if_ns_per_lookup": 5.54,
+            "switch_ns_per_lookup": 5.56,
+            "switch_vs_if": 1,
+            "if_range": [
+              5.47,
+              5.56
+            ],
+            "switch_range": [
+              5.53,
+              5.62
+            ],
+            "checksum": 5999808
+          },
+          {
+            "workload": "string, hot last case",
+            "if_ns_per_lookup": 6.38,
+            "switch_ns_per_lookup": 6.42,
+            "switch_vs_if": 0.99,
+            "if_range": [
+              5.88,
+              6.46
+            ],
+            "switch_range": [
+              5.91,
+              6.47
+            ],
+            "checksum": 31685440
+          }
+        ]
+      }
+    ]
+  },
+  "csharp": {
+    "summary": [
+      {
+        "workload": "number, mixed",
+        "if_ns_per_lookup": 7.59,
+        "switch_ns_per_lookup": 6.99
+      },
+      {
+        "workload": "number, hot first case",
+        "if_ns_per_lookup": 3.5,
+        "switch_ns_per_lookup": 3.99
+      },
+      {
+        "workload": "number, hot last case",
+        "if_ns_per_lookup": 3.47,
+        "switch_ns_per_lookup": 4.58
+      },
+      {
+        "workload": "string, mixed",
+        "if_ns_per_lookup": 8.71,
+        "switch_ns_per_lookup": 10.49
+      },
+      {
+        "workload": "string, hot first case",
+        "if_ns_per_lookup": 3.95,
+        "switch_ns_per_lookup": 4.8
+      },
+      {
+        "workload": "string, hot last case",
+        "if_ns_per_lookup": 6.2,
+        "switch_ns_per_lookup": 5.59
+      }
+    ],
+    "runs": [
+      {
+        "runtime": ".NET 11.0.1",
+        "platform": "Ubuntu 26.04.1 LTS",
+        "arch": "X64",
+        "operations_per_trial": 4194304,
+        "warmups": 3,
+        "rounds": 9,
+        "input_size": 65536,
+        "consumed": 2662342656,
+        "results": [
+          {
+            "workload": "number, mixed",
+            "if_ns_per_lookup": 7.67,
+            "switch_ns_per_lookup": 6.99,
+            "switch_vs_if": 1.1,
+            "if_range": [
+              7.6,
+              9.81
+            ],
+            "switch_range": [
+              6.94,
+              7.03
+            ],
+            "checksum": 17780224
+          },
+          {
+            "workload": "number, hot first case",
+            "if_ns_per_lookup": 3.5,
+            "switch_ns_per_lookup": 3.97,
+            "switch_vs_if": 0.88,
+            "if_range": [
+              2.63,
+              3.72
+            ],
+            "switch_range": [
+              3.95,
+              4.16
+            ],
+            "checksum": 5999808
+          },
+          {
+            "workload": "number, hot last case",
+            "if_ns_per_lookup": 3.47,
+            "switch_ns_per_lookup": 4.29,
+            "switch_vs_if": 0.81,
+            "if_range": [
+              3.38,
+              5.49
+            ],
+            "switch_range": [
+              4.08,
+              5.65
+            ],
+            "checksum": 31685440
+          },
+          {
+            "workload": "string, mixed",
+            "if_ns_per_lookup": 10.12,
+            "switch_ns_per_lookup": 10.49,
+            "switch_vs_if": 0.96,
+            "if_range": [
+              8.56,
+              10.16
+            ],
+            "switch_range": [
+              9.71,
+              11.01
+            ],
+            "checksum": 17780224
+          },
+          {
+            "workload": "string, hot first case",
+            "if_ns_per_lookup": 3.95,
+            "switch_ns_per_lookup": 4.8,
+            "switch_vs_if": 0.82,
+            "if_range": [
+              3.07,
+              4.12
+            ],
+            "switch_range": [
+              4.73,
+              5.04
+            ],
+            "checksum": 5999808
+          },
+          {
+            "workload": "string, hot last case",
+            "if_ns_per_lookup": 6.07,
+            "switch_ns_per_lookup": 5.67,
+            "switch_vs_if": 1.07,
+            "if_range": [
+              5.99,
+              9.37
+            ],
+            "switch_range": [
+              5.21,
+              6.46
+            ],
+            "checksum": 31685440
+          }
+        ]
+      },
+      {
+        "runtime": ".NET 11.0.1",
+        "platform": "Ubuntu 26.04.1 LTS",
+        "arch": "X64",
+        "operations_per_trial": 4194304,
+        "warmups": 3,
+        "rounds": 9,
+        "input_size": 65536,
+        "consumed": 2662342656,
+        "results": [
+          {
+            "workload": "number, mixed",
+            "if_ns_per_lookup": 7.59,
+            "switch_ns_per_lookup": 7.08,
+            "switch_vs_if": 1.07,
+            "if_range": [
+              6.88,
+              9.65
+            ],
+            "switch_range": [
+              6.89,
+              7.16
+            ],
+            "checksum": 17780224
+          },
+          {
+            "workload": "number, hot first case",
+            "if_ns_per_lookup": 3.49,
+            "switch_ns_per_lookup": 3.99,
+            "switch_vs_if": 0.87,
+            "if_range": [
+              2.71,
+              3.66
+            ],
+            "switch_range": [
+              3.95,
+              4.25
+            ],
+            "checksum": 5999808
+          },
+          {
+            "workload": "number, hot last case",
+            "if_ns_per_lookup": 3.47,
+            "switch_ns_per_lookup": 4.58,
+            "switch_vs_if": 0.76,
+            "if_range": [
+              2.87,
+              3.74
+            ],
+            "switch_range": [
+              4.26,
+              4.88
+            ],
+            "checksum": 31685440
+          },
+          {
+            "workload": "string, mixed",
+            "if_ns_per_lookup": 8.71,
+            "switch_ns_per_lookup": 11.32,
+            "switch_vs_if": 0.77,
+            "if_range": [
+              8.68,
+              8.85
+            ],
+            "switch_range": [
+              11.28,
+              11.39
+            ],
+            "checksum": 17780224
+          },
+          {
+            "workload": "string, hot first case",
+            "if_ns_per_lookup": 3.96,
+            "switch_ns_per_lookup": 4.96,
+            "switch_vs_if": 0.8,
+            "if_range": [
+              3.11,
+              4.17
+            ],
+            "switch_range": [
+              4.93,
+              5.03
+            ],
+            "checksum": 5999808
+          },
+          {
+            "workload": "string, hot last case",
+            "if_ns_per_lookup": 6.25,
+            "switch_ns_per_lookup": 5.12,
+            "switch_vs_if": 1.22,
+            "if_range": [
+              6.17,
+              6.52
+            ],
+            "switch_range": [
+              4.78,
+              5.47
+            ],
+            "checksum": 31685440
+          }
+        ]
+      },
+      {
+        "runtime": ".NET 11.0.1",
+        "platform": "Ubuntu 26.04.1 LTS",
+        "arch": "X64",
+        "operations_per_trial": 4194304,
+        "warmups": 3,
+        "rounds": 9,
+        "input_size": 65536,
+        "consumed": 2662342656,
+        "results": [
+          {
+            "workload": "number, mixed",
+            "if_ns_per_lookup": 6.98,
+            "switch_ns_per_lookup": 6.98,
+            "switch_vs_if": 1,
+            "if_range": [
+              6.39,
+              9.24
+            ],
+            "switch_range": [
+              6.79,
+              8.27
+            ],
+            "checksum": 17780224
+          },
+          {
+            "workload": "number, hot first case",
+            "if_ns_per_lookup": 3.5,
+            "switch_ns_per_lookup": 4.14,
+            "switch_vs_if": 0.85,
+            "if_range": [
+              2.78,
+              3.91
+            ],
+            "switch_range": [
+              3.98,
+              4.26
+            ],
+            "checksum": 5999808
+          },
+          {
+            "workload": "number, hot last case",
+            "if_ns_per_lookup": 2.83,
+            "switch_ns_per_lookup": 4.84,
+            "switch_vs_if": 0.58,
+            "if_range": [
+              2.78,
+              3.05
+            ],
+            "switch_range": [
+              4.77,
+              5.02
+            ],
+            "checksum": 31685440
+          },
+          {
+            "workload": "string, mixed",
+            "if_ns_per_lookup": 8.69,
+            "switch_ns_per_lookup": 10.29,
+            "switch_vs_if": 0.84,
+            "if_range": [
+              8.64,
+              10.19
+            ],
+            "switch_range": [
+              9.77,
+              10.63
+            ],
+            "checksum": 17780224
+          },
+          {
+            "workload": "string, hot first case",
+            "if_ns_per_lookup": 3.95,
+            "switch_ns_per_lookup": 4.63,
+            "switch_vs_if": 0.85,
+            "if_range": [
+              3.07,
+              3.99
+            ],
+            "switch_range": [
+              4.59,
+              4.94
+            ],
+            "checksum": 5999808
+          },
+          {
+            "workload": "string, hot last case",
+            "if_ns_per_lookup": 6.2,
+            "switch_ns_per_lookup": 5.59,
+            "switch_vs_if": 1.11,
+            "if_range": [
+              6.19,
+              6.46
+            ],
+            "switch_range": [
+              4.85,
+              5.61
+            ],
+            "checksum": 31685440
+          }
+        ]
+      }
+    ]
+  }
+}

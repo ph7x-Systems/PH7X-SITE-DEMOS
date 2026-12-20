@@ -1,0 +1,45 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "spfx-azure-functions-client-side-solution",
+    "id": "1d4781a4-b008-4e42-bd71-f80cc24f8296",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "webApiPermissionRequests": [
+      {
+        "resource": "REPLACE-WITH-YOUR-API-DISPLAY-NAME",
+        "scope": "Orders.Read"
+      }
+    ],
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.24.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "Shows the signed-in user's orders from an Azure Function protected by Microsoft Entra ID."
+      },
+      "longDescription": {
+        "default": "A demonstration web part: it calls an Azure Function through AadHttpClient with a delegated Orders.Read token, and explains every refusal the Function or the browser can produce."
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "spfx-azure-functions Feature",
+        "description": "The feature that activates elements of the spfx-azure-functions solution.",
+        "id": "48bd4b48-c3f1-4db1-8df9-15561808d19b",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/spfx-azure-functions.sppkg"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "my-orders-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/myOrders/MyOrdersWebPart.js",
+          "manifest": "./src/webparts/myOrders/MyOrdersWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "MyOrdersWebPartStrings": "lib/webparts/myOrders/loc/{locale}.js"
+  }
+}

@@ -1,0 +1,9 @@
+<Project>
+  <!-- Azure.Functions.Sdk generates its extension project in a post-restore hook that runs
+       when the function project is restored directly. Restoring the solution skips it and
+       raises AZFW0108. This target is the remediation documented for AZFW0108. -->
+  <Target Name="_RecursiveGenerateFunctionsExtensionProject" AfterTargets="Restore">
+    <MSBuild Projects="@(ProjectReference)" Targets="_RecursiveGenerateFunctionsExtensionProject" SkipNonexistentProjects="true" SkipNonexistentTargets="true" />
+    <MSBuild Projects="@(ProjectReference)" Targets="GenerateFunctionsExtensionProject" SkipNonexistentProjects="true" SkipNonexistentTargets="true" />
+  </Target>
+</Project>

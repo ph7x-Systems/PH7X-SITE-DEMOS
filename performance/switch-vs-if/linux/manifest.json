@@ -1,0 +1,39 @@
+{
+  "timings_utc": "2026-12-20T15:31:06.006301+00:00",
+  "diagnostics_utc": [
+    "2026-12-20T15:31:21Z",
+    "2026-12-20T15:31:30Z"
+  ],
+  "host": {
+    "os": "Ubuntu 26.04.1 LTS",
+    "kernel": "7.0.0-48-generic",
+    "cpu": "AMD Ryzen 7 160 with Radeon Graphics",
+    "architecture": "x86_64",
+    "cores": 8,
+    "logical_cpus": 16,
+    "memtotal_kib": 23240260,
+    "virtualization": "systemd-detect-virt returned none. No VM or container detected.",
+    "limits": "Affinity 0-15. No cgroup v2 CPU quota or memory maximum at the process or its ancestors. Unlimited CPU time and virtual memory.",
+    "controls": "Sequential processes, no concurrent build or test run during timing. No core pinning, frequency lock or exclusive access. Boost enabled.",
+    "load_average_1m_before_after": [
+      0.54,
+      0.95
+    ]
+  },
+  "node": "22.23.5",
+  "v8": "12.4.254.21-node.57",
+  "dotnet_sdk": "11.0.101",
+  "dotnet_runtime": "11.0.1",
+  "configuration": "net11.0 Release, Optimize=true, default JIT and tiering. No diagnostic flags during timing.",
+  "timing_policy": "Only linux/results.json supplies Linux timings. Both disassemblies were captured separately after timing.",
+  "normalization": "Tabs expanded, trailing whitespace and final blank lines removed from diagnostic text.",
+  "source_and_evidence_sha256": {
+    "node/benchmark.mjs": "d913026ecf0501886d99a6a50d392750c08448eac88de0b1c5a73c72b851c944",
+    "csharp/SwitchVsIf.csproj": "6a06403d3b3842ebedb8b2a9c666eb7ed3a8766e3e0440fb5623091ee7825c41",
+    "csharp/Program.cs": "5359814c3d8577d78ea6b9cabebcfa5a196407e232b4dbdd8940f01341751b8b",
+    "measure.py": "b3548a8fb59a6cf58a98ed467d04c25cb206edb907fa18ff4b1a7b68007d66b5",
+    "linux/results.json": "76d56753c75bef271fb5205a1fa75c8b2122be4559d62654b28fa4ba12aa9ea7",
+    "linux/node-x64.txt": "f03cd5ad8f6c3e0b67a9b8d2ce097eb2adea8738054a776e12c6647ffe634e51",
+    "linux/dotnet-x64.txt": "474a2c26dcb5ad1a186b273e5c76d00f6c821da1cccb8c9709792c5171e71145"
+  }
+}

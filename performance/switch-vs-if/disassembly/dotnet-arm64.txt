@@ -1,0 +1,2133 @@
+; Assembly listing for method Program:<<Main>$>g__IfNumber|0_0(int):int (Tier0)
+; Emitting BLENDED_CODE for arm64 on Apple
+; Tier0 code
+; fp based frame
+; partially interruptible
+; compiling with minopt
+
+G_M000_IG01:                ;; offset=0x0000
+            stp     fp, lr, [sp, #-0x20]!
+            mov     fp, sp
+            str     w0, [fp, #0x1C]
+
+G_M000_IG02:                ;; offset=0x000C
+            ldr     w0, [fp, #0x1C]
+            cbnz    w0, G_M000_IG04
+            mov     w0, #1
+
+G_M000_IG03:                ;; offset=0x0018
+            ldp     fp, lr, [sp], #0x20
+            ret     lr
+
+G_M000_IG04:                ;; offset=0x0020
+            ldr     w0, [fp, #0x1C]
+            cmp     w0, #1
+            bne     G_M000_IG06
+            mov     w0, #2
+
+G_M000_IG05:                ;; offset=0x0030
+            ldp     fp, lr, [sp], #0x20
+            ret     lr
+
+G_M000_IG06:                ;; offset=0x0038
+            ldr     w0, [fp, #0x1C]
+            cmp     w0, #2
+            bne     G_M000_IG08
+            mov     w0, #3
+
+G_M000_IG07:                ;; offset=0x0048
+            ldp     fp, lr, [sp], #0x20
+            ret     lr
+
+G_M000_IG08:                ;; offset=0x0050
+            ldr     w0, [fp, #0x1C]
+            cmp     w0, #3
+            bne     G_M000_IG09
+            mov     w0, #4
+            str     w0, [fp, #0x18]
+            b       G_M000_IG14
+
+G_M000_IG09:                ;; offset=0x0068
+            ldr     w0, [fp, #0x1C]
+            cmp     w0, #4
+            bne     G_M000_IG10
+            mov     w0, #5
+            str     w0, [fp, #0x18]
+            b       G_M000_IG14
+
+G_M000_IG10:                ;; offset=0x0080
+            ldr     w0, [fp, #0x1C]
+            cmp     w0, #5
+            bne     G_M000_IG11
+            mov     w0, #6
+            str     w0, [fp, #0x18]
+            b       G_M000_IG14
+
+G_M000_IG11:                ;; offset=0x0098
+            ldr     w0, [fp, #0x1C]
+            cmp     w0, #6
+            bne     G_M000_IG12
+            mov     w0, #7
+            str     w0, [fp, #0x18]
+            b       G_M000_IG14
+
+G_M000_IG12:                ;; offset=0x00B0
+            ldr     w0, [fp, #0x1C]
+            cmp     w0, #7
+            bne     G_M000_IG13
+            mov     w0, #8
+            str     w0, [fp, #0x18]
+            b       G_M000_IG14
+
+G_M000_IG13:                ;; offset=0x00C8
+            str     wzr, [fp, #0x18]
+
+G_M000_IG14:                ;; offset=0x00CC
+            ldr     w0, [fp, #0x18]
+
+G_M000_IG15:                ;; offset=0x00D0
+            ldp     fp, lr, [sp], #0x20
+            ret     lr
+
+; Total bytes of code 216
+
+; Assembly listing for method Program:<<Main>$>g__SwitchNumber|0_1(int):int (Tier0)
+; Emitting BLENDED_CODE for arm64 on Apple
+; Tier0 code
+; fp based frame
+; partially interruptible
+; compiling with minopt
+
+G_M000_IG01:                ;; offset=0x0000
+            stp     fp, lr, [sp, #-0x20]!
+            mov     fp, sp
+            str     w0, [fp, #0x1C]
+
+G_M000_IG02:                ;; offset=0x000C
+            ldr     w0, [fp, #0x1C]
+            cmp     w0, #7
+            bhi     G_M000_IG04
+
+G_M000_IG03:                ;; offset=0x0018
+            ldr     w0, [fp, #0x1C]
+            mov     w0, w0
+            adr     x1, [@RWD00]
+            ldr     w1, [x1, x0, LSL #2]
+            adr     x2, [G_M000_IG02]
+            add     x1, x1, x2
+            br      x1
+
+G_M000_IG04:                ;; offset=0x0034
+            b       G_M000_IG16
+
+G_M000_IG05:                ;; offset=0x0038
+            mov     w0, #1
+
+G_M000_IG06:                ;; offset=0x003C
+            ldp     fp, lr, [sp], #0x20
+            ret     lr
+
+G_M000_IG07:                ;; offset=0x0044
+            mov     w0, #2
+
+G_M000_IG08:                ;; offset=0x0048
+            ldp     fp, lr, [sp], #0x20
+            ret     lr
+
+G_M000_IG09:                ;; offset=0x0050
+            mov     w0, #3
+
+G_M000_IG10:                ;; offset=0x0054
+            ldp     fp, lr, [sp], #0x20
+            ret     lr
+
+G_M000_IG11:                ;; offset=0x005C
+            mov     w0, #4
+            str     w0, [fp, #0x18]
+            b       G_M000_IG17
+
+G_M000_IG12:                ;; offset=0x0068
+            mov     w0, #5
+            str     w0, [fp, #0x18]
+            b       G_M000_IG17
+
+G_M000_IG13:                ;; offset=0x0074
+            mov     w0, #6
+            str     w0, [fp, #0x18]
+            b       G_M000_IG17
+
+G_M000_IG14:                ;; offset=0x0080
+            mov     w0, #7
+            str     w0, [fp, #0x18]
+            b       G_M000_IG17
+
+G_M000_IG15:                ;; offset=0x008C
+            mov     w0, #8
+            str     w0, [fp, #0x18]
+            b       G_M000_IG17
+
+G_M000_IG16:                ;; offset=0x0098
+            str     wzr, [fp, #0x18]
+
+G_M000_IG17:                ;; offset=0x009C
+            ldr     w0, [fp, #0x18]
+
+G_M000_IG18:                ;; offset=0x00A0
+            ldp     fp, lr, [sp], #0x20
+            ret     lr
+
+RWD00   dd      0000002Ch ; case G_M000_IG05
+        dd      00000038h ; case G_M000_IG07
+        dd      00000044h ; case G_M000_IG09
+        dd      00000050h ; case G_M000_IG11
+        dd      0000005Ch ; case G_M000_IG12
+        dd      00000068h ; case G_M000_IG13
+        dd      00000074h ; case G_M000_IG14
+        dd      00000080h ; case G_M000_IG15
+
+; Total bytes of code 168
+
+; Assembly listing for method Program:<<Main>$>g__IfString|0_2(System.String):int (Tier0)
+; Emitting BLENDED_CODE for arm64 on Apple
+; Tier0 code
+; fp based frame
+; partially interruptible
+; compiling with minopt
+
+G_M000_IG01:                ;; offset=0x0000
+            stp     fp, lr, [sp, #-0x20]!
+            mov     fp, sp
+            str     x0, [fp, #0x18]
+
+G_M000_IG02:                ;; offset=0x000C
+            ldr     x0, [fp, #0x18]
+            movz    x1, #0xCC38
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            movz    x2, #0x52D8
+            movk    x2, #0x726 LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2      // code for System.String:op_Equality(System.String,System.String):bool
+            cbz     w0, G_M000_IG04
+            mov     w0, #1
+
+G_M000_IG03:                ;; offset=0x0038
+            ldp     fp, lr, [sp], #0x20
+            ret     lr
+
+G_M000_IG04:                ;; offset=0x0040
+            ldr     x0, [fp, #0x18]
+            movz    x1, #0xCC58
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            movz    x2, #0x52D8
+            movk    x2, #0x726 LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2      // code for System.String:op_Equality(System.String,System.String):bool
+            cbz     w0, G_M000_IG06
+            mov     w0, #2
+
+G_M000_IG05:                ;; offset=0x006C
+            ldp     fp, lr, [sp], #0x20
+            ret     lr
+
+G_M000_IG06:                ;; offset=0x0074
+            ldr     x0, [fp, #0x18]
+            movz    x1, #0xCC78
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            movz    x2, #0x52D8
+            movk    x2, #0x726 LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2      // code for System.String:op_Equality(System.String,System.String):bool
+            cbz     w0, G_M000_IG08
+            mov     w0, #3
+
+G_M000_IG07:                ;; offset=0x00A0
+            ldp     fp, lr, [sp], #0x20
+            ret     lr
+
+G_M000_IG08:                ;; offset=0x00A8
+            ldr     x0, [fp, #0x18]
+            movz    x1, #0xCC98
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            movz    x2, #0x52D8
+            movk    x2, #0x726 LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2      // code for System.String:op_Equality(System.String,System.String):bool
+            cbz     w0, G_M000_IG09
+            mov     w0, #4
+            str     w0, [fp, #0x14]
+            b       G_M000_IG14
+
+G_M000_IG09:                ;; offset=0x00DC
+            ldr     x0, [fp, #0x18]
+            movz    x1, #0xCCC0
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            movz    x2, #0x52D8
+            movk    x2, #0x726 LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2      // code for System.String:op_Equality(System.String,System.String):bool
+            cbz     w0, G_M000_IG10
+            mov     w0, #5
+            str     w0, [fp, #0x14]
+            b       G_M000_IG14
+
+G_M000_IG10:                ;; offset=0x0110
+            ldr     x0, [fp, #0x18]
+            movz    x1, #0xCCE0
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            movz    x2, #0x52D8
+            movk    x2, #0x726 LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2      // code for System.String:op_Equality(System.String,System.String):bool
+            cbz     w0, G_M000_IG11
+            mov     w0, #6
+            str     w0, [fp, #0x14]
+            b       G_M000_IG14
+
+G_M000_IG11:                ;; offset=0x0144
+            ldr     x0, [fp, #0x18]
+            movz    x1, #0xCD08
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            movz    x2, #0x52D8
+            movk    x2, #0x726 LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2      // code for System.String:op_Equality(System.String,System.String):bool
+            cbz     w0, G_M000_IG12
+            mov     w0, #7
+            str     w0, [fp, #0x14]
+            b       G_M000_IG14
+
+G_M000_IG12:                ;; offset=0x0178
+            ldr     x0, [fp, #0x18]
+            movz    x1, #0xCD28
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            movz    x2, #0x52D8
+            movk    x2, #0x726 LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2      // code for System.String:op_Equality(System.String,System.String):bool
+            cbz     w0, G_M000_IG13
+            mov     w0, #8
+            str     w0, [fp, #0x14]
+            b       G_M000_IG14
+
+G_M000_IG13:                ;; offset=0x01AC
+            str     wzr, [fp, #0x14]
+
+G_M000_IG14:                ;; offset=0x01B0
+            ldr     w0, [fp, #0x14]
+
+G_M000_IG15:                ;; offset=0x01B4
+            ldp     fp, lr, [sp], #0x20
+            ret     lr
+
+; Total bytes of code 444
+
+; Assembly listing for method Program:<<Main>$>g__SwitchString|0_3(System.String):int (Tier0)
+; Emitting BLENDED_CODE for arm64 on Apple
+; Tier0 code
+; fp based frame
+; partially interruptible
+; compiling with minopt
+
+G_M000_IG01:                ;; offset=0x0000
+            stp     fp, lr, [sp, #-0x30]!
+            mov     fp, sp
+            str     wzr, [fp, #0x24]
+            str     wzr, [fp, #0x20]
+            str     x0, [fp, #0x28]
+
+G_M000_IG02:                ;; offset=0x0014
+            ldr     x0, [fp, #0x28]
+            cbz     x0, G_M000_IG27
+            ldr     x0, [fp, #0x28]
+            ldr     w0, [x0, #0x08]
+            str     w0, [fp, #0x24]
+            ldr     w0, [fp, #0x24]
+            sub     w0, w0, #4
+            str     w0, [fp, #0x18]
+            ldr     w0, [fp, #0x18]
+            cmp     w0, #2
+            bhi     G_M000_IG04
+
+G_M000_IG03:                ;; offset=0x0040
+            ldr     w0, [fp, #0x18]
+            mov     w0, w0
+            adr     x1, [@RWD00]
+            ldr     w1, [x1, x0, LSL #2]
+            adr     x2, [G_M000_IG02]
+            add     x1, x1, x2
+            br      x1
+
+G_M000_IG04:                ;; offset=0x005C
+            b       G_M000_IG27
+
+G_M000_IG05:                ;; offset=0x0060
+            ldr     x0, [fp, #0x28]
+            mov     w1, #1
+            ldr     w2, [x0, #0x08]
+            cmp     w1, w2
+            bhs     G_M000_IG30
+            add     x0, x0, w1, UXTW #1
+            add     x0, x0, #12
+            ldrh    w0, [x0]
+            str     w0, [fp, #0x20]
+            ldr     w0, [fp, #0x20]
+            cmp     w0, #97
+            beq     G_M000_IG09
+            ldr     w0, [fp, #0x20]
+            cmp     w0, #107
+            beq     G_M000_IG10
+            ldr     w0, [fp, #0x20]
+            cmp     w0, #112
+            beq     G_M000_IG08
+            b       G_M000_IG27
+
+G_M000_IG06:                ;; offset=0x00AC
+            ldr     x0, [fp, #0x28]
+            mov     w1, wzr
+            ldr     w2, [x0, #0x08]
+            cmp     w1, w2
+            bhs     G_M000_IG30
+            add     x0, x0, w1, UXTW #1
+            add     x0, x0, #12
+            ldrh    w0, [x0]
+            str     w0, [fp, #0x20]
+            ldr     w0, [fp, #0x20]
+            cmp     w0, #99
+            beq     G_M000_IG11
+            ldr     w0, [fp, #0x20]
+            cmp     w0, #112
+            beq     G_M000_IG12
+            ldr     w0, [fp, #0x20]
+            cmp     w0, #114
+            beq     G_M000_IG13
+            b       G_M000_IG27
+
+G_M000_IG07:                ;; offset=0x00F8
+            ldr     x0, [fp, #0x28]
+            mov     w1, wzr
+            ldr     w2, [x0, #0x08]
+            cmp     w1, w2
+            bhs     G_M000_IG30
+            add     x0, x0, w1, UXTW #1
+            add     x0, x0, #12
+            ldrh    w0, [x0]
+            str     w0, [fp, #0x20]
+            ldr     w0, [fp, #0x20]
+            cmp     w0, #100
+            beq     G_M000_IG14
+            ldr     w0, [fp, #0x20]
+            cmp     w0, #114
+            beq     G_M000_IG15
+            b       G_M000_IG27
+
+G_M000_IG08:                ;; offset=0x0138
+            ldr     x0, [fp, #0x28]
+            movz    x1, #0xCC38
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            movz    x2, #0x52D8
+            movk    x2, #0x726 LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2      // code for System.String:op_Equality(System.String,System.String):bool
+            cbnz    w0, G_M000_IG16
+            b       G_M000_IG27
+
+G_M000_IG09:                ;; offset=0x0164
+            ldr     x0, [fp, #0x28]
+            movz    x1, #0xCC78
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            movz    x2, #0x52D8
+            movk    x2, #0x726 LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2      // code for System.String:op_Equality(System.String,System.String):bool
+            cbnz    w0, G_M000_IG20
+            b       G_M000_IG27
+
+G_M000_IG10:                ;; offset=0x0190
+            ldr     x0, [fp, #0x28]
+            movz    x1, #0xCD28
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            movz    x2, #0x52D8
+            movk    x2, #0x726 LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2      // code for System.String:op_Equality(System.String,System.String):bool
+            cbnz    w0, G_M000_IG26
+            b       G_M000_IG27
+
+G_M000_IG11:                ;; offset=0x01BC
+            ldr     x0, [fp, #0x28]
+            movz    x1, #0xCC58
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            movz    x2, #0x52D8
+            movk    x2, #0x726 LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2      // code for System.String:op_Equality(System.String,System.String):bool
+            cbnz    w0, G_M000_IG18
+            b       G_M000_IG27
+
+G_M000_IG12:                ;; offset=0x01E8
+            ldr     x0, [fp, #0x28]
+            movz    x1, #0xCCC0
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            movz    x2, #0x52D8
+            movk    x2, #0x726 LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2      // code for System.String:op_Equality(System.String,System.String):bool
+            cbnz    w0, G_M000_IG23
+            b       G_M000_IG27
+
+G_M000_IG13:                ;; offset=0x0214
+            ldr     x0, [fp, #0x28]
+            movz    x1, #0xCD08
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            movz    x2, #0x52D8
+            movk    x2, #0x726 LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2      // code for System.String:op_Equality(System.String,System.String):bool
+            cbnz    w0, G_M000_IG25
+            b       G_M000_IG27
+
+G_M000_IG14:                ;; offset=0x0240
+            ldr     x0, [fp, #0x28]
+            movz    x1, #0xCC98
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            movz    x2, #0x52D8
+            movk    x2, #0x726 LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2      // code for System.String:op_Equality(System.String,System.String):bool
+            cbnz    w0, G_M000_IG22
+            b       G_M000_IG27
+
+G_M000_IG15:                ;; offset=0x026C
+            ldr     x0, [fp, #0x28]
+            movz    x1, #0xCCE0
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            movz    x2, #0x52D8
+            movk    x2, #0x726 LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2      // code for System.String:op_Equality(System.String,System.String):bool
+            cbnz    w0, G_M000_IG24
+            b       G_M000_IG27
+
+G_M000_IG16:                ;; offset=0x0298
+            mov     w0, #1
+
+G_M000_IG17:                ;; offset=0x029C
+            ldp     fp, lr, [sp], #0x30
+            ret     lr
+
+G_M000_IG18:                ;; offset=0x02A4
+            mov     w0, #2
+
+G_M000_IG19:                ;; offset=0x02A8
+            ldp     fp, lr, [sp], #0x30
+            ret     lr
+
+G_M000_IG20:                ;; offset=0x02B0
+            mov     w0, #3
+
+G_M000_IG21:                ;; offset=0x02B4
+            ldp     fp, lr, [sp], #0x30
+            ret     lr
+
+G_M000_IG22:                ;; offset=0x02BC
+            mov     w0, #4
+            str     w0, [fp, #0x1C]
+            b       G_M000_IG28
+
+G_M000_IG23:                ;; offset=0x02C8
+            mov     w0, #5
+            str     w0, [fp, #0x1C]
+            b       G_M000_IG28
+
+G_M000_IG24:                ;; offset=0x02D4
+            mov     w0, #6
+            str     w0, [fp, #0x1C]
+            b       G_M000_IG28
+
+G_M000_IG25:                ;; offset=0x02E0
+            mov     w0, #7
+            str     w0, [fp, #0x1C]
+            b       G_M000_IG28
+
+G_M000_IG26:                ;; offset=0x02EC
+            mov     w0, #8
+            str     w0, [fp, #0x1C]
+            b       G_M000_IG28
+
+G_M000_IG27:                ;; offset=0x02F8
+            str     wzr, [fp, #0x1C]
+
+G_M000_IG28:                ;; offset=0x02FC
+            ldr     w0, [fp, #0x1C]
+
+G_M000_IG29:                ;; offset=0x0300
+            ldp     fp, lr, [sp], #0x30
+            ret     lr
+
+G_M000_IG30:                ;; offset=0x0308
+            bl      CORINFO_HELP_RNGCHKFAIL
+            brk     #0
+
+RWD00   dd      0000004Ch ; case G_M000_IG05
+        dd      00000098h ; case G_M000_IG06
+        dd      000000E4h ; case G_M000_IG07
+
+; Total bytes of code 784
+
+; Assembly listing for method Program:<<Main>$>g__SwitchNumber|0_1(int):int (Instrumented Tier0)
+; Emitting BLENDED_CODE for arm64 on Apple
+; Instrumented Tier0 code
+; fp based frame
+; partially interruptible
+; compiling with minopt
+
+G_M000_IG01:                ;; offset=0x0000
+            stp     fp, lr, [sp, #-0x20]!
+            mov     fp, sp
+            str     w0, [fp, #0x1C]
+
+G_M000_IG02:                ;; offset=0x000C
+            ldr     w0, [fp, #0x1C]
+            cmp     w0, #7
+            bhi     G_M000_IG04
+
+G_M000_IG03:                ;; offset=0x0018
+            ldr     w0, [fp, #0x1C]
+            mov     w0, w0
+            adr     x1, [@RWD00]
+            ldr     w1, [x1, x0, LSL #2]
+            adr     x2, [G_M000_IG02]
+            add     x1, x1, x2
+            br      x1
+
+G_M000_IG04:                ;; offset=0x0034
+            b       G_M000_IG16
+
+G_M000_IG05:                ;; offset=0x0038
+            movz    x0, #0x62B8
+            movk    x0, #0xAB6 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            mov     w0, #1
+
+G_M000_IG06:                ;; offset=0x004C
+            ldp     fp, lr, [sp], #0x20
+            ret     lr
+
+G_M000_IG07:                ;; offset=0x0054
+            movz    x0, #0x62BC
+            movk    x0, #0xAB6 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            mov     w0, #2
+
+G_M000_IG08:                ;; offset=0x0068
+            ldp     fp, lr, [sp], #0x20
+            ret     lr
+
+G_M000_IG09:                ;; offset=0x0070
+            movz    x0, #0x62C0
+            movk    x0, #0xAB6 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            mov     w0, #3
+
+G_M000_IG10:                ;; offset=0x0084
+            ldp     fp, lr, [sp], #0x20
+            ret     lr
+
+G_M000_IG11:                ;; offset=0x008C
+            movz    x0, #0x62C4
+            movk    x0, #0xAB6 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            mov     w0, #4
+            str     w0, [fp, #0x18]
+            b       G_M000_IG17
+
+G_M000_IG12:                ;; offset=0x00A8
+            movz    x0, #0x62C8
+            movk    x0, #0xAB6 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            mov     w0, #5
+            str     w0, [fp, #0x18]
+            b       G_M000_IG17
+
+G_M000_IG13:                ;; offset=0x00C4
+            movz    x0, #0x62CC
+            movk    x0, #0xAB6 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            mov     w0, #6
+            str     w0, [fp, #0x18]
+            b       G_M000_IG17
+
+G_M000_IG14:                ;; offset=0x00E0
+            movz    x0, #0x62D0
+            movk    x0, #0xAB6 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            mov     w0, #7
+            str     w0, [fp, #0x18]
+            b       G_M000_IG17
+
+G_M000_IG15:                ;; offset=0x00FC
+            movz    x0, #0x62D4
+            movk    x0, #0xAB6 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            mov     w0, #8
+            str     w0, [fp, #0x18]
+            b       G_M000_IG17
+
+G_M000_IG16:                ;; offset=0x0118
+            movz    x0, #0x62D8
+            movk    x0, #0xAB6 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            str     wzr, [fp, #0x18]
+
+G_M000_IG17:                ;; offset=0x012C
+            ldr     w0, [fp, #0x18]
+
+G_M000_IG18:                ;; offset=0x0130
+            ldp     fp, lr, [sp], #0x20
+            ret     lr
+
+RWD00   dd      0000002Ch ; case G_M000_IG05
+        dd      00000048h ; case G_M000_IG07
+        dd      00000064h ; case G_M000_IG09
+        dd      00000080h ; case G_M000_IG11
+        dd      0000009Ch ; case G_M000_IG12
+        dd      000000B8h ; case G_M000_IG13
+        dd      000000D4h ; case G_M000_IG14
+        dd      000000F0h ; case G_M000_IG15
+
+; Total bytes of code 312
+
+; Assembly listing for method Program:<<Main>$>g__SwitchNumber|0_1(int):int (Tier1)
+; Emitting BLENDED_CODE for arm64 on Apple
+; Tier1 code
+; optimized code
+; optimized using Synthesized PGO
+; fp based frame
+; partially interruptible
+; with Synthesized PGO: fgCalledCount is 1628
+
+G_M000_IG01:                ;; offset=0x0000
+            stp     fp, lr, [sp, #-0x10]!
+            mov     fp, sp
+
+G_M000_IG02:                ;; offset=0x0008
+            cmp     w0, #7
+            bhi     G_M000_IG13
+
+G_M000_IG03:                ;; offset=0x0010
+            mov     w0, w0
+            adr     x1, [@RWD00]
+            ldr     w1, [x1, x0, LSL #2]
+            adr     x2, [G_M000_IG02]
+            add     x1, x1, x2
+            br      x1
+
+G_M000_IG04:                ;; offset=0x0028
+            mov     w0, #4
+
+G_M000_IG05:                ;; offset=0x002C
+            ldp     fp, lr, [sp], #0x10
+            ret     lr
+
+G_M000_IG06:                ;; offset=0x0034
+            mov     w0, #5
+            b       G_M000_IG05
+
+G_M000_IG07:                ;; offset=0x003C
+            mov     w0, #3
+
+G_M000_IG08:                ;; offset=0x0040
+            ldp     fp, lr, [sp], #0x10
+            ret     lr
+
+G_M000_IG09:                ;; offset=0x0048
+            mov     w0, #2
+
+G_M000_IG10:                ;; offset=0x004C
+            ldp     fp, lr, [sp], #0x10
+            ret     lr
+
+G_M000_IG11:                ;; offset=0x0054
+            mov     w0, #1
+
+G_M000_IG12:                ;; offset=0x0058
+            ldp     fp, lr, [sp], #0x10
+            ret     lr
+
+G_M000_IG13:                ;; offset=0x0060
+            mov     w0, wzr
+            b       G_M000_IG05
+
+G_M000_IG14:                ;; offset=0x0068
+            mov     w0, #8
+            b       G_M000_IG05
+
+G_M000_IG15:                ;; offset=0x0070
+            mov     w0, #7
+            b       G_M000_IG05
+
+G_M000_IG16:                ;; offset=0x0078
+            mov     w0, #6
+            b       G_M000_IG05
+
+RWD00   dd      0000004Ch ; case G_M000_IG11
+        dd      00000040h ; case G_M000_IG09
+        dd      00000034h ; case G_M000_IG07
+        dd      00000020h ; case G_M000_IG04
+        dd      0000002Ch ; case G_M000_IG06
+        dd      00000070h ; case G_M000_IG16
+        dd      00000068h ; case G_M000_IG15
+        dd      00000060h ; case G_M000_IG14
+
+; Total bytes of code 128
+
+; Assembly listing for method Program:<<Main>$>g__IfNumber|0_0(int):int (Instrumented Tier0)
+; Emitting BLENDED_CODE for arm64 on Apple
+; Instrumented Tier0 code
+; fp based frame
+; partially interruptible
+; compiling with minopt
+
+G_M000_IG01:                ;; offset=0x0000
+            stp     fp, lr, [sp, #-0x20]!
+            mov     fp, sp
+            str     w0, [fp, #0x1C]
+
+G_M000_IG02:                ;; offset=0x000C
+            ldr     w0, [fp, #0x1C]
+            cbnz    w0, G_M000_IG04
+            movz    x0, #0x63A8
+            movk    x0, #0xAB6 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            mov     w0, #1
+
+G_M000_IG03:                ;; offset=0x0028
+            ldp     fp, lr, [sp], #0x20
+            ret     lr
+
+G_M000_IG04:                ;; offset=0x0030
+            ldr     w0, [fp, #0x1C]
+            cmp     w0, #1
+            bne     G_M000_IG06
+            movz    x0, #0x63AC
+            movk    x0, #0xAB6 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            mov     w0, #2
+
+G_M000_IG05:                ;; offset=0x0050
+            ldp     fp, lr, [sp], #0x20
+            ret     lr
+
+G_M000_IG06:                ;; offset=0x0058
+            ldr     w0, [fp, #0x1C]
+            cmp     w0, #2
+            bne     G_M000_IG08
+            movz    x0, #0x63B0
+            movk    x0, #0xAB6 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            mov     w0, #3
+
+G_M000_IG07:                ;; offset=0x0078
+            ldp     fp, lr, [sp], #0x20
+            ret     lr
+
+G_M000_IG08:                ;; offset=0x0080
+            ldr     w0, [fp, #0x1C]
+            cmp     w0, #3
+            bne     G_M000_IG09
+            movz    x0, #0x63B4
+            movk    x0, #0xAB6 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            mov     w0, #4
+            str     w0, [fp, #0x18]
+            b       G_M000_IG14
+
+G_M000_IG09:                ;; offset=0x00A8
+            ldr     w0, [fp, #0x1C]
+            cmp     w0, #4
+            bne     G_M000_IG10
+            movz    x0, #0x63B8
+            movk    x0, #0xAB6 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            mov     w0, #5
+            str     w0, [fp, #0x18]
+            b       G_M000_IG14
+
+G_M000_IG10:                ;; offset=0x00D0
+            ldr     w0, [fp, #0x1C]
+            cmp     w0, #5
+            bne     G_M000_IG11
+            movz    x0, #0x63BC
+            movk    x0, #0xAB6 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            mov     w0, #6
+            str     w0, [fp, #0x18]
+            b       G_M000_IG14
+
+G_M000_IG11:                ;; offset=0x00F8
+            ldr     w0, [fp, #0x1C]
+            cmp     w0, #6
+            bne     G_M000_IG12
+            movz    x0, #0x63C0
+            movk    x0, #0xAB6 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            mov     w0, #7
+            str     w0, [fp, #0x18]
+            b       G_M000_IG14
+
+G_M000_IG12:                ;; offset=0x0120
+            ldr     w0, [fp, #0x1C]
+            cmp     w0, #7
+            bne     G_M000_IG13
+            movz    x0, #0x63C4
+            movk    x0, #0xAB6 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            mov     w0, #8
+            str     w0, [fp, #0x18]
+            b       G_M000_IG14
+
+G_M000_IG13:                ;; offset=0x0148
+            movz    x0, #0x63C8
+            movk    x0, #0xAB6 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            str     wzr, [fp, #0x18]
+
+G_M000_IG14:                ;; offset=0x015C
+            ldr     w0, [fp, #0x18]
+
+G_M000_IG15:                ;; offset=0x0160
+            ldp     fp, lr, [sp], #0x20
+            ret     lr
+
+; Total bytes of code 360
+
+; Assembly listing for method Program:<<Main>$>g__IfNumber|0_0(int):int (Tier1)
+; Emitting BLENDED_CODE for arm64 on Apple
+; Tier1 code
+; optimized code
+; optimized using Dynamic PGO
+; fp based frame
+; partially interruptible
+; with Dynamic PGO: fgCalledCount is 1637
+
+G_M000_IG01:                ;; offset=0x0000
+            stp     fp, lr, [sp, #-0x10]!
+            mov     fp, sp
+
+G_M000_IG02:                ;; offset=0x0008
+            cbz     w0, G_M000_IG19
+
+G_M000_IG03:                ;; offset=0x000C
+            cmp     w0, #1
+            beq     G_M000_IG17
+
+G_M000_IG04:                ;; offset=0x0014
+            cmp     w0, #2
+            beq     G_M000_IG15
+
+G_M000_IG05:                ;; offset=0x001C
+            cmp     w0, #3
+            beq     G_M000_IG14
+
+G_M000_IG06:                ;; offset=0x0024
+            cmp     w0, #4
+            beq     G_M000_IG13
+
+G_M000_IG07:                ;; offset=0x002C
+            cmp     w0, #5
+            beq     G_M000_IG12
+
+G_M000_IG08:                ;; offset=0x0034
+            cmp     w0, #6
+            beq     G_M000_IG11
+
+G_M000_IG09:                ;; offset=0x003C
+            mov     w1, #8
+            cmp     w0, #7
+            csel    w0, wzr, w1, ne
+
+G_M000_IG10:                ;; offset=0x0048
+            ldp     fp, lr, [sp], #0x10
+            ret     lr
+
+G_M000_IG11:                ;; offset=0x0050
+            mov     w0, #7
+            b       G_M000_IG10
+
+G_M000_IG12:                ;; offset=0x0058
+            mov     w0, #6
+            b       G_M000_IG10
+
+G_M000_IG13:                ;; offset=0x0060
+            mov     w0, #5
+            b       G_M000_IG10
+
+G_M000_IG14:                ;; offset=0x0068
+            mov     w0, #4
+            b       G_M000_IG10
+
+G_M000_IG15:                ;; offset=0x0070
+            mov     w0, #3
+
+G_M000_IG16:                ;; offset=0x0074
+            ldp     fp, lr, [sp], #0x10
+            ret     lr
+
+G_M000_IG17:                ;; offset=0x007C
+            mov     w0, #2
+
+G_M000_IG18:                ;; offset=0x0080
+            ldp     fp, lr, [sp], #0x10
+            ret     lr
+
+G_M000_IG19:                ;; offset=0x0088
+            mov     w0, #1
+
+G_M000_IG20:                ;; offset=0x008C
+            ldp     fp, lr, [sp], #0x10
+            ret     lr
+
+; Total bytes of code 148
+
+; Assembly listing for method Program:<<Main>$>g__IfString|0_2(System.String):int (Instrumented Tier0)
+; Emitting BLENDED_CODE for arm64 on Apple
+; Instrumented Tier0 code
+; fp based frame
+; partially interruptible
+; compiling with minopt
+
+G_M000_IG01:                ;; offset=0x0000
+            stp     fp, lr, [sp, #-0x20]!
+            mov     fp, sp
+            str     x0, [fp, #0x18]
+
+G_M000_IG02:                ;; offset=0x000C
+            ldr     x0, [fp, #0x18]
+            movz    x1, #0xCC38
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            movz    x2, #0x52D8
+            movk    x2, #0x726 LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2      // code for System.String:op_Equality(System.String,System.String):bool
+            cbz     w0, G_M000_IG04
+            movz    x0, #0x89F0
+            movk    x0, #0xAC2 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            mov     w0, #1
+
+G_M000_IG03:                ;; offset=0x0048
+            ldp     fp, lr, [sp], #0x20
+            ret     lr
+
+G_M000_IG04:                ;; offset=0x0050
+            ldr     x0, [fp, #0x18]
+            movz    x1, #0xCC58
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            movz    x2, #0x52D8
+            movk    x2, #0x726 LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2      // code for System.String:op_Equality(System.String,System.String):bool
+            cbz     w0, G_M000_IG06
+            movz    x0, #0x89F4
+            movk    x0, #0xAC2 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            mov     w0, #2
+
+G_M000_IG05:                ;; offset=0x008C
+            ldp     fp, lr, [sp], #0x20
+            ret     lr
+
+G_M000_IG06:                ;; offset=0x0094
+            ldr     x0, [fp, #0x18]
+            movz    x1, #0xCC78
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            movz    x2, #0x52D8
+            movk    x2, #0x726 LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2      // code for System.String:op_Equality(System.String,System.String):bool
+            cbz     w0, G_M000_IG08
+            movz    x0, #0x89F8
+            movk    x0, #0xAC2 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            mov     w0, #3
+
+G_M000_IG07:                ;; offset=0x00D0
+            ldp     fp, lr, [sp], #0x20
+            ret     lr
+
+G_M000_IG08:                ;; offset=0x00D8
+            ldr     x0, [fp, #0x18]
+            movz    x1, #0xCC98
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            movz    x2, #0x52D8
+            movk    x2, #0x726 LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2      // code for System.String:op_Equality(System.String,System.String):bool
+            cbz     w0, G_M000_IG09
+            movz    x0, #0x89FC
+            movk    x0, #0xAC2 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            mov     w0, #4
+            str     w0, [fp, #0x14]
+            b       G_M000_IG14
+
+G_M000_IG09:                ;; offset=0x011C
+            ldr     x0, [fp, #0x18]
+            movz    x1, #0xCCC0
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            movz    x2, #0x52D8
+            movk    x2, #0x726 LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2      // code for System.String:op_Equality(System.String,System.String):bool
+            cbz     w0, G_M000_IG10
+            movz    x0, #0x8A00
+            movk    x0, #0xAC2 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            mov     w0, #5
+            str     w0, [fp, #0x14]
+            b       G_M000_IG14
+
+G_M000_IG10:                ;; offset=0x0160
+            ldr     x0, [fp, #0x18]
+            movz    x1, #0xCCE0
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            movz    x2, #0x52D8
+            movk    x2, #0x726 LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2      // code for System.String:op_Equality(System.String,System.String):bool
+            cbz     w0, G_M000_IG11
+            movz    x0, #0x8A04
+            movk    x0, #0xAC2 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            mov     w0, #6
+            str     w0, [fp, #0x14]
+            b       G_M000_IG14
+
+G_M000_IG11:                ;; offset=0x01A4
+            ldr     x0, [fp, #0x18]
+            movz    x1, #0xCD08
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            movz    x2, #0x52D8
+            movk    x2, #0x726 LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2      // code for System.String:op_Equality(System.String,System.String):bool
+            cbz     w0, G_M000_IG12
+            movz    x0, #0x8A08
+            movk    x0, #0xAC2 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            mov     w0, #7
+            str     w0, [fp, #0x14]
+            b       G_M000_IG14
+
+G_M000_IG12:                ;; offset=0x01E8
+            ldr     x0, [fp, #0x18]
+            movz    x1, #0xCD28
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            movz    x2, #0x52D8
+            movk    x2, #0x726 LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2      // code for System.String:op_Equality(System.String,System.String):bool
+            cbz     w0, G_M000_IG13
+            movz    x0, #0x8A0C
+            movk    x0, #0xAC2 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            mov     w0, #8
+            str     w0, [fp, #0x14]
+            b       G_M000_IG14
+
+G_M000_IG13:                ;; offset=0x022C
+            movz    x0, #0x8A10
+            movk    x0, #0xAC2 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            str     wzr, [fp, #0x14]
+
+G_M000_IG14:                ;; offset=0x0240
+            ldr     w0, [fp, #0x14]
+
+G_M000_IG15:                ;; offset=0x0244
+            ldp     fp, lr, [sp], #0x20
+            ret     lr
+
+; Total bytes of code 588
+
+; Assembly listing for method Program:<<Main>$>g__SwitchString|0_3(System.String):int (Instrumented Tier0)
+; Emitting BLENDED_CODE for arm64 on Apple
+; Instrumented Tier0 code
+; fp based frame
+; partially interruptible
+; compiling with minopt
+
+G_M000_IG01:                ;; offset=0x0000
+            stp     fp, lr, [sp, #-0x30]!
+            mov     fp, sp
+            str     wzr, [fp, #0x24]
+            str     wzr, [fp, #0x20]
+            str     x0, [fp, #0x28]
+
+G_M000_IG02:                ;; offset=0x0014
+            ldr     x0, [fp, #0x28]
+            cbz     x0, G_M000_IG27
+            ldr     x0, [fp, #0x28]
+            ldr     w0, [x0, #0x08]
+            str     w0, [fp, #0x24]
+            ldr     w0, [fp, #0x24]
+            sub     w0, w0, #4
+            str     w0, [fp, #0x18]
+            ldr     w0, [fp, #0x18]
+            cmp     w0, #2
+            bhi     G_M000_IG04
+
+G_M000_IG03:                ;; offset=0x0040
+            ldr     w0, [fp, #0x18]
+            mov     w0, w0
+            adr     x1, [@RWD00]
+            ldr     w1, [x1, x0, LSL #2]
+            adr     x2, [G_M000_IG02]
+            add     x1, x1, x2
+            br      x1
+
+G_M000_IG04:                ;; offset=0x005C
+            movz    x0, #0xD080
+            movk    x0, #0xAC2 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            b       G_M000_IG27
+
+G_M000_IG05:                ;; offset=0x0070
+            ldr     x0, [fp, #0x28]
+            mov     w1, #1
+            ldr     w2, [x0, #0x08]
+            cmp     w1, w2
+            bhs     G_M000_IG30
+            add     x0, x0, w1, UXTW #1
+            add     x0, x0, #12
+            ldrh    w0, [x0]
+            str     w0, [fp, #0x20]
+            ldr     w0, [fp, #0x20]
+            cmp     w0, #97
+            beq     G_M000_IG09
+            ldr     w0, [fp, #0x20]
+            cmp     w0, #107
+            beq     G_M000_IG10
+            ldr     w0, [fp, #0x20]
+            cmp     w0, #112
+            beq     G_M000_IG08
+            movz    x0, #0xD084
+            movk    x0, #0xAC2 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            b       G_M000_IG27
+
+G_M000_IG06:                ;; offset=0x00CC
+            ldr     x0, [fp, #0x28]
+            mov     w1, wzr
+            ldr     w2, [x0, #0x08]
+            cmp     w1, w2
+            bhs     G_M000_IG30
+            add     x0, x0, w1, UXTW #1
+            add     x0, x0, #12
+            ldrh    w0, [x0]
+            str     w0, [fp, #0x20]
+            ldr     w0, [fp, #0x20]
+            cmp     w0, #99
+            beq     G_M000_IG11
+            ldr     w0, [fp, #0x20]
+            cmp     w0, #112
+            beq     G_M000_IG12
+            ldr     w0, [fp, #0x20]
+            cmp     w0, #114
+            beq     G_M000_IG13
+            movz    x0, #0xD088
+            movk    x0, #0xAC2 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            b       G_M000_IG27
+
+G_M000_IG07:                ;; offset=0x0128
+            ldr     x0, [fp, #0x28]
+            mov     w1, wzr
+            ldr     w2, [x0, #0x08]
+            cmp     w1, w2
+            bhs     G_M000_IG30
+            add     x0, x0, w1, UXTW #1
+            add     x0, x0, #12
+            ldrh    w0, [x0]
+            str     w0, [fp, #0x20]
+            ldr     w0, [fp, #0x20]
+            cmp     w0, #100
+            beq     G_M000_IG14
+            ldr     w0, [fp, #0x20]
+            cmp     w0, #114
+            beq     G_M000_IG15
+            movz    x0, #0xD08C
+            movk    x0, #0xAC2 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            b       G_M000_IG27
+
+G_M000_IG08:                ;; offset=0x0178
+            ldr     x0, [fp, #0x28]
+            movz    x1, #0xCC38
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            movz    x2, #0x52D8
+            movk    x2, #0x726 LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2      // code for System.String:op_Equality(System.String,System.String):bool
+            cbnz    w0, G_M000_IG16
+            movz    x0, #0xD090
+            movk    x0, #0xAC2 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            b       G_M000_IG27
+
+G_M000_IG09:                ;; offset=0x01B4
+            ldr     x0, [fp, #0x28]
+            movz    x1, #0xCC78
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            movz    x2, #0x52D8
+            movk    x2, #0x726 LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2      // code for System.String:op_Equality(System.String,System.String):bool
+            cbnz    w0, G_M000_IG20
+            movz    x0, #0xD094
+            movk    x0, #0xAC2 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            b       G_M000_IG27
+
+G_M000_IG10:                ;; offset=0x01F0
+            ldr     x0, [fp, #0x28]
+            movz    x1, #0xCD28
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            movz    x2, #0x52D8
+            movk    x2, #0x726 LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2      // code for System.String:op_Equality(System.String,System.String):bool
+            cbnz    w0, G_M000_IG26
+            movz    x0, #0xD098
+            movk    x0, #0xAC2 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            b       G_M000_IG27
+
+G_M000_IG11:                ;; offset=0x022C
+            ldr     x0, [fp, #0x28]
+            movz    x1, #0xCC58
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            movz    x2, #0x52D8
+            movk    x2, #0x726 LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2      // code for System.String:op_Equality(System.String,System.String):bool
+            cbnz    w0, G_M000_IG18
+            movz    x0, #0xD09C
+            movk    x0, #0xAC2 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            b       G_M000_IG27
+
+G_M000_IG12:                ;; offset=0x0268
+            ldr     x0, [fp, #0x28]
+            movz    x1, #0xCCC0
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            movz    x2, #0x52D8
+            movk    x2, #0x726 LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2      // code for System.String:op_Equality(System.String,System.String):bool
+            cbnz    w0, G_M000_IG23
+            movz    x0, #0xD0A0
+            movk    x0, #0xAC2 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            b       G_M000_IG27
+
+G_M000_IG13:                ;; offset=0x02A4
+            ldr     x0, [fp, #0x28]
+            movz    x1, #0xCD08
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            movz    x2, #0x52D8
+            movk    x2, #0x726 LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2      // code for System.String:op_Equality(System.String,System.String):bool
+            cbnz    w0, G_M000_IG25
+            movz    x0, #0xD0A4
+            movk    x0, #0xAC2 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            b       G_M000_IG27
+
+G_M000_IG14:                ;; offset=0x02E0
+            ldr     x0, [fp, #0x28]
+            movz    x1, #0xCC98
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            movz    x2, #0x52D8
+            movk    x2, #0x726 LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2      // code for System.String:op_Equality(System.String,System.String):bool
+            cbnz    w0, G_M000_IG22
+            movz    x0, #0xD0A8
+            movk    x0, #0xAC2 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            b       G_M000_IG27
+
+G_M000_IG15:                ;; offset=0x031C
+            ldr     x0, [fp, #0x28]
+            movz    x1, #0xCCE0
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            movz    x2, #0x52D8
+            movk    x2, #0x726 LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2      // code for System.String:op_Equality(System.String,System.String):bool
+            cbnz    w0, G_M000_IG24
+            movz    x0, #0xD0AC
+            movk    x0, #0xAC2 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            b       G_M000_IG27
+
+G_M000_IG16:                ;; offset=0x0358
+            movz    x0, #0xD0B0
+            movk    x0, #0xAC2 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            mov     w0, #1
+
+G_M000_IG17:                ;; offset=0x036C
+            ldp     fp, lr, [sp], #0x30
+            ret     lr
+
+G_M000_IG18:                ;; offset=0x0374
+            movz    x0, #0xD0B4
+            movk    x0, #0xAC2 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            mov     w0, #2
+
+G_M000_IG19:                ;; offset=0x0388
+            ldp     fp, lr, [sp], #0x30
+            ret     lr
+
+G_M000_IG20:                ;; offset=0x0390
+            movz    x0, #0xD0B8
+            movk    x0, #0xAC2 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            mov     w0, #3
+
+G_M000_IG21:                ;; offset=0x03A4
+            ldp     fp, lr, [sp], #0x30
+            ret     lr
+
+G_M000_IG22:                ;; offset=0x03AC
+            movz    x0, #0xD0BC
+            movk    x0, #0xAC2 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            mov     w0, #4
+            str     w0, [fp, #0x1C]
+            b       G_M000_IG28
+
+G_M000_IG23:                ;; offset=0x03C8
+            movz    x0, #0xD0C0
+            movk    x0, #0xAC2 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            mov     w0, #5
+            str     w0, [fp, #0x1C]
+            b       G_M000_IG28
+
+G_M000_IG24:                ;; offset=0x03E4
+            movz    x0, #0xD0C4
+            movk    x0, #0xAC2 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            mov     w0, #6
+            str     w0, [fp, #0x1C]
+            b       G_M000_IG28
+
+G_M000_IG25:                ;; offset=0x0400
+            movz    x0, #0xD0C8
+            movk    x0, #0xAC2 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            mov     w0, #7
+            str     w0, [fp, #0x1C]
+            b       G_M000_IG28
+
+G_M000_IG26:                ;; offset=0x041C
+            movz    x0, #0xD0CC
+            movk    x0, #0xAC2 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            mov     w0, #8
+            str     w0, [fp, #0x1C]
+            b       G_M000_IG28
+
+G_M000_IG27:                ;; offset=0x0438
+            movz    x0, #0xD0D0
+            movk    x0, #0xAC2 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            str     wzr, [fp, #0x1C]
+
+G_M000_IG28:                ;; offset=0x044C
+            ldr     w0, [fp, #0x1C]
+
+G_M000_IG29:                ;; offset=0x0450
+            ldp     fp, lr, [sp], #0x30
+            ret     lr
+
+G_M000_IG30:                ;; offset=0x0458
+            bl      CORINFO_HELP_RNGCHKFAIL
+            brk     #0
+
+RWD00   dd      0000005Ch ; case G_M000_IG05
+        dd      000000B8h ; case G_M000_IG06
+        dd      00000114h ; case G_M000_IG07
+
+; Total bytes of code 1120
+
+; Assembly listing for method Program:<<Main>$>g__IfString|0_2(System.String):int (Tier1)
+; Emitting BLENDED_CODE for arm64 on Apple
+; Tier1 code
+; optimized code
+; optimized using Synthesized PGO
+; fp based frame
+; partially interruptible
+; with Synthesized PGO: fgCalledCount is 120404
+; 0 inlinees with PGO data; 8 single block inlinees; 0 inlinees without PGO data
+
+G_M000_IG01:                ;; offset=0x0000
+            stp     fp, lr, [sp, #-0x10]!
+            mov     fp, sp
+
+G_M000_IG02:                ;; offset=0x0008
+            movz    x1, #0xCC38
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            cmp     x0, x1
+            beq     G_M000_IG32
+
+G_M000_IG03:                ;; offset=0x001C
+            cbz     x0, G_M000_IG06
+
+G_M000_IG04:                ;; offset=0x0020
+            ldr     w1, [x0, #0x08]
+            cmp     w1, #4
+            bne     G_M000_IG06
+
+G_M000_IG05:                ;; offset=0x002C
+            ldr     x1, [x0, #0x0C]
+            movz    x2, #111
+            movk    x2, #112 LSL #16
+            movk    x2, #101 LSL #32
+            movk    x2, #110 LSL #48
+            cmp     x1, x2
+            beq     G_M000_IG32
+
+G_M000_IG06:                ;; offset=0x0048
+            movz    x1, #0xCC58
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            cmp     x0, x1
+            beq     G_M000_IG30
+
+G_M000_IG07:                ;; offset=0x005C
+            cbz     x0, G_M000_IG10
+
+G_M000_IG08:                ;; offset=0x0060
+            ldr     w1, [x0, #0x08]
+            cmp     w1, #5
+            bne     G_M000_IG10
+
+G_M000_IG09:                ;; offset=0x006C
+            ldr     x1, [x0, #0x0C]
+            movz    x2, #99
+            movk    x2, #108 LSL #16
+            movk    x2, #111 LSL #32
+            movk    x2, #115 LSL #48
+            eor     x1, x1, x2
+            ldrh    w2, [x0, #0x14]
+            mov     w3, #101
+            eor     w2, w2, w3
+            mov     w2, w2
+            orr     x1, x1, x2
+            cbz     x1, G_M000_IG30
+
+G_M000_IG10:                ;; offset=0x009C
+            movz    x1, #0xCC78
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            cmp     x0, x1
+            beq     G_M000_IG28
+
+G_M000_IG11:                ;; offset=0x00B0
+            cbz     x0, G_M000_IG14
+
+G_M000_IG12:                ;; offset=0x00B4
+            ldr     w1, [x0, #0x08]
+            cmp     w1, #4
+            bne     G_M000_IG14
+
+G_M000_IG13:                ;; offset=0x00C0
+            ldr     x1, [x0, #0x0C]
+            movz    x2, #115
+            movk    x2, #97 LSL #16
+            movk    x2, #118 LSL #32
+            movk    x2, #101 LSL #48
+            cmp     x1, x2
+            beq     G_M000_IG28
+
+G_M000_IG14:                ;; offset=0x00DC
+            movz    x1, #0xCC98
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            cmp     x0, x1
+            beq     G_M000_IG26
+
+G_M000_IG15:                ;; offset=0x00F0
+            cbz     x0, G_M000_IG18
+
+G_M000_IG16:                ;; offset=0x00F4
+            ldr     w1, [x0, #0x08]
+            cmp     w1, #6
+            bne     G_M000_IG18
+
+G_M000_IG17:                ;; offset=0x0100
+            ldr     x1, [x0, #0x0C]
+            movz    x2, #100
+            movk    x2, #101 LSL #16
+            movk    x2, #108 LSL #32
+            movk    x2, #101 LSL #48
+            eor     x1, x1, x2
+            ldr     w2, [x0, #0x14]
+            movz    w3, #116
+            movk    w3, #101 LSL #16
+            eor     w2, w2, w3
+            mov     w2, w2
+            orr     x1, x1, x2
+            cbz     x1, G_M000_IG26
+
+G_M000_IG18:                ;; offset=0x0134
+            movz    x1, #0xCCC0
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            cmp     x0, x1
+            beq     G_M000_IG25
+
+G_M000_IG19:                ;; offset=0x0148
+            cbz     x0, G_M000_IG21
+
+G_M000_IG20:                ;; offset=0x014C
+            ldr     w1, [x0, #0x08]
+            cmp     w1, #5
+            beq     G_M000_IG34
+
+G_M000_IG21:                ;; offset=0x0158
+            movz    x1, #0xCCE0
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            cmp     x0, x1
+            beq     G_M000_IG24
+
+G_M000_IG22:                ;; offset=0x016C
+            cbnz    x0, G_M000_IG35
+
+G_M000_IG23:                ;; offset=0x0170
+            movz    x1, #0xCD08
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            cmp     x0, x1
+            beq     G_M000_IG41
+            b       G_M000_IG37
+
+G_M000_IG24:                ;; offset=0x0188
+            mov     w0, #6
+            b       G_M000_IG27
+
+G_M000_IG25:                ;; offset=0x0190
+            mov     w0, #5
+            b       G_M000_IG27
+
+G_M000_IG26:                ;; offset=0x0198
+            mov     w0, #4
+
+G_M000_IG27:                ;; offset=0x019C
+            ldp     fp, lr, [sp], #0x10
+            ret     lr
+
+G_M000_IG28:                ;; offset=0x01A4
+            mov     w0, #3
+
+G_M000_IG29:                ;; offset=0x01A8
+            ldp     fp, lr, [sp], #0x10
+            ret     lr
+
+G_M000_IG30:                ;; offset=0x01B0
+            mov     w0, #2
+
+G_M000_IG31:                ;; offset=0x01B4
+            ldp     fp, lr, [sp], #0x10
+            ret     lr
+
+G_M000_IG32:                ;; offset=0x01BC
+            mov     w0, #1
+
+G_M000_IG33:                ;; offset=0x01C0
+            ldp     fp, lr, [sp], #0x10
+            ret     lr
+
+G_M000_IG34:                ;; offset=0x01C8
+            ldr     x1, [x0, #0x0C]
+            movz    x2, #112
+            movk    x2, #97 LSL #16
+            movk    x2, #117 LSL #32
+            movk    x2, #115 LSL #48
+            eor     x1, x1, x2
+            ldrh    w2, [x0, #0x14]
+            mov     w3, #101
+            eor     w2, w2, w3
+            mov     w2, w2
+            orr     x1, x1, x2
+            cbnz    x1, G_M000_IG21
+            b       G_M000_IG25
+
+G_M000_IG35:                ;; offset=0x01FC
+            ldr     w1, [x0, #0x08]
+            cmp     w1, #6
+            bne     G_M000_IG23
+
+G_M000_IG36:                ;; offset=0x0208
+            ldr     x1, [x0, #0x0C]
+            movz    x2, #114
+            movk    x2, #101 LSL #16
+            movk    x2, #115 LSL #32
+            movk    x2, #117 LSL #48
+            eor     x1, x1, x2
+            ldr     w2, [x0, #0x14]
+            movz    w3, #109
+            movk    w3, #101 LSL #16
+            eor     w2, w2, w3
+            mov     w2, w2
+            orr     x1, x1, x2
+            cbnz    x1, G_M000_IG23
+            b       G_M000_IG24
+
+G_M000_IG37:                ;; offset=0x0240
+            cbz     x0, G_M000_IG40
+
+G_M000_IG38:                ;; offset=0x0244
+            ldr     w1, [x0, #0x08]
+            cmp     w1, #5
+            bne     G_M000_IG40
+
+G_M000_IG39:                ;; offset=0x0250
+            ldr     x1, [x0, #0x0C]
+            movz    x2, #114
+            movk    x2, #101 LSL #16
+            movk    x2, #116 LSL #32
+            movk    x2, #114 LSL #48
+            eor     x1, x1, x2
+            ldrh    w2, [x0, #0x14]
+            mov     w3, #121
+            eor     w2, w2, w3
+            mov     w2, w2
+            orr     x1, x1, x2
+            cbz     x1, G_M000_IG41
+
+G_M000_IG40:                ;; offset=0x0280
+            movz    x1, #0xCD28
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            cmp     x0, x1
+            bne     G_M000_IG43
+            b       G_M000_IG42
+
+G_M000_IG41:                ;; offset=0x0298
+            mov     w0, #7
+            b       G_M000_IG27
+
+G_M000_IG42:                ;; offset=0x02A0
+            mov     w0, #8
+            b       G_M000_IG27
+
+G_M000_IG43:                ;; offset=0x02A8
+            cbz     x0, G_M000_IG46
+
+G_M000_IG44:                ;; offset=0x02AC
+            ldr     w1, [x0, #0x08]
+            cmp     w1, #4
+            bne     G_M000_IG46
+
+G_M000_IG45:                ;; offset=0x02B8
+            ldr     x0, [x0, #0x0C]
+            movz    x1, #115
+            movk    x1, #107 LSL #16
+            movk    x1, #105 LSL #32
+            movk    x1, #112 LSL #48
+            cmp     x0, x1
+            beq     G_M000_IG42
+
+G_M000_IG46:                ;; offset=0x02D4
+            mov     w0, wzr
+            b       G_M000_IG27
+
+; Total bytes of code 732
+
+; Assembly listing for method Program:<<Main>$>g__SwitchString|0_3(System.String):int (Tier1)
+; Emitting BLENDED_CODE for arm64 on Apple
+; Tier1 code
+; optimized code
+; optimized using Synthesized PGO
+; fp based frame
+; partially interruptible
+; with Synthesized PGO: fgCalledCount is 1226
+; 0 inlinees with PGO data; 8 single block inlinees; 0 inlinees without PGO data
+
+G_M000_IG01:                ;; offset=0x0000
+            stp     fp, lr, [sp, #-0x10]!
+            mov     fp, sp
+
+G_M000_IG02:                ;; offset=0x0008
+            cbz     x0, G_M000_IG33
+            ldr     w1, [x0, #0x08]
+            sub     w1, w1, #4
+            cmp     w1, #2
+            bhi     G_M000_IG33
+
+G_M000_IG03:                ;; offset=0x001C
+            mov     w1, w1
+            adr     x2, [@RWD00]
+            ldr     w2, [x2, x1, LSL #2]
+            adr     x3, [G_M000_IG02]
+            add     x2, x2, x3
+            br      x2
+
+G_M000_IG04:                ;; offset=0x0034
+            ldrh    w1, [x0, #0x0C]
+            cmp     w1, #99
+            beq     G_M000_IG16
+
+G_M000_IG05:                ;; offset=0x0040
+            cmp     w1, #112
+            beq     G_M000_IG13
+
+G_M000_IG06:                ;; offset=0x0048
+            cmp     w1, #114
+            bne     G_M000_IG33
+            movz    x1, #0xCD08
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            cmp     x0, x1
+            beq     G_M000_IG08
+
+G_M000_IG07:                ;; offset=0x0064
+            ldr     x1, [x0, #0x0C]
+            movz    x2, #114
+            movk    x2, #101 LSL #16
+            movk    x2, #116 LSL #32
+            movk    x2, #114 LSL #48
+            eor     x1, x1, x2
+            ldrh    w0, [x0, #0x14]
+            mov     w2, #121
+            eor     w0, w0, w2
+            mov     w0, w0
+            orr     x0, x1, x0
+            cbnz    x0, G_M000_IG33
+
+G_M000_IG08:                ;; offset=0x0094
+            mov     w0, #7
+
+G_M000_IG09:                ;; offset=0x0098
+            ldp     fp, lr, [sp], #0x10
+            ret     lr
+
+G_M000_IG10:                ;; offset=0x00A0
+            movz    x1, #0xCC98
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            cmp     x0, x1
+            beq     G_M000_IG12
+
+G_M000_IG11:                ;; offset=0x00B4
+            ldr     x1, [x0, #0x0C]
+            movz    x2, #100
+            movk    x2, #101 LSL #16
+            movk    x2, #108 LSL #32
+            movk    x2, #101 LSL #48
+            eor     x1, x1, x2
+            ldr     w0, [x0, #0x14]
+            movz    w2, #116
+            movk    w2, #101 LSL #16
+            eor     w0, w0, w2
+            mov     w0, w0
+            orr     x0, x1, x0
+            cbnz    x0, G_M000_IG33
+
+G_M000_IG12:                ;; offset=0x00E8
+            mov     w0, #4
+            b       G_M000_IG09
+
+G_M000_IG13:                ;; offset=0x00F0
+            movz    x1, #0xCCC0
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            cmp     x0, x1
+            beq     G_M000_IG15
+
+G_M000_IG14:                ;; offset=0x0104
+            ldr     x1, [x0, #0x0C]
+            movz    x2, #112
+            movk    x2, #97 LSL #16
+            movk    x2, #117 LSL #32
+            movk    x2, #115 LSL #48
+            eor     x1, x1, x2
+            ldrh    w0, [x0, #0x14]
+            mov     w2, #101
+            eor     w0, w0, w2
+            mov     w0, w0
+            orr     x0, x1, x0
+            cbnz    x0, G_M000_IG33
+
+G_M000_IG15:                ;; offset=0x0134
+            mov     w0, #5
+            b       G_M000_IG09
+
+G_M000_IG16:                ;; offset=0x013C
+            movz    x1, #0xCC58
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            cmp     x0, x1
+            beq     G_M000_IG18
+
+G_M000_IG17:                ;; offset=0x0150
+            ldr     x1, [x0, #0x0C]
+            movz    x2, #99
+            movk    x2, #108 LSL #16
+            movk    x2, #111 LSL #32
+            movk    x2, #115 LSL #48
+            eor     x1, x1, x2
+            ldrh    w0, [x0, #0x14]
+            mov     w2, #101
+            eor     w0, w0, w2
+            mov     w0, w0
+            orr     x0, x1, x0
+            cbnz    x0, G_M000_IG33
+
+G_M000_IG18:                ;; offset=0x0180
+            mov     w0, #2
+
+G_M000_IG19:                ;; offset=0x0184
+            ldp     fp, lr, [sp], #0x10
+            ret     lr
+
+G_M000_IG20:                ;; offset=0x018C
+            ldrh    w1, [x0, #0x0E]
+            cmp     w1, #97
+            beq     G_M000_IG29
+
+G_M000_IG21:                ;; offset=0x0198
+            cmp     w1, #107
+            beq     G_M000_IG26
+
+G_M000_IG22:                ;; offset=0x01A0
+            cmp     w1, #112
+            bne     G_M000_IG33
+            movz    x1, #0xCC38
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            cmp     x0, x1
+            beq     G_M000_IG24
+
+G_M000_IG23:                ;; offset=0x01BC
+            ldr     x0, [x0, #0x0C]
+            movz    x1, #111
+            movk    x1, #112 LSL #16
+            movk    x1, #101 LSL #32
+            movk    x1, #110 LSL #48
+            cmp     x0, x1
+            bne     G_M000_IG33
+
+G_M000_IG24:                ;; offset=0x01D8
+            mov     w0, #1
+
+G_M000_IG25:                ;; offset=0x01DC
+            ldp     fp, lr, [sp], #0x10
+            ret     lr
+
+G_M000_IG26:                ;; offset=0x01E4
+            movz    x1, #0xCD28
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            cmp     x0, x1
+            beq     G_M000_IG28
+
+G_M000_IG27:                ;; offset=0x01F8
+            ldr     x0, [x0, #0x0C]
+            movz    x1, #115
+            movk    x1, #107 LSL #16
+            movk    x1, #105 LSL #32
+            movk    x1, #112 LSL #48
+            cmp     x0, x1
+            bne     G_M000_IG33
+
+G_M000_IG28:                ;; offset=0x0214
+            mov     w0, #8
+            b       G_M000_IG09
+
+G_M000_IG29:                ;; offset=0x021C
+            movz    x1, #0xCC78
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            cmp     x0, x1
+            beq     G_M000_IG31
+
+G_M000_IG30:                ;; offset=0x0230
+            ldr     x0, [x0, #0x0C]
+            movz    x1, #115
+            movk    x1, #97 LSL #16
+            movk    x1, #118 LSL #32
+            movk    x1, #101 LSL #48
+            cmp     x0, x1
+            bne     G_M000_IG33
+
+G_M000_IG31:                ;; offset=0x024C
+            mov     w0, #3
+
+G_M000_IG32:                ;; offset=0x0250
+            ldp     fp, lr, [sp], #0x10
+            ret     lr
+
+G_M000_IG33:                ;; offset=0x0258
+            mov     w0, wzr
+            b       G_M000_IG09
+
+G_M000_IG34:                ;; offset=0x0260
+            ldrh    w1, [x0, #0x0C]
+            cmp     w1, #100
+            beq     G_M000_IG10
+
+G_M000_IG35:                ;; offset=0x026C
+            cmp     w1, #114
+            bne     G_M000_IG33
+            movz    x1, #0xCCE0
+            movk    x1, #0x739 LSL #16
+            movk    x1, #1 LSL #32
+            cmp     x0, x1
+            beq     G_M000_IG37
+
+G_M000_IG36:                ;; offset=0x0288
+            ldr     x1, [x0, #0x0C]
+            movz    x2, #114
+            movk    x2, #101 LSL #16
+            movk    x2, #115 LSL #32
+            movk    x2, #117 LSL #48
+            eor     x1, x1, x2
+            ldr     w0, [x0, #0x14]
+            movz    w2, #109
+            movk    w2, #101 LSL #16
+            eor     w0, w0, w2
+            mov     w0, w0
+            orr     x0, x1, x0
+            cbnz    x0, G_M000_IG33
+
+G_M000_IG37:                ;; offset=0x02BC
+            mov     w0, #6
+            b       G_M000_IG09
+
+RWD00   dd      00000184h ; case G_M000_IG20
+        dd      0000002Ch ; case G_M000_IG04
+        dd      00000258h ; case G_M000_IG34
+
+; Total bytes of code 708

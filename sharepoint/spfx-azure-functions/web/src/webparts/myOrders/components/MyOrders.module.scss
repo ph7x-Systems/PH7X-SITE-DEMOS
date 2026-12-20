@@ -1,0 +1,62 @@
+.myOrders {
+  color: "[theme:bodyText, default: #323130]";
+  font-size: 14px;
+}
+
+.heading {
+  margin: 0 0 12px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.status {
+  margin: 0 0 8px;
+}
+
+.administrator {
+  display: block;
+  margin-top: 4px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 8px 0;
+
+  th,
+  td {
+    padding: 8px 8px 8px 0;
+    text-align: start;
+    border-bottom: 1px solid "[theme:neutralLight, default: #edebe9]";
+    overflow-wrap: anywhere;
+  }
+
+  th {
+    font-weight: 600;
+  }
+}
+
+.number {
+  text-align: end !important;
+  white-space: nowrap;
+}
+
+.visuallyHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}

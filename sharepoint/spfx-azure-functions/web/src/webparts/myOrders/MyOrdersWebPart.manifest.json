@@ -1,0 +1,28 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "9245ceae-a670-498f-b63e-74bab83f4396",
+  "alias": "MyOrdersWebPart",
+  "componentType": "WebPart",
+
+  // The "*" signifies that the version should be taken from the package.json
+  "version": "*",
+  "manifestVersion": 2,
+
+  // This web part runs no script supplied by an author, so it does not need custom script.
+  "requiresCustomScript": false,
+  "supportedHosts": ["SharePointWebPart", "SharePointFullPage"],
+  "supportsThemeVariants": true,
+
+  "preconfiguredEntries": [{
+    "groupId": "5c03119e-3074-46fd-976b-c60198311f70", // Advanced
+    "group": { "default": "Advanced" },
+    "title": { "default": "My orders" },
+    "description": { "default": "Shows the signed-in user's orders from an Azure Function protected by Microsoft Entra ID." },
+    "officeFabricIconFontName": "ShoppingCart",
+    "properties": {
+      "apiBaseUrl": "https://contoso-orders.azurewebsites.net",
+      "apiResource": "api://00000000-0000-0000-0000-000000000000",
+      "timeoutSeconds": 10
+    }
+  }]
+}

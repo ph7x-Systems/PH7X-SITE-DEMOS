@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SupportTriage/SupportTriage.csproj" />
+    <Project Path="src/SupportTriage.Cli/SupportTriage.Cli.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SupportTriage.Tests/SupportTriage.Tests.csproj" />
+  </Folder>
+</Solution>

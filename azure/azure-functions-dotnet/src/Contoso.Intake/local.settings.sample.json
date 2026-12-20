@@ -1,0 +1,12 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "FUNCTIONS_WORKER_RUNTIME": "dotnet-isolated",
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "IntakeStorage": "UseDevelopmentStorage=true",
+    "Intake__MaxBodyBytes": "16384",
+    "Intake__CreateMissingResources": "true",
+    "Processing__ProcessingTimeout": "00:02:00",
+    "Processing__ClaimLease": "00:06:00"
+  }
+}

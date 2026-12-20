@@ -1,0 +1,14 @@
+<Project Sdk="Azure.Functions.Sdk">
+  <PropertyGroup>
+    <RootNamespace>Contoso.Orders</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Azure.Functions.Worker" />
+    <PackageReference Include="Microsoft.Azure.Functions.Worker.Extensions.Http.AspNetCore" />
+    <PackageReference Include="Microsoft.IdentityModel.JsonWebTokens" />
+    <PackageReference Include="Microsoft.IdentityModel.Protocols.OpenIdConnect" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="Contoso.Orders.Tests" />
+  </ItemGroup>
+</Project>

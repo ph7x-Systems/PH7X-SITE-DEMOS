@@ -1,0 +1,14 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "FUNCTIONS_WORKER_RUNTIME": "dotnet-isolated",
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "EntraApi__TenantId": "REPLACE-WITH-YOUR-DIRECTORY-TENANT-ID",
+    "EntraApi__ClientId": "REPLACE-WITH-THE-API-APPLICATION-CLIENT-ID",
+    "EntraApi__RequiredScope": "Orders.Read"
+  },
+  "Host": {
+    "CORS": "https://contoso.sharepoint.com",
+    "CORSCredentials": false
+  }
+}

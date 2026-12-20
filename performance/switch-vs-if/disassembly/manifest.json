@@ -1,0 +1,66 @@
+{
+  "captured_on": "2026-12-20",
+  "recorded_at_utc": "2026-12-20T14:53:44.461466+00:00",
+  "host": {
+    "os": "macOS 27.2.1",
+    "build": "26B131",
+    "cpu": "Apple M4",
+    "architecture": "arm64",
+    "logical_cpus": 10,
+    "memory_bytes": 25769803776
+  },
+  "node": "22.23.5",
+  "v8": "12.4.254.21-node.57",
+  "dotnet_sdk": "11.0.101",
+  "dotnet_runtime": "11.0.1",
+  "configuration": "Release; default tiering; diagnostic flags only",
+  "timing_policy": "Diagnostic runs are separate from results.json; their timings are not used in article tables.",
+  "source_and_evidence_sha256": {
+    "node/benchmark.mjs": "d913026ecf0501886d99a6a50d392750c08448eac88de0b1c5a73c72b851c944",
+    "csharp/Program.cs": "5359814c3d8577d78ea6b9cabebcfa5a196407e232b4dbdd8940f01341751b8b",
+    "csharp/SwitchVsIf.csproj": "6a06403d3b3842ebedb8b2a9c666eb7ed3a8766e3e0440fb5623091ee7825c41",
+    "disassembly/node-arm64.txt": "aaad0acaaa90eb29135247f25dde18015f04ef86aa5b05b364edd6d3f8547a08",
+    "disassembly/dotnet-arm64.txt": "60315e5e4012fb669db35db429edc12b32b9143bc36e3a56f86e71b510475a90"
+  },
+  "node_string_dispatch": {
+    "first_offset": "0x54",
+    "last_offset": "0xb0",
+    "identical_instruction_words": 24
+  },
+  "input_counts_in_case_order_0_to_7_then_default": {
+    "mixed": [
+      8330,
+      8201,
+      8133,
+      8051,
+      8321,
+      8037,
+      8138,
+      6211,
+      2114
+    ],
+    "hot first": [
+      57334,
+      0,
+      0,
+      0,
+      2112,
+      1979,
+      1997,
+      0,
+      2114
+    ],
+    "hot last": [
+      0,
+      0,
+      0,
+      0,
+      2112,
+      1979,
+      1997,
+      57334,
+      2114
+    ]
+  },
+  "normalization": "Tabs expanded to spaces; trailing whitespace and final blank lines removed. Instructions and addresses unchanged."
+}

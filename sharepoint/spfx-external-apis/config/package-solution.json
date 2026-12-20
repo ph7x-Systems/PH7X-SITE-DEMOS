@@ -1,0 +1,49 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "spfx-external-apis-client-side-solution",
+    "id": "c35c9bdd-e8d3-4a3e-bd05-4d786f4c073f",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "webApiPermissionRequests": [
+      {
+        "resource": "REPLACE-WITH-YOUR-API-DISPLAY-NAME",
+        "scope": "Items.Read"
+      },
+      {
+        "resource": "Microsoft Graph",
+        "scope": "Sites.Read.All"
+      }
+    ],
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.24.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "Calls external REST APIs from SPFx through one service layer."
+      },
+      "longDescription": {
+        "default": "A demonstration web part: a public API through HttpClient, an API protected by Microsoft Entra ID through AadHttpClient, Microsoft Graph through MSGraphClientV3 and SharePoint REST through SPHttpClient."
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "spfx-external-apis Feature",
+        "description": "The feature that activates elements of the spfx-external-apis solution.",
+        "id": "6ee4c4b7-479a-4686-889f-1fd2094575d7",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/spfx-external-apis.sppkg"
+  }
+}

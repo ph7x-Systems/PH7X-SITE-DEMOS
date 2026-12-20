@@ -1,0 +1,18 @@
+{
+  // Compiles the service layer and the tests for Node.js. The SPFx build uses tsconfig.json and never
+  // sees the tests; these tests never see the SPFx clients, which cannot run outside SharePoint.
+  "compilerOptions": {
+    "target": "es2022",
+    "module": "node16",
+    "moduleResolution": "node16",
+    "lib": ["es2022", "dom"],
+    "types": ["node"],
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "noEmitOnError": true,
+    "rootDir": ".",
+    "outDir": "temp/test-build"
+  },
+  "include": ["tests/**/*.ts"]
+}

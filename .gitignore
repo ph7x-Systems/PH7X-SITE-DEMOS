@@ -1,0 +1,6 @@
+bin/
+obj/
+node_modules/
+local.settings.json
+.env
+/performance/switch-vs-if/local/
