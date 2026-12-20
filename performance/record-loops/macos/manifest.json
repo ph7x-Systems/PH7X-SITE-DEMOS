@@ -1,0 +1,18 @@
+{
+  "host": "Apple M4, macOS 27.2.1 (26B131), native arm64",
+  "load_one_minute_before_after": [
+    4.24,
+    3.66
+  ],
+  "timing": "Default tiering, no diagnostic flags. Sequential runs without concurrent builds. Shared machine, no CPU pinning.",
+  "diagnostics_utc": [
+    "2026-12-20T18:06:07Z",
+    "2026-12-20T18:06:11Z"
+  ],
+  "normalization": "Expanded tabs, removed trailing whitespace and final blank lines. Excluded timing JSON from Node.js diagnostic output.",
+  "sha256": {
+    "dotnet-arm64.txt": "326acab03596130d7a9c061268accc8c10bae575c75ca785e437fcd523b32a0a",
+    "node-arm64.txt": "3f6090777c67cf2c28b2e7119bcfbfa5088af6844f4ccf29db98cbc7753c0361",
+    "results.json": "c9cba12925ffdc49685644b9600c2e79fec9eb76ab1e440de346e9fa19ebcac3"
+  }
+}

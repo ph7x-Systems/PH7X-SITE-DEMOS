@@ -20,6 +20,7 @@ The MIT licence covers original example code. Third-party components retain thei
 
 ## Performance
 
+- [For, foreach, LINQ or Span? A Million Invoices in C# and Node.js](performance/record-loops/) · [Article](https://ph7x.com/blog/for-foreach-linq-span-node-csharp/)
 - [Switch vs if/else in Node.js and C#: Six Workloads Measured](performance/switch-vs-if/) · [Article](https://ph7x.com/blog/switch-vs-if-node-csharp/)
 
 ## SharePoint

@@ -1,0 +1,1603 @@
+; Assembly listing for method Loops:Indexed(int[]):int (Instrumented Tier0)
+; Emitting BLENDED_CODE for generic ARM64 on Apple
+; Instrumented Tier0 code
+; fp based frame
+; fully interruptible
+; compiling with minopt
+
+G_M000_IG01:                ;; offset=0x0000
+            stp     fp, lr, [sp, #-0x30]!
+            mov     fp, sp
+            str     wzr, [fp, #0x24]
+            str     wzr, [fp, #0x20]
+            str     x0, [fp, #0x28]
+
+G_M000_IG02:                ;; offset=0x0014
+            mov     w0, #0x3E8
+            str     w0, [fp, #0x18]
+            str     wzr, [fp, #0x24]
+            str     wzr, [fp, #0x20]
+            b       G_M000_IG05
+
+G_M000_IG03:                ;; offset=0x0028
+            ldr     x0, [fp, #0x28]
+            ldr     w1, [fp, #0x20]
+            ldr     w2, [x0, #0x08]
+            cmp     w1, w2
+            bhs     G_M000_IG09
+            add     x0, x0, w1, UXTW #2
+            add     x0, x0, #16
+            ldr     w0, [x0]
+            cmp     w0, #500
+            ble     G_M000_IG04
+            movz    x0, #0x1708
+            movk    x0, #0x81D LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            ldr     x0, [fp, #0x28]
+            ldr     w1, [fp, #0x20]
+            ldr     w2, [x0, #0x08]
+            cmp     w1, w2
+            bhs     G_M000_IG09
+            add     x0, x0, w1, UXTW #2
+            add     x0, x0, #16
+            ldr     w0, [x0]
+            ldr     w1, [fp, #0x24]
+            add     w0, w0, w1
+            str     w0, [fp, #0x24]
+
+G_M000_IG04:                ;; offset=0x008C
+            movz    x0, #0x170C
+            movk    x0, #0x81D LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            ldr     w0, [fp, #0x20]
+            add     w0, w0, #1
+            str     w0, [fp, #0x20]
+
+G_M000_IG05:                ;; offset=0x00A8
+            ldr     w0, [fp, #0x18]
+            sub     w0, w0, #1
+            str     w0, [fp, #0x18]
+            ldr     w0, [fp, #0x18]
+            cmp     w0, #0
+            bgt     G_M000_IG07
+
+G_M000_IG06:                ;; offset=0x00C0
+            add     x0, fp, #24
+            mov     w1, #26
+            bl      CORINFO_HELP_PATCHPOINT
+
+G_M000_IG07:                ;; offset=0x00CC
+            ldr     x0, [fp, #0x28]
+            ldr     w0, [x0, #0x08]
+            ldr     w1, [fp, #0x20]
+            cmp     w0, w1
+            bgt     G_M000_IG03
+            movz    x0, #0x1710
+            movk    x0, #0x81D LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            ldr     w0, [fp, #0x24]
+
+G_M000_IG08:                ;; offset=0x00F4
+            ldp     fp, lr, [sp], #0x30
+            ret     lr
+
+G_M000_IG09:                ;; offset=0x00FC
+            bl      CORINFO_HELP_RNGCHKFAIL
+            brk     #0
+
+; Total bytes of code 260
+
+; Assembly listing for method Loops:Each(int[]):int (Instrumented Tier0)
+; Emitting BLENDED_CODE for generic ARM64 on Apple
+; Instrumented Tier0 code
+; fp based frame
+; fully interruptible
+; compiling with minopt
+
+G_M000_IG01:                ;; offset=0x0000
+            stp     fp, lr, [sp, #-0x40]!
+            mov     fp, sp
+            str     wzr, [fp, #0x34]
+            str     xzr, [fp, #0x28]
+            str     wzr, [fp, #0x24]
+            str     wzr, [fp, #0x20]
+            str     x0, [fp, #0x38]
+
+G_M000_IG02:                ;; offset=0x001C
+            mov     w0, #0x3E8
+            str     w0, [fp, #0x18]
+            str     wzr, [fp, #0x34]
+            ldr     x0, [fp, #0x38]
+            str     x0, [fp, #0x28]
+            str     wzr, [fp, #0x24]
+            b       G_M000_IG05
+
+G_M000_IG03:                ;; offset=0x0038
+            ldr     x0, [fp, #0x28]
+            ldr     w1, [fp, #0x24]
+            ldr     w2, [x0, #0x08]
+            cmp     w1, w2
+            bhs     G_M000_IG09
+            add     x0, x0, w1, UXTW #2
+            add     x0, x0, #16
+            ldr     w0, [x0]
+            str     w0, [fp, #0x20]
+            ldr     w0, [fp, #0x20]
+            cmp     w0, #500
+            ble     G_M000_IG04
+            movz    x0, #0xBD88
+            movk    x0, #0x81D LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            ldr     w0, [fp, #0x34]
+            ldr     w1, [fp, #0x20]
+            add     w0, w0, w1
+            str     w0, [fp, #0x34]
+
+G_M000_IG04:                ;; offset=0x0088
+            movz    x0, #0xBD8C
+            movk    x0, #0x81D LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            ldr     w0, [fp, #0x24]
+            add     w0, w0, #1
+            str     w0, [fp, #0x24]
+
+G_M000_IG05:                ;; offset=0x00A4
+            ldr     w0, [fp, #0x18]
+            sub     w0, w0, #1
+            str     w0, [fp, #0x18]
+            ldr     w0, [fp, #0x18]
+            cmp     w0, #0
+            bgt     G_M000_IG07
+
+G_M000_IG06:                ;; offset=0x00BC
+            add     x0, fp, #24
+            mov     w1, #28
+            bl      CORINFO_HELP_PATCHPOINT
+
+G_M000_IG07:                ;; offset=0x00C8
+            ldr     x0, [fp, #0x28]
+            ldr     w0, [x0, #0x08]
+            ldr     w1, [fp, #0x24]
+            cmp     w0, w1
+            bgt     G_M000_IG03
+            movz    x0, #0xBD90
+            movk    x0, #0x81D LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            ldr     w0, [fp, #0x34]
+
+G_M000_IG08:                ;; offset=0x00F0
+            ldp     fp, lr, [sp], #0x40
+            ret     lr
+
+G_M000_IG09:                ;; offset=0x00F8
+            bl      CORINFO_HELP_RNGCHKFAIL
+            brk     #0
+
+; Total bytes of code 256
+
+; Assembly listing for method Loops:SpanLoop(int[]):int (Instrumented Tier0)
+; Emitting BLENDED_CODE for generic ARM64 on Apple
+; Instrumented Tier0 code
+; fp based frame
+; fully interruptible
+; compiling with minopt
+
+G_M000_IG01:                ;; offset=0x0000
+            stp     fp, lr, [sp, #-0x50]!
+            mov     fp, sp
+            add     x9, fp, #24
+            movi    v16.16b, #0
+            stp     q16, q16, [x9]
+            stp     xzr, xzr, [x9, #0x20]
+            str     x0, [fp, #0x48]
+
+G_M000_IG02:                ;; offset=0x001C
+            mov     w0, #0x3E8
+            str     w0, [fp, #0x10]
+            str     wzr, [fp, #0x44]
+            ldr     x0, [fp, #0x48]
+            movz    x1, #0xEB98
+            movk    x1, #0x7B6 LSL #16
+            movk    x1, #1 LSL #32
+            ldr     x1, [x1]
+            blr     x1
+            str     x0, [fp, #0x18]
+            str     x1, [fp, #0x20]
+
+G_M000_IG03:                ;; offset=0x0048
+            ldp     x0, x1, [fp, #0x18]
+            stp     x0, x1, [fp, #0x30]
+
+G_M000_IG04:                ;; offset=0x0050
+            str     wzr, [fp, #0x2C]
+            b       G_M000_IG07
+
+G_M000_IG05:                ;; offset=0x0058
+            ldr     w0, [fp, #0x2C]
+            ldr     w1, [fp, #0x38]
+            cmp     w0, w1
+            bhs     G_M000_IG11
+            ldr     w0, [fp, #0x2C]
+            mov     w0, w0
+            ldr     x1, [fp, #0x30]
+            ldr     w0, [x1, x0, LSL #2]
+            str     w0, [fp, #0x28]
+            ldr     w0, [fp, #0x28]
+            cmp     w0, #500
+            ble     G_M000_IG06
+            movz    x0, #0xBE30
+            movk    x0, #0x81D LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            ldr     w0, [fp, #0x44]
+            ldr     w1, [fp, #0x28]
+            add     w0, w0, w1
+            str     w0, [fp, #0x44]
+
+G_M000_IG06:                ;; offset=0x00A8
+            movz    x0, #0xBE34
+            movk    x0, #0x81D LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            ldr     w0, [fp, #0x2C]
+            add     w0, w0, #1
+            str     w0, [fp, #0x2C]
+
+G_M000_IG07:                ;; offset=0x00C4
+            ldr     w0, [fp, #0x10]
+            sub     w0, w0, #1
+            str     w0, [fp, #0x10]
+            ldr     w0, [fp, #0x10]
+            cmp     w0, #0
+            bgt     G_M000_IG09
+
+G_M000_IG08:                ;; offset=0x00DC
+            add     x0, fp, #16
+            mov     w1, #39
+            bl      CORINFO_HELP_PATCHPOINT
+
+G_M000_IG09:                ;; offset=0x00E8
+            ldr     w0, [fp, #0x2C]
+            ldr     w1, [fp, #0x38]
+            cmp     w0, w1
+            blt     G_M000_IG05
+            movz    x0, #0xBE38
+            movk    x0, #0x81D LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            ldr     w0, [fp, #0x44]
+
+G_M000_IG10:                ;; offset=0x010C
+            ldp     fp, lr, [sp], #0x50
+            ret     lr
+
+G_M000_IG11:                ;; offset=0x0114
+            bl      CORINFO_HELP_RNGCHKFAIL
+            brk     #0
+
+; Total bytes of code 284
+
+; Assembly listing for method Loops:SpanLoop(int[]):int (Instrumented Tier0)
+; Emitting BLENDED_CODE for generic ARM64 on Apple
+; Instrumented Tier0 code
+; fp based frame
+; fully interruptible
+; compiling with minopt
+
+G_M000_IG01:                ;; offset=0x0000
+            stp     fp, lr, [sp, #-0x50]!
+            mov     fp, sp
+            add     x9, fp, #24
+            movi    v16.16b, #0
+            stp     q16, q16, [x9]
+            stp     xzr, xzr, [x9, #0x20]
+            str     x0, [fp, #0x48]
+
+G_M000_IG02:                ;; offset=0x001C
+            mov     w0, #0x3E8
+            str     w0, [fp, #0x10]
+            str     wzr, [fp, #0x44]
+            ldr     x0, [fp, #0x48]
+            movz    x1, #0xEB98
+            movk    x1, #0x7B6 LSL #16
+            movk    x1, #1 LSL #32
+            ldr     x1, [x1]
+            blr     x1
+            str     x0, [fp, #0x18]
+            str     x1, [fp, #0x20]
+
+G_M000_IG03:                ;; offset=0x0048
+            ldp     x0, x1, [fp, #0x18]
+            stp     x0, x1, [fp, #0x30]
+
+G_M000_IG04:                ;; offset=0x0050
+            str     wzr, [fp, #0x2C]
+            b       G_M000_IG07
+
+G_M000_IG05:                ;; offset=0x0058
+            ldr     w0, [fp, #0x2C]
+            ldr     w1, [fp, #0x38]
+            cmp     w0, w1
+            bhs     G_M000_IG11
+            ldr     w0, [fp, #0x2C]
+            mov     w0, w0
+            ldr     x1, [fp, #0x30]
+            ldr     w0, [x1, x0, LSL #2]
+            str     w0, [fp, #0x28]
+            ldr     w0, [fp, #0x28]
+            cmp     w0, #500
+            ble     G_M000_IG06
+            movz    x0, #0xBE30
+            movk    x0, #0x81D LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            ldr     w0, [fp, #0x44]
+            ldr     w1, [fp, #0x28]
+            add     w0, w0, w1
+            str     w0, [fp, #0x44]
+
+G_M000_IG06:                ;; offset=0x00A8
+            movz    x0, #0xBE34
+            movk    x0, #0x81D LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            ldr     w0, [fp, #0x2C]
+            add     w0, w0, #1
+            str     w0, [fp, #0x2C]
+
+G_M000_IG07:                ;; offset=0x00C4
+            ldr     w0, [fp, #0x10]
+            sub     w0, w0, #1
+            str     w0, [fp, #0x10]
+            ldr     w0, [fp, #0x10]
+            cmp     w0, #0
+            bgt     G_M000_IG09
+
+G_M000_IG08:                ;; offset=0x00DC
+            add     x0, fp, #16
+            mov     w1, #39
+            bl      CORINFO_HELP_PATCHPOINT
+
+G_M000_IG09:                ;; offset=0x00E8
+            ldr     w0, [fp, #0x2C]
+            ldr     w1, [fp, #0x38]
+            cmp     w0, w1
+            blt     G_M000_IG05
+            movz    x0, #0xBE38
+            movk    x0, #0x81D LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            ldr     w0, [fp, #0x44]
+
+G_M000_IG10:                ;; offset=0x010C
+            ldp     fp, lr, [sp], #0x50
+            ret     lr
+
+G_M000_IG11:                ;; offset=0x0114
+            bl      CORINFO_HELP_RNGCHKFAIL
+            brk     #0
+
+; Total bytes of code 284
+
+; Assembly listing for method Loops:SpanLoop(int[]):int (Tier1)
+; Emitting BLENDED_CODE for generic ARM64 on Apple
+; Tier1 code
+; optimized code
+; optimized using Synthesized PGO
+; fp based frame
+; fully interruptible
+; with Synthesized PGO: fgCalledCount is 942464
+; 1 inlinees with PGO data; 1 single block inlinees; 0 inlinees without PGO data
+
+G_M000_IG01:                ;; offset=0x0000
+            stp     fp, lr, [sp, #-0x10]!
+            mov     fp, sp
+
+G_M000_IG02:                ;; offset=0x0008
+            mov     w1, wzr
+            cbz     x0, G_M000_IG10
+            add     x2, x0, #16
+            ldr     w0, [x0, #0x08]
+
+G_M000_IG03:                ;; offset=0x0018
+            cmp     w0, #0
+            ble     G_M000_IG08
+
+G_M000_IG04:                ;; offset=0x0020
+            mov     x3, xzr
+            b       G_M000_IG07
+            align   [0 bytes for IG05]
+            align   [0 bytes]
+            align   [0 bytes]
+            align   [0 bytes]
+
+G_M000_IG05:                ;; offset=0x0028
+            add     w1, w1, w4
+
+G_M000_IG06:                ;; offset=0x002C
+            sub     w0, w0, #1
+            cbz     w0, G_M000_IG08
+
+G_M000_IG07:                ;; offset=0x0034
+            ldr     w4, [x2, x3]
+            add     x3, x3, #4
+            cmp     w4, #500
+            ble     G_M000_IG06
+            b       G_M000_IG05
+
+G_M000_IG08:                ;; offset=0x0048
+            mov     w0, w1
+
+G_M000_IG09:                ;; offset=0x004C
+            ldp     fp, lr, [sp], #0x10
+            ret     lr
+
+G_M000_IG10:                ;; offset=0x0054
+            mov     x2, xzr
+            mov     w0, wzr
+            b       G_M000_IG03
+
+; Total bytes of code 96
+
+; Assembly listing for method Loops:Indexed(int[]):int (Instrumented Tier0)
+; Emitting BLENDED_CODE for generic ARM64 on Apple
+; Instrumented Tier0 code
+; fp based frame
+; fully interruptible
+; compiling with minopt
+
+G_M000_IG01:                ;; offset=0x0000
+            stp     fp, lr, [sp, #-0x30]!
+            mov     fp, sp
+            str     wzr, [fp, #0x24]
+            str     wzr, [fp, #0x20]
+            str     x0, [fp, #0x28]
+
+G_M000_IG02:                ;; offset=0x0014
+            mov     w0, #0x3E8
+            str     w0, [fp, #0x18]
+            str     wzr, [fp, #0x24]
+            str     wzr, [fp, #0x20]
+            b       G_M000_IG05
+
+G_M000_IG03:                ;; offset=0x0028
+            ldr     x0, [fp, #0x28]
+            ldr     w1, [fp, #0x20]
+            ldr     w2, [x0, #0x08]
+            cmp     w1, w2
+            bhs     G_M000_IG09
+            add     x0, x0, w1, UXTW #2
+            add     x0, x0, #16
+            ldr     w0, [x0]
+            cmp     w0, #500
+            ble     G_M000_IG04
+            movz    x0, #0x1708
+            movk    x0, #0x81D LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            ldr     x0, [fp, #0x28]
+            ldr     w1, [fp, #0x20]
+            ldr     w2, [x0, #0x08]
+            cmp     w1, w2
+            bhs     G_M000_IG09
+            add     x0, x0, w1, UXTW #2
+            add     x0, x0, #16
+            ldr     w0, [x0]
+            ldr     w1, [fp, #0x24]
+            add     w0, w0, w1
+            str     w0, [fp, #0x24]
+
+G_M000_IG04:                ;; offset=0x008C
+            movz    x0, #0x170C
+            movk    x0, #0x81D LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            ldr     w0, [fp, #0x20]
+            add     w0, w0, #1
+            str     w0, [fp, #0x20]
+
+G_M000_IG05:                ;; offset=0x00A8
+            ldr     w0, [fp, #0x18]
+            sub     w0, w0, #1
+            str     w0, [fp, #0x18]
+            ldr     w0, [fp, #0x18]
+            cmp     w0, #0
+            bgt     G_M000_IG07
+
+G_M000_IG06:                ;; offset=0x00C0
+            add     x0, fp, #24
+            mov     w1, #26
+            bl      CORINFO_HELP_PATCHPOINT
+
+G_M000_IG07:                ;; offset=0x00CC
+            ldr     x0, [fp, #0x28]
+            ldr     w0, [x0, #0x08]
+            ldr     w1, [fp, #0x20]
+            cmp     w0, w1
+            bgt     G_M000_IG03
+            movz    x0, #0x1710
+            movk    x0, #0x81D LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            ldr     w0, [fp, #0x24]
+
+G_M000_IG08:                ;; offset=0x00F4
+            ldp     fp, lr, [sp], #0x30
+            ret     lr
+
+G_M000_IG09:                ;; offset=0x00FC
+            bl      CORINFO_HELP_RNGCHKFAIL
+            brk     #0
+
+; Total bytes of code 260
+
+; Assembly listing for method Loops:Indexed(int[]):int (Tier1)
+; Emitting BLENDED_CODE for generic ARM64 on Apple
+; Tier1 code
+; optimized code
+; optimized using Dynamic PGO
+; fp based frame
+; fully interruptible
+; with Dynamic PGO: fgCalledCount is 916608
+
+G_M000_IG01:                ;; offset=0x0000
+            stp     fp, lr, [sp, #-0x10]!
+            mov     fp, sp
+
+G_M000_IG02:                ;; offset=0x0008
+            mov     w1, wzr
+            ldr     w2, [x0, #0x08]
+            cmp     w2, #0
+            ble     G_M000_IG07
+
+G_M000_IG03:                ;; offset=0x0018
+            add     x0, x0, #16
+            b       G_M000_IG06
+            align   [0 bytes for IG04]
+            align   [0 bytes]
+            align   [0 bytes]
+            align   [0 bytes]
+
+G_M000_IG04:                ;; offset=0x0020
+            add     w1, w3, w1
+
+G_M000_IG05:                ;; offset=0x0024
+            add     x0, x0, #4
+            sub     w2, w2, #1
+            cbz     w2, G_M000_IG07
+
+G_M000_IG06:                ;; offset=0x0030
+            ldr     w3, [x0]
+            cmp     w3, #500
+            ble     G_M000_IG05
+            b       G_M000_IG04
+
+G_M000_IG07:                ;; offset=0x0040
+            mov     w0, w1
+
+G_M000_IG08:                ;; offset=0x0044
+            ldp     fp, lr, [sp], #0x10
+            ret     lr
+
+; Total bytes of code 76
+
+; Assembly listing for method Loops:Each(int[]):int (Instrumented Tier0)
+; Emitting BLENDED_CODE for generic ARM64 on Apple
+; Instrumented Tier0 code
+; fp based frame
+; fully interruptible
+; compiling with minopt
+
+G_M000_IG01:                ;; offset=0x0000
+            stp     fp, lr, [sp, #-0x40]!
+            mov     fp, sp
+            str     wzr, [fp, #0x34]
+            str     xzr, [fp, #0x28]
+            str     wzr, [fp, #0x24]
+            str     wzr, [fp, #0x20]
+            str     x0, [fp, #0x38]
+
+G_M000_IG02:                ;; offset=0x001C
+            mov     w0, #0x3E8
+            str     w0, [fp, #0x18]
+            str     wzr, [fp, #0x34]
+            ldr     x0, [fp, #0x38]
+            str     x0, [fp, #0x28]
+            str     wzr, [fp, #0x24]
+            b       G_M000_IG05
+
+G_M000_IG03:                ;; offset=0x0038
+            ldr     x0, [fp, #0x28]
+            ldr     w1, [fp, #0x24]
+            ldr     w2, [x0, #0x08]
+            cmp     w1, w2
+            bhs     G_M000_IG09
+            add     x0, x0, w1, UXTW #2
+            add     x0, x0, #16
+            ldr     w0, [x0]
+            str     w0, [fp, #0x20]
+            ldr     w0, [fp, #0x20]
+            cmp     w0, #500
+            ble     G_M000_IG04
+            movz    x0, #0xBD88
+            movk    x0, #0x81D LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            ldr     w0, [fp, #0x34]
+            ldr     w1, [fp, #0x20]
+            add     w0, w0, w1
+            str     w0, [fp, #0x34]
+
+G_M000_IG04:                ;; offset=0x0088
+            movz    x0, #0xBD8C
+            movk    x0, #0x81D LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            ldr     w0, [fp, #0x24]
+            add     w0, w0, #1
+            str     w0, [fp, #0x24]
+
+G_M000_IG05:                ;; offset=0x00A4
+            ldr     w0, [fp, #0x18]
+            sub     w0, w0, #1
+            str     w0, [fp, #0x18]
+            ldr     w0, [fp, #0x18]
+            cmp     w0, #0
+            bgt     G_M000_IG07
+
+G_M000_IG06:                ;; offset=0x00BC
+            add     x0, fp, #24
+            mov     w1, #28
+            bl      CORINFO_HELP_PATCHPOINT
+
+G_M000_IG07:                ;; offset=0x00C8
+            ldr     x0, [fp, #0x28]
+            ldr     w0, [x0, #0x08]
+            ldr     w1, [fp, #0x24]
+            cmp     w0, w1
+            bgt     G_M000_IG03
+            movz    x0, #0xBD90
+            movk    x0, #0x81D LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            ldr     w0, [fp, #0x34]
+
+G_M000_IG08:                ;; offset=0x00F0
+            ldp     fp, lr, [sp], #0x40
+            ret     lr
+
+G_M000_IG09:                ;; offset=0x00F8
+            bl      CORINFO_HELP_RNGCHKFAIL
+            brk     #0
+
+; Total bytes of code 256
+
+; Assembly listing for method Loops:Each(int[]):int (Tier1)
+; Emitting BLENDED_CODE for generic ARM64 on Apple
+; Tier1 code
+; optimized code
+; optimized using Dynamic PGO
+; fp based frame
+; fully interruptible
+; with Dynamic PGO: fgCalledCount is 1011712
+
+G_M000_IG01:                ;; offset=0x0000
+            stp     fp, lr, [sp, #-0x10]!
+            mov     fp, sp
+
+G_M000_IG02:                ;; offset=0x0008
+            mov     w1, wzr
+            ldr     w2, [x0, #0x08]
+            cmp     w2, #0
+            ble     G_M000_IG07
+
+G_M000_IG03:                ;; offset=0x0018
+            add     x0, x0, #16
+            b       G_M000_IG06
+            align   [0 bytes for IG04]
+            align   [0 bytes]
+            align   [0 bytes]
+            align   [0 bytes]
+
+G_M000_IG04:                ;; offset=0x0020
+            add     w1, w1, w3
+
+G_M000_IG05:                ;; offset=0x0024
+            sub     w2, w2, #1
+            cbz     w2, G_M000_IG07
+
+G_M000_IG06:                ;; offset=0x002C
+            ldr     w3, [x0], #0x04
+            cmp     w3, #500
+            ble     G_M000_IG05
+            b       G_M000_IG04
+
+G_M000_IG07:                ;; offset=0x003C
+            mov     w0, w1
+
+G_M000_IG08:                ;; offset=0x0040
+            ldp     fp, lr, [sp], #0x10
+            ret     lr
+
+; Total bytes of code 72
+
+; Assembly listing for method Loops:Indexed(Invoice[]):int (Instrumented Tier0)
+; Emitting BLENDED_CODE for generic ARM64 on Apple
+; Instrumented Tier0 code
+; fp based frame
+; partially interruptible
+; compiling with minopt
+
+G_M000_IG01:                ;; offset=0x0000
+            stp     fp, lr, [sp, #-0x30]!
+            mov     fp, sp
+            str     wzr, [fp, #0x24]
+            str     wzr, [fp, #0x20]
+            str     wzr, [fp, #0x1C]
+            str     x0, [fp, #0x28]
+
+G_M000_IG02:                ;; offset=0x0018
+            mov     w0, #0x3E8
+            str     w0, [fp, #0x10]
+            str     wzr, [fp, #0x24]
+            str     wzr, [fp, #0x20]
+            b       G_M000_IG05
+
+G_M000_IG03:                ;; offset=0x002C
+            ldr     x0, [fp, #0x28]
+            ldr     w1, [fp, #0x20]
+            ldr     w2, [x0, #0x08]
+            cmp     w1, w2
+            bhs     G_M000_IG09
+            add     x0, x0, w1, UXTW #3
+            add     x0, x0, #16
+            ldr     x0, [x0]
+            movz    x1, #0x78B8
+            movk    x1, #0x7B6 LSL #16
+            movk    x1, #1 LSL #32
+            ldr     x1, [x1]
+            ldr     wzr, [x0]
+            blr     x1
+            movz    x1, #0x78D0
+            movk    x1, #0x7B6 LSL #16
+            movk    x1, #1 LSL #32
+            ldr     x1, [x1]
+            ldr     wzr, [x0]
+            blr     x1
+            str     w0, [fp, #0x1C]
+            ldr     w0, [fp, #0x1C]
+            cmp     w0, #500
+            ble     G_M000_IG04
+            movz    x0, #0xAAF8
+            movk    x0, #0x829 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            ldr     w0, [fp, #0x24]
+            ldr     w1, [fp, #0x1C]
+            add     w0, w0, w1
+            str     w0, [fp, #0x24]
+
+G_M000_IG04:                ;; offset=0x00AC
+            movz    x0, #0xAAFC
+            movk    x0, #0x829 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            ldr     w0, [fp, #0x20]
+            add     w0, w0, #1
+            str     w0, [fp, #0x20]
+
+G_M000_IG05:                ;; offset=0x00C8
+            ldr     w0, [fp, #0x10]
+            sub     w0, w0, #1
+            str     w0, [fp, #0x10]
+            ldr     w0, [fp, #0x10]
+            cmp     w0, #0
+            bgt     G_M000_IG07
+
+G_M000_IG06:                ;; offset=0x00E0
+            add     x0, fp, #16
+            mov     w1, #36
+            bl      CORINFO_HELP_PATCHPOINT
+
+G_M000_IG07:                ;; offset=0x00EC
+            ldr     x0, [fp, #0x28]
+            ldr     w0, [x0, #0x08]
+            ldr     w1, [fp, #0x20]
+            cmp     w0, w1
+            bgt     G_M000_IG03
+            movz    x0, #0xAB00
+            movk    x0, #0x829 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            ldr     w0, [fp, #0x24]
+
+G_M000_IG08:                ;; offset=0x0114
+            ldp     fp, lr, [sp], #0x30
+            ret     lr
+
+G_M000_IG09:                ;; offset=0x011C
+            bl      CORINFO_HELP_RNGCHKFAIL
+            brk     #0
+
+; Total bytes of code 292
+
+; Assembly listing for method Loops:Each(Invoice[]):int (Instrumented Tier0)
+; Emitting BLENDED_CODE for generic ARM64 on Apple
+; Instrumented Tier0 code
+; fp based frame
+; partially interruptible
+; compiling with minopt
+
+G_M000_IG01:                ;; offset=0x0000
+            stp     fp, lr, [sp, #-0x40]!
+            mov     fp, sp
+            str     wzr, [fp, #0x34]
+            str     xzr, [fp, #0x28]
+            str     wzr, [fp, #0x24]
+            str     xzr, [fp, #0x18]
+            str     x0, [fp, #0x38]
+
+G_M000_IG02:                ;; offset=0x001C
+            mov     w0, #0x3E8
+            str     w0, [fp, #0x10]
+            str     wzr, [fp, #0x34]
+            ldr     x0, [fp, #0x38]
+            str     x0, [fp, #0x28]
+            str     wzr, [fp, #0x24]
+            b       G_M000_IG05
+
+G_M000_IG03:                ;; offset=0x0038
+            ldr     x0, [fp, #0x28]
+            ldr     w1, [fp, #0x24]
+            ldr     w2, [x0, #0x08]
+            cmp     w1, w2
+            bhs     G_M000_IG09
+            add     x0, x0, w1, UXTW #3
+            add     x0, x0, #16
+            ldr     x0, [x0]
+            str     x0, [fp, #0x18]
+            ldr     x0, [fp, #0x18]
+            movz    x1, #0x78B8
+            movk    x1, #0x7B6 LSL #16
+            movk    x1, #1 LSL #32
+            ldr     x1, [x1]
+            ldr     wzr, [x0]
+            blr     x1
+            movz    x1, #0x78D0
+            movk    x1, #0x7B6 LSL #16
+            movk    x1, #1 LSL #32
+            ldr     x1, [x1]
+            ldr     wzr, [x0]
+            blr     x1
+            cmp     w0, #500
+            ble     G_M000_IG04
+            movz    x0, #0xAB38
+            movk    x0, #0x829 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            ldr     x0, [fp, #0x18]
+            movz    x1, #0x78B8
+            movk    x1, #0x7B6 LSL #16
+            movk    x1, #1 LSL #32
+            ldr     x1, [x1]
+            ldr     wzr, [x0]
+            blr     x1
+            movz    x1, #0x78D0
+            movk    x1, #0x7B6 LSL #16
+            movk    x1, #1 LSL #32
+            ldr     x1, [x1]
+            ldr     wzr, [x0]
+            blr     x1
+            ldr     w1, [fp, #0x34]
+            add     w0, w0, w1
+            str     w0, [fp, #0x34]
+
+G_M000_IG04:                ;; offset=0x00E8
+            movz    x0, #0xAB3C
+            movk    x0, #0x829 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            ldr     w0, [fp, #0x24]
+            add     w0, w0, #1
+            str     w0, [fp, #0x24]
+
+G_M000_IG05:                ;; offset=0x0104
+            ldr     w0, [fp, #0x10]
+            sub     w0, w0, #1
+            str     w0, [fp, #0x10]
+            ldr     w0, [fp, #0x10]
+            cmp     w0, #0
+            bgt     G_M000_IG07
+
+G_M000_IG06:                ;; offset=0x011C
+            add     x0, fp, #16
+            mov     w1, #48
+            bl      CORINFO_HELP_PATCHPOINT
+
+G_M000_IG07:                ;; offset=0x0128
+            ldr     x0, [fp, #0x28]
+            ldr     w0, [x0, #0x08]
+            ldr     w1, [fp, #0x24]
+            cmp     w0, w1
+            bgt     G_M000_IG03
+            movz    x0, #0xAB40
+            movk    x0, #0x829 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            ldr     w0, [fp, #0x34]
+
+G_M000_IG08:                ;; offset=0x0150
+            ldp     fp, lr, [sp], #0x40
+            ret     lr
+
+G_M000_IG09:                ;; offset=0x0158
+            bl      CORINFO_HELP_RNGCHKFAIL
+            brk     #0
+
+; Total bytes of code 352
+
+; Assembly listing for method Loops:SpanLoop(Invoice[]):int (Instrumented Tier0)
+; Emitting BLENDED_CODE for generic ARM64 on Apple
+; Instrumented Tier0 code
+; fp based frame
+; partially interruptible
+; compiling with minopt
+
+G_M000_IG01:                ;; offset=0x0000
+            stp     fp, lr, [sp, #-0x60]!
+            mov     fp, sp
+            add     x9, fp, #32
+            movi    v16.16b, #0
+            stp     q16, q16, [x9]
+            stp     xzr, xzr, [x9, #0x20]
+            str     xzr, [x9, #0x30]
+            str     x0, [fp, #0x58]
+
+G_M000_IG02:                ;; offset=0x0020
+            mov     w0, #0x3E8
+            str     w0, [fp, #0x18]
+            str     wzr, [fp, #0x54]
+            ldr     x1, [fp, #0x58]
+            movz    x0, #0xAC20
+            movk    x0, #0x829 LSL #16
+            movk    x0, #1 LSL #32
+            movz    x2, #0x4780
+            movk    x2, #0x821 LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2
+            str     x0, [fp, #0x20]
+            str     x1, [fp, #0x28]
+
+G_M000_IG03:                ;; offset=0x0058
+            ldp     x0, x1, [fp, #0x20]
+            stp     x0, x1, [fp, #0x40]
+
+G_M000_IG04:                ;; offset=0x0060
+            str     wzr, [fp, #0x3C]
+            b       G_M000_IG07
+
+G_M000_IG05:                ;; offset=0x0068
+            ldr     w0, [fp, #0x3C]
+            ldr     w1, [fp, #0x48]
+            cmp     w0, w1
+            bhs     G_M000_IG11
+            ldr     w0, [fp, #0x3C]
+            mov     w0, w0
+            ldr     x1, [fp, #0x40]
+            ldr     x0, [x1, x0, LSL #3]
+            str     x0, [fp, #0x30]
+            ldr     x0, [fp, #0x30]
+            movz    x1, #0x78B8
+            movk    x1, #0x7B6 LSL #16
+            movk    x1, #1 LSL #32
+            ldr     x1, [x1]
+            ldr     wzr, [x0]
+            blr     x1
+            movz    x1, #0x78D0
+            movk    x1, #0x7B6 LSL #16
+            movk    x1, #1 LSL #32
+            ldr     x1, [x1]
+            ldr     wzr, [x0]
+            blr     x1
+            cmp     w0, #500
+            ble     G_M000_IG06
+            movz    x0, #0xAC90
+            movk    x0, #0x829 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            ldr     x0, [fp, #0x30]
+            movz    x1, #0x78B8
+            movk    x1, #0x7B6 LSL #16
+            movk    x1, #1 LSL #32
+            ldr     x1, [x1]
+            ldr     wzr, [x0]
+            blr     x1
+            movz    x1, #0x78D0
+            movk    x1, #0x7B6 LSL #16
+            movk    x1, #1 LSL #32
+            ldr     x1, [x1]
+            ldr     wzr, [x0]
+            blr     x1
+            ldr     w1, [fp, #0x54]
+            add     w0, w0, w1
+            str     w0, [fp, #0x54]
+
+G_M000_IG06:                ;; offset=0x0118
+            movz    x0, #0xAC94
+            movk    x0, #0x829 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            ldr     w0, [fp, #0x3C]
+            add     w0, w0, #1
+            str     w0, [fp, #0x3C]
+
+G_M000_IG07:                ;; offset=0x0134
+            ldr     w0, [fp, #0x18]
+            sub     w0, w0, #1
+            str     w0, [fp, #0x18]
+            ldr     w0, [fp, #0x18]
+            cmp     w0, #0
+            bgt     G_M000_IG09
+
+G_M000_IG08:                ;; offset=0x014C
+            add     x0, fp, #24
+            mov     w1, #59
+            bl      CORINFO_HELP_PATCHPOINT
+
+G_M000_IG09:                ;; offset=0x0158
+            ldr     w0, [fp, #0x3C]
+            ldr     w1, [fp, #0x48]
+            cmp     w0, w1
+            blt     G_M000_IG05
+            movz    x0, #0xAC98
+            movk    x0, #0x829 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            ldr     w0, [fp, #0x54]
+
+G_M000_IG10:                ;; offset=0x017C
+            ldp     fp, lr, [sp], #0x60
+            ret     lr
+
+G_M000_IG11:                ;; offset=0x0184
+            bl      CORINFO_HELP_RNGCHKFAIL
+            brk     #0
+
+; Total bytes of code 396
+
+; Assembly listing for method Loops:Each(Invoice[]):int (Instrumented Tier0)
+; Emitting BLENDED_CODE for generic ARM64 on Apple
+; Instrumented Tier0 code
+; fp based frame
+; partially interruptible
+; compiling with minopt
+
+G_M000_IG01:                ;; offset=0x0000
+            stp     fp, lr, [sp, #-0x40]!
+            mov     fp, sp
+            str     wzr, [fp, #0x34]
+            str     xzr, [fp, #0x28]
+            str     wzr, [fp, #0x24]
+            str     xzr, [fp, #0x18]
+            str     x0, [fp, #0x38]
+
+G_M000_IG02:                ;; offset=0x001C
+            mov     w0, #0x3E8
+            str     w0, [fp, #0x10]
+            str     wzr, [fp, #0x34]
+            ldr     x0, [fp, #0x38]
+            str     x0, [fp, #0x28]
+            str     wzr, [fp, #0x24]
+            b       G_M000_IG05
+
+G_M000_IG03:                ;; offset=0x0038
+            ldr     x0, [fp, #0x28]
+            ldr     w1, [fp, #0x24]
+            ldr     w2, [x0, #0x08]
+            cmp     w1, w2
+            bhs     G_M000_IG09
+            add     x0, x0, w1, UXTW #3
+            add     x0, x0, #16
+            ldr     x0, [x0]
+            str     x0, [fp, #0x18]
+            ldr     x0, [fp, #0x18]
+            movz    x1, #0x78B8
+            movk    x1, #0x7B6 LSL #16
+            movk    x1, #1 LSL #32
+            ldr     x1, [x1]
+            ldr     wzr, [x0]
+            blr     x1
+            movz    x1, #0x78D0
+            movk    x1, #0x7B6 LSL #16
+            movk    x1, #1 LSL #32
+            ldr     x1, [x1]
+            ldr     wzr, [x0]
+            blr     x1
+            cmp     w0, #500
+            ble     G_M000_IG04
+            movz    x0, #0xAB38
+            movk    x0, #0x829 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            ldr     x0, [fp, #0x18]
+            movz    x1, #0x78B8
+            movk    x1, #0x7B6 LSL #16
+            movk    x1, #1 LSL #32
+            ldr     x1, [x1]
+            ldr     wzr, [x0]
+            blr     x1
+            movz    x1, #0x78D0
+            movk    x1, #0x7B6 LSL #16
+            movk    x1, #1 LSL #32
+            ldr     x1, [x1]
+            ldr     wzr, [x0]
+            blr     x1
+            ldr     w1, [fp, #0x34]
+            add     w0, w0, w1
+            str     w0, [fp, #0x34]
+
+G_M000_IG04:                ;; offset=0x00E8
+            movz    x0, #0xAB3C
+            movk    x0, #0x829 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            ldr     w0, [fp, #0x24]
+            add     w0, w0, #1
+            str     w0, [fp, #0x24]
+
+G_M000_IG05:                ;; offset=0x0104
+            ldr     w0, [fp, #0x10]
+            sub     w0, w0, #1
+            str     w0, [fp, #0x10]
+            ldr     w0, [fp, #0x10]
+            cmp     w0, #0
+            bgt     G_M000_IG07
+
+G_M000_IG06:                ;; offset=0x011C
+            add     x0, fp, #16
+            mov     w1, #48
+            bl      CORINFO_HELP_PATCHPOINT
+
+G_M000_IG07:                ;; offset=0x0128
+            ldr     x0, [fp, #0x28]
+            ldr     w0, [x0, #0x08]
+            ldr     w1, [fp, #0x24]
+            cmp     w0, w1
+            bgt     G_M000_IG03
+            movz    x0, #0xAB40
+            movk    x0, #0x829 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            ldr     w0, [fp, #0x34]
+
+G_M000_IG08:                ;; offset=0x0150
+            ldp     fp, lr, [sp], #0x40
+            ret     lr
+
+G_M000_IG09:                ;; offset=0x0158
+            bl      CORINFO_HELP_RNGCHKFAIL
+            brk     #0
+
+; Total bytes of code 352
+
+; Assembly listing for method Loops:Each(Invoice[]):int (Tier1)
+; Emitting BLENDED_CODE for generic ARM64 on Apple
+; Tier1 code
+; optimized code
+; optimized using Dynamic PGO
+; fp based frame
+; fully interruptible
+; with Dynamic PGO: fgCalledCount is 512576
+; 0 inlinees with PGO data; 4 single block inlinees; 0 inlinees without PGO data
+
+G_M000_IG01:                ;; offset=0x0000
+            stp     fp, lr, [sp, #-0x10]!
+            mov     fp, sp
+
+G_M000_IG02:                ;; offset=0x0008
+            mov     w1, wzr
+            ldr     w2, [x0, #0x08]
+            cmp     w2, #0
+            ble     G_M000_IG07
+
+G_M000_IG03:                ;; offset=0x0018
+            add     x0, x0, #16
+            b       G_M000_IG06
+            align   [0 bytes for IG04]
+            align   [0 bytes]
+            align   [0 bytes]
+            align   [0 bytes]
+
+G_M000_IG04:                ;; offset=0x0020
+            add     w1, w1, w3
+
+G_M000_IG05:                ;; offset=0x0024
+            sub     w2, w2, #1
+            cbz     w2, G_M000_IG07
+
+G_M000_IG06:                ;; offset=0x002C
+            ldr     x3, [x0], #0x08
+            ldr     x3, [x3, #0x08]
+            ldr     w3, [x3, #0x08]
+            cmp     w3, #500
+            ble     G_M000_IG05
+            b       G_M000_IG04
+
+G_M000_IG07:                ;; offset=0x0044
+            mov     w0, w1
+
+G_M000_IG08:                ;; offset=0x0048
+            ldp     fp, lr, [sp], #0x10
+            ret     lr
+
+; Total bytes of code 80
+
+; Assembly listing for method Loops:SpanLoop(Invoice[]):int (Instrumented Tier0)
+; Emitting BLENDED_CODE for generic ARM64 on Apple
+; Instrumented Tier0 code
+; fp based frame
+; partially interruptible
+; compiling with minopt
+
+G_M000_IG01:                ;; offset=0x0000
+            stp     fp, lr, [sp, #-0x60]!
+            mov     fp, sp
+            add     x9, fp, #32
+            movi    v16.16b, #0
+            stp     q16, q16, [x9]
+            stp     xzr, xzr, [x9, #0x20]
+            str     xzr, [x9, #0x30]
+            str     x0, [fp, #0x58]
+
+G_M000_IG02:                ;; offset=0x0020
+            mov     w0, #0x3E8
+            str     w0, [fp, #0x18]
+            str     wzr, [fp, #0x54]
+            ldr     x1, [fp, #0x58]
+            movz    x0, #0xAC20
+            movk    x0, #0x829 LSL #16
+            movk    x0, #1 LSL #32
+            movz    x2, #0x4780
+            movk    x2, #0x821 LSL #16
+            movk    x2, #1 LSL #32
+            ldr     x2, [x2]
+            blr     x2
+            str     x0, [fp, #0x20]
+            str     x1, [fp, #0x28]
+
+G_M000_IG03:                ;; offset=0x0058
+            ldp     x0, x1, [fp, #0x20]
+            stp     x0, x1, [fp, #0x40]
+
+G_M000_IG04:                ;; offset=0x0060
+            str     wzr, [fp, #0x3C]
+            b       G_M000_IG07
+
+G_M000_IG05:                ;; offset=0x0068
+            ldr     w0, [fp, #0x3C]
+            ldr     w1, [fp, #0x48]
+            cmp     w0, w1
+            bhs     G_M000_IG11
+            ldr     w0, [fp, #0x3C]
+            mov     w0, w0
+            ldr     x1, [fp, #0x40]
+            ldr     x0, [x1, x0, LSL #3]
+            str     x0, [fp, #0x30]
+            ldr     x0, [fp, #0x30]
+            movz    x1, #0x78B8
+            movk    x1, #0x7B6 LSL #16
+            movk    x1, #1 LSL #32
+            ldr     x1, [x1]
+            ldr     wzr, [x0]
+            blr     x1
+            movz    x1, #0x78D0
+            movk    x1, #0x7B6 LSL #16
+            movk    x1, #1 LSL #32
+            ldr     x1, [x1]
+            ldr     wzr, [x0]
+            blr     x1
+            cmp     w0, #500
+            ble     G_M000_IG06
+            movz    x0, #0xAC90
+            movk    x0, #0x829 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            ldr     x0, [fp, #0x30]
+            movz    x1, #0x78B8
+            movk    x1, #0x7B6 LSL #16
+            movk    x1, #1 LSL #32
+            ldr     x1, [x1]
+            ldr     wzr, [x0]
+            blr     x1
+            movz    x1, #0x78D0
+            movk    x1, #0x7B6 LSL #16
+            movk    x1, #1 LSL #32
+            ldr     x1, [x1]
+            ldr     wzr, [x0]
+            blr     x1
+            ldr     w1, [fp, #0x54]
+            add     w0, w0, w1
+            str     w0, [fp, #0x54]
+
+G_M000_IG06:                ;; offset=0x0118
+            movz    x0, #0xAC94
+            movk    x0, #0x829 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            ldr     w0, [fp, #0x3C]
+            add     w0, w0, #1
+            str     w0, [fp, #0x3C]
+
+G_M000_IG07:                ;; offset=0x0134
+            ldr     w0, [fp, #0x18]
+            sub     w0, w0, #1
+            str     w0, [fp, #0x18]
+            ldr     w0, [fp, #0x18]
+            cmp     w0, #0
+            bgt     G_M000_IG09
+
+G_M000_IG08:                ;; offset=0x014C
+            add     x0, fp, #24
+            mov     w1, #59
+            bl      CORINFO_HELP_PATCHPOINT
+
+G_M000_IG09:                ;; offset=0x0158
+            ldr     w0, [fp, #0x3C]
+            ldr     w1, [fp, #0x48]
+            cmp     w0, w1
+            blt     G_M000_IG05
+            movz    x0, #0xAC98
+            movk    x0, #0x829 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            ldr     w0, [fp, #0x54]
+
+G_M000_IG10:                ;; offset=0x017C
+            ldp     fp, lr, [sp], #0x60
+            ret     lr
+
+G_M000_IG11:                ;; offset=0x0184
+            bl      CORINFO_HELP_RNGCHKFAIL
+            brk     #0
+
+; Total bytes of code 396
+
+; Assembly listing for method Loops:SpanLoop(Invoice[]):int (Tier1)
+; Emitting BLENDED_CODE for generic ARM64 on Apple
+; Tier1 code
+; optimized code
+; optimized using Synthesized PGO
+; fp based frame
+; fully interruptible
+; with Synthesized PGO: fgCalledCount is 499840
+; 1 inlinees with PGO data; 5 single block inlinees; 0 inlinees without PGO data
+
+G_M000_IG01:                ;; offset=0x0000
+            stp     fp, lr, [sp, #-0x20]!
+            stp     x19, x20, [sp, #0x10]
+            mov     fp, sp
+
+G_M000_IG02:                ;; offset=0x000C
+            mov     w1, wzr
+            cbz     x0, G_M000_IG11
+            ldr     x2, [x0]
+            movz    x3, #0xE7F0
+            movk    x3, #0x7C3 LSL #16
+            movk    x3, #1 LSL #32
+            cmp     x2, x3
+            bne     G_M000_IG12
+            add     x19, x0, #16
+            ldr     w20, [x0, #0x08]
+
+G_M000_IG03:                ;; offset=0x0034
+            cmp     w20, #0
+            ble     G_M000_IG05
+
+G_M000_IG04:                ;; offset=0x003C
+            mov     x0, xzr
+            b       G_M000_IG10
+            align   [0 bytes for IG08]
+            align   [0 bytes]
+            align   [0 bytes]
+            align   [0 bytes]
+
+G_M000_IG05:                ;; offset=0x0044
+            mov     w0, w1
+
+G_M000_IG06:                ;; offset=0x0048
+            ldp     x19, x20, [sp, #0x10]
+            ldp     fp, lr, [sp], #0x20
+            ret     lr
+
+G_M000_IG07:                ;; offset=0x0054
+
+G_M000_IG08:                ;; offset=0x0054
+            add     w1, w1, w2
+
+G_M000_IG09:                ;; offset=0x0058
+            sub     w20, w20, #1
+            cbz     w20, G_M000_IG05
+
+G_M000_IG10:                ;; offset=0x0060
+            ldr     x2, [x19, x0]
+            add     x0, x0, #8
+            ldr     x2, [x2, #0x08]
+            ldr     w2, [x2, #0x08]
+            cmp     w2, #500
+            ble     G_M000_IG09
+            b       G_M000_IG08
+
+G_M000_IG11:                ;; offset=0x007C
+            mov     x19, xzr
+            mov     w20, wzr
+            b       G_M000_IG03
+
+G_M000_IG12:                ;; offset=0x0088
+            movz    x0, #0x4E58
+            movk    x0, #0x821 LSL #16
+            movk    x0, #1 LSL #32
+            ldr     x0, [x0]
+            blr     x0
+            brk     #0
+
+; Total bytes of code 160
+
+; Assembly listing for method Loops:Indexed(Invoice[]):int (Instrumented Tier0)
+; Emitting BLENDED_CODE for generic ARM64 on Apple
+; Instrumented Tier0 code
+; fp based frame
+; partially interruptible
+; compiling with minopt
+
+G_M000_IG01:                ;; offset=0x0000
+            stp     fp, lr, [sp, #-0x30]!
+            mov     fp, sp
+            str     wzr, [fp, #0x24]
+            str     wzr, [fp, #0x20]
+            str     wzr, [fp, #0x1C]
+            str     x0, [fp, #0x28]
+
+G_M000_IG02:                ;; offset=0x0018
+            mov     w0, #0x3E8
+            str     w0, [fp, #0x10]
+            str     wzr, [fp, #0x24]
+            str     wzr, [fp, #0x20]
+            b       G_M000_IG05
+
+G_M000_IG03:                ;; offset=0x002C
+            ldr     x0, [fp, #0x28]
+            ldr     w1, [fp, #0x20]
+            ldr     w2, [x0, #0x08]
+            cmp     w1, w2
+            bhs     G_M000_IG09
+            add     x0, x0, w1, UXTW #3
+            add     x0, x0, #16
+            ldr     x0, [x0]
+            movz    x1, #0x78B8
+            movk    x1, #0x7B6 LSL #16
+            movk    x1, #1 LSL #32
+            ldr     x1, [x1]
+            ldr     wzr, [x0]
+            blr     x1
+            movz    x1, #0x78D0
+            movk    x1, #0x7B6 LSL #16
+            movk    x1, #1 LSL #32
+            ldr     x1, [x1]
+            ldr     wzr, [x0]
+            blr     x1
+            str     w0, [fp, #0x1C]
+            ldr     w0, [fp, #0x1C]
+            cmp     w0, #500
+            ble     G_M000_IG04
+            movz    x0, #0xAAF8
+            movk    x0, #0x829 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            ldr     w0, [fp, #0x24]
+            ldr     w1, [fp, #0x1C]
+            add     w0, w0, w1
+            str     w0, [fp, #0x24]
+
+G_M000_IG04:                ;; offset=0x00AC
+            movz    x0, #0xAAFC
+            movk    x0, #0x829 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            ldr     w0, [fp, #0x20]
+            add     w0, w0, #1
+            str     w0, [fp, #0x20]
+
+G_M000_IG05:                ;; offset=0x00C8
+            ldr     w0, [fp, #0x10]
+            sub     w0, w0, #1
+            str     w0, [fp, #0x10]
+            ldr     w0, [fp, #0x10]
+            cmp     w0, #0
+            bgt     G_M000_IG07
+
+G_M000_IG06:                ;; offset=0x00E0
+            add     x0, fp, #16
+            mov     w1, #36
+            bl      CORINFO_HELP_PATCHPOINT
+
+G_M000_IG07:                ;; offset=0x00EC
+            ldr     x0, [fp, #0x28]
+            ldr     w0, [x0, #0x08]
+            ldr     w1, [fp, #0x20]
+            cmp     w0, w1
+            bgt     G_M000_IG03
+            movz    x0, #0xAB00
+            movk    x0, #0x829 LSL #16
+            movk    x0, #1 LSL #32
+            bl      CORINFO_HELP_COUNTPROFILE32
+            ldr     w0, [fp, #0x24]
+
+G_M000_IG08:                ;; offset=0x0114
+            ldp     fp, lr, [sp], #0x30
+            ret     lr
+
+G_M000_IG09:                ;; offset=0x011C
+            bl      CORINFO_HELP_RNGCHKFAIL
+            brk     #0
+
+; Total bytes of code 292
+
+; Assembly listing for method Loops:Indexed(Invoice[]):int (Tier1)
+; Emitting BLENDED_CODE for generic ARM64 on Apple
+; Tier1 code
+; optimized code
+; optimized using Dynamic PGO
+; fp based frame
+; fully interruptible
+; with Dynamic PGO: fgCalledCount is 893184
+; 0 inlinees with PGO data; 2 single block inlinees; 0 inlinees without PGO data
+
+G_M000_IG01:                ;; offset=0x0000
+            stp     fp, lr, [sp, #-0x10]!
+            mov     fp, sp
+
+G_M000_IG02:                ;; offset=0x0008
+            mov     w1, wzr
+            ldr     w2, [x0, #0x08]
+            cmp     w2, #0
+            ble     G_M000_IG07
+
+G_M000_IG03:                ;; offset=0x0018
+            add     x0, x0, #16
+            b       G_M000_IG06
+            align   [0 bytes for IG04]
+            align   [0 bytes]
+            align   [0 bytes]
+            align   [0 bytes]
+
+G_M000_IG04:                ;; offset=0x0020
+            add     w1, w1, w3
+
+G_M000_IG05:                ;; offset=0x0024
+            sub     w2, w2, #1
+            cbz     w2, G_M000_IG07
+
+G_M000_IG06:                ;; offset=0x002C
+            ldr     x3, [x0]
+            ldr     x3, [x3, #0x08]
+            ldr     w3, [x3, #0x08]
+            add     x0, x0, #8
+            cmp     w3, #500
+            ble     G_M000_IG05
+            b       G_M000_IG04
+
+G_M000_IG07:                ;; offset=0x0048
+            mov     w0, w1
+
+G_M000_IG08:                ;; offset=0x004C
+            ldp     fp, lr, [sp], #0x10
+            ret     lr
+
+; Total bytes of code 84

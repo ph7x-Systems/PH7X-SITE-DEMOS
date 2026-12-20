@@ -1,0 +1,18 @@
+{
+  "host": "AMD Ryzen 7 160 with Radeon Graphics, Ubuntu 26.04.1 LTS, x64",
+  "load_one_minute_before_after": [
+    0.89,
+    1.17
+  ],
+  "timing": "Default tiering, no diagnostic flags. Sequential runs. No CPU pinning or exclusive access.",
+  "diagnostics_utc": [
+    "2026-12-20T17:36:05Z",
+    "2026-12-20T17:36:18Z"
+  ],
+  "normalization": "Expanded tabs, removed trailing whitespace and final blank lines. Excluded timing JSON from Node.js diagnostic output.",
+  "sha256": {
+    "dotnet-x64.txt": "02b08088458d1002955b5e51832d4c2d65f8be88d4fd97494099f3e72b0fc2ab",
+    "node-x64.txt": "b79953949ef74f15bf0948a5c25467b03ed81c12285cd9c98669ea870e8d4703",
+    "results.json": "ee7c91dee711a3fdad86d8489f820c539ea706d3125b874a95cf817481a1fd84"
+  }
+}
