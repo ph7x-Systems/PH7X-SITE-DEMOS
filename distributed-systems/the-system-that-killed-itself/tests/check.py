@@ -12,6 +12,9 @@ results = base / "results"
 
 
 def verify():
+    hashes = {line.split("  ")[1]:line.split("  ")[0] for line in
+              (results / "figure-hashes.txt").read_text().splitlines()}
+    assert len(hashes) == 15
     for record in (results / "SHA256SUMS").read_text().splitlines():
         digest, name = record.split("  ")
         assert hashlib.sha256((base / name).read_bytes()).hexdigest() == digest, name
@@ -20,10 +23,14 @@ def verify():
             rebuilt = Path(out) / folder
             subprocess.run([sys.executable, "-B", str(base / "analysis" / (script+".py")),
                             str(results), str(rebuilt)], check=True)
-            assert sorted(p.name for p in rebuilt.iterdir()) == sorted(p.name for p in (results / folder).iterdir())
-            for p in rebuilt.iterdir():
-                assert p.read_bytes() == (results / folder / p.name).read_bytes(), p.name
-                if folder == "figures":
+            if folder == "tables":
+                assert sorted(p.name for p in rebuilt.iterdir()) == sorted(p.name for p in (results / folder).iterdir())
+                for p in rebuilt.iterdir():
+                    assert p.read_bytes() == (results / folder / p.name).read_bytes(), p.name
+            else:
+                assert set(hashes) == {p.name for p in rebuilt.iterdir()}
+                for p in rebuilt.iterdir():
+                    assert hashlib.sha256(p.read_bytes()).hexdigest() == hashes[p.name], p.name
                     root = ET.parse(p).getroot()
                     assert root.find("{http://www.w3.org/2000/svg}desc") is not None
     with (results / "tables/trials.csv").open() as f:

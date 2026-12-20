@@ -15,12 +15,14 @@ python3 -B analysis/figures.py results local/plots aftermath
 python3 -B analysis/figures.py results local/all
 ~~~
 
+The site hosts the article and its finished illustrations. The laboratory keeps the inputs,
+analysis and verification hashes. Generated plots stay under local/ on your computer.
 For one plot, supply its filename stem as above. Every plot reads the original
 records. It does not require the CSV or any other plot. The script checks the
 complete input set so a missing trial cannot silently improve a chart.
-Open [the plots](results/figures/), [per-trial values](results/tables/trials.csv),
+Inspect [per-trial values](results/tables/trials.csv),
 [one-second series](results/tables/seconds.csv) and [resource data](results/tables/resources.csv).
-The SVG description embeds the effective configurations, sample sizes and machine record.
+The generated SVG description embeds the effective configurations, sample sizes and machine record.
 Use the CSV for individual values when marks overlap. The figure sources retain floating
 point precision before drawing. Lines only connect observations. No smoothing or fitted model.
 
@@ -56,17 +58,17 @@ the 45 second safety stop needs a separate design. Never splice incomplete trial
 
 ## What each comparison changes
 
-| Question | Cases | Read first |
+| Question | Cases | Local plot argument |
 |---|---|---|
-| 01 Capacity and 08 concurrency | users2, users4, users8, users16 | [Clients](results/figures/clients.svg) |
-| 02 Retry feedback | steady, once, retry | [Balance](results/figures/balance.svg) |
-| 03 Timeout | retry, long and the follow-up | [Budget](results/figures/budget.svg) |
-| 04 Cold cache | stampede, shared | [Refills](results/figures/cache.svg) |
-| 05 Breaker | breaker, retry, bounded | [Admission](results/figures/admission.svg) |
-| 06 Queue | retry through drain | [Drain](results/figures/drain.svg) |
-| 07 Pool | small, retry, large | [Slots](results/figures/pools.svg) |
-| 09 Persistence | steady, retry, rescue, once | [Aftermath](results/figures/aftermath.svg) |
-| 10 Policy | controlled, bounded, once, retry | [Cost](results/figures/cost.svg) |
+| 01 Capacity and 08 concurrency | users2, users4, users8, users16 | `clients` |
+| 02 Retry feedback | steady, once, retry | `balance` |
+| 03 Timeout | retry, long and the follow-up | `budget` |
+| 04 Cold cache | stampede, shared | `cache` |
+| 05 Breaker | breaker, retry, bounded | `admission` |
+| 06 Queue | retry through drain | `drain` |
+| 07 Pool | small, retry, large | `pools` |
+| 09 Persistence | steady, retry, rescue, once | `aftermath` |
+| 10 Policy | controlled, bounded, once, retry | `cost` |
 
 [Design](experiments/design.json) · [Workloads](workloads/) · [Pulse and policies](fault-injection/) · [Array dictionary](telemetry/)
 
