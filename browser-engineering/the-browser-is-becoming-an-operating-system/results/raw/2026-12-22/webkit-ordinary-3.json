@@ -1,0 +1,1537 @@
+{
+ "schema": 1,
+ "label": "webkit-ordinary-3",
+ "startedAt": "2026-12-22T21:24:17.537Z",
+ "page": "http://127.0.0.1:8787/bench/",
+ "browser": {
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+  "brands": null,
+  "platform": null,
+  "hardwareConcurrency": 8
+ },
+ "context": {
+  "isSecureContext": true,
+  "crossOriginIsolated": false
+ },
+ "config": {
+  "suites": [
+   "capabilities",
+   "responsiveness",
+   "messaging",
+   "compute",
+   "gpu",
+   "sqlite",
+   "image"
+  ],
+  "samples": 5
+ },
+ "results": {
+  "capabilities": [
+   {
+    "group": "Computation",
+    "id": "wasm",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Computation",
+    "id": "wasm-streaming",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Computation",
+    "id": "wasm-simd",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Computation",
+    "id": "wasm-relaxed-simd",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Computation",
+    "id": "wasm-threads",
+    "status": "isolation",
+    "detail": "The engine runs threads, but this page cannot hand shared memory to a worker without cross-origin isolation"
+   },
+   {
+    "group": "Computation",
+    "id": "wasm-exceptions",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Computation",
+    "id": "wasm-tail-calls",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Computation",
+    "id": "wasm-gc",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Computation",
+    "id": "wasm-memory64",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Computation",
+    "id": "wasm-jspi",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Concurrency",
+    "id": "workers",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Concurrency",
+    "id": "module-workers",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Concurrency",
+    "id": "shared-workers",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Concurrency",
+    "id": "logical-processors",
+    "status": "available",
+    "detail": "8"
+   },
+   {
+    "group": "Concurrency",
+    "id": "sab",
+    "status": "isolation",
+    "detail": "Exposed only to cross-origin isolated pages"
+   },
+   {
+    "group": "Concurrency",
+    "id": "atomics-wait-async",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Concurrency",
+    "id": "offscreen-canvas",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Concurrency",
+    "id": "scheduler-yield",
+    "status": "unavailable",
+    "detail": ""
+   },
+   {
+    "group": "Concurrency",
+    "id": "scheduler-post-task",
+    "status": "unavailable",
+    "detail": ""
+   },
+   {
+    "group": "Concurrency",
+    "id": "long-tasks",
+    "status": "unavailable",
+    "detail": ""
+   },
+   {
+    "group": "Concurrency",
+    "id": "long-animation-frames",
+    "status": "unavailable",
+    "detail": ""
+   },
+   {
+    "group": "Graphics",
+    "id": "canvas-2d",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Graphics",
+    "id": "webgl",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Graphics",
+    "id": "webgl2",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Graphics",
+    "id": "webgpu",
+    "status": "unavailable",
+    "detail": "navigator.gpu is not defined"
+   },
+   {
+    "group": "Graphics",
+    "id": "webgpu-adapter",
+    "status": "unavailable",
+    "detail": "No WebGPU interface"
+   },
+   {
+    "group": "Storage",
+    "id": "indexeddb",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Storage",
+    "id": "cache-api",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Storage",
+    "id": "opfs",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Storage",
+    "id": "file-pickers",
+    "status": "unavailable",
+    "detail": ""
+   },
+   {
+    "group": "Storage",
+    "id": "storage-estimate",
+    "status": "available",
+    "detail": "0.000 GiB used of 0.977 GiB offered to this origin"
+   },
+   {
+    "group": "Storage",
+    "id": "storage-persisted",
+    "status": "permission",
+    "detail": "Not granted: this origin’s data is best effort and can be evicted"
+   },
+   {
+    "group": "Network",
+    "id": "service-workers",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Network",
+    "id": "background-sync",
+    "status": "unavailable",
+    "detail": ""
+   },
+   {
+    "group": "Network",
+    "id": "periodic-sync",
+    "status": "unavailable",
+    "detail": ""
+   },
+   {
+    "group": "Network",
+    "id": "websocket",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Network",
+    "id": "websocket-stream",
+    "status": "unavailable",
+    "detail": ""
+   },
+   {
+    "group": "Network",
+    "id": "webtransport",
+    "status": "unavailable",
+    "detail": ""
+   },
+   {
+    "group": "Network",
+    "id": "online",
+    "status": "available",
+    "detail": "The browser believes a network is available"
+   },
+   {
+    "group": "Security",
+    "id": "secure-context",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Security",
+    "id": "cross-origin-isolated",
+    "status": "unavailable",
+    "detail": "This page is not served with COOP and COEP"
+   },
+   {
+    "group": "Security",
+    "id": "web-crypto",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Security",
+    "id": "memory-measurement",
+    "status": "unavailable",
+    "detail": ""
+   },
+   {
+    "group": "Security",
+    "id": "webusb",
+    "status": "unavailable",
+    "detail": ""
+   },
+   {
+    "group": "Security",
+    "id": "web-serial",
+    "status": "unavailable",
+    "detail": ""
+   },
+   {
+    "group": "Security",
+    "id": "webhid",
+    "status": "unavailable",
+    "detail": ""
+   },
+   {
+    "group": "Security",
+    "id": "web-bluetooth",
+    "status": "unavailable",
+    "detail": ""
+   },
+   {
+    "group": "Concurrency",
+    "id": "worker-offscreen",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Graphics",
+    "id": "worker-webgpu",
+    "status": "unavailable",
+    "detail": ""
+   },
+   {
+    "group": "Storage",
+    "id": "opfs-sync",
+    "status": "available",
+    "detail": ""
+   }
+  ],
+  "responsiveness": [
+   {
+    "mode": "main",
+    "limit": 5000000,
+    "count": 348513,
+    "ms": 435,
+    "durationMs": 435,
+    "frames": 2,
+    "longestGapMs": 435,
+    "longFrames": 1,
+    "longTasks": null
+   },
+   {
+    "mode": "main",
+    "limit": 5000000,
+    "count": 348513,
+    "ms": 434,
+    "durationMs": 434,
+    "frames": 2,
+    "longestGapMs": 434,
+    "longFrames": 1,
+    "longTasks": null
+   },
+   {
+    "mode": "main",
+    "limit": 5000000,
+    "count": 348513,
+    "ms": 440,
+    "durationMs": 440,
+    "frames": 2,
+    "longestGapMs": 440,
+    "longFrames": 1,
+    "longTasks": null
+   },
+   {
+    "mode": "chunked-message",
+    "limit": 5000000,
+    "count": 348513,
+    "ms": 440,
+    "yields": 100,
+    "method": "message",
+    "durationMs": 440,
+    "frames": 27,
+    "longestGapMs": 22,
+    "longFrames": 0,
+    "longTasks": null
+   },
+   {
+    "mode": "chunked-message",
+    "limit": 5000000,
+    "count": 348513,
+    "ms": 442,
+    "yields": 100,
+    "method": "message",
+    "durationMs": 442,
+    "frames": 27,
+    "longestGapMs": 21,
+    "longFrames": 0,
+    "longTasks": null
+   },
+   {
+    "mode": "chunked-message",
+    "limit": 5000000,
+    "count": 348513,
+    "ms": 441,
+    "yields": 100,
+    "method": "message",
+    "durationMs": 442,
+    "frames": 27,
+    "longestGapMs": 21,
+    "longFrames": 0,
+    "longTasks": null
+   },
+   {
+    "mode": "chunked-timeout",
+    "limit": 5000000,
+    "count": 348513,
+    "ms": 1077,
+    "yields": 100,
+    "method": "timeout",
+    "durationMs": 1077,
+    "frames": 65,
+    "longestGapMs": 24,
+    "longFrames": 0,
+    "longTasks": null
+   },
+   {
+    "mode": "chunked-timeout",
+    "limit": 5000000,
+    "count": 348513,
+    "ms": 1055,
+    "yields": 100,
+    "method": "timeout",
+    "durationMs": 1055,
+    "frames": 64,
+    "longestGapMs": 24,
+    "longFrames": 0,
+    "longTasks": null
+   },
+   {
+    "mode": "chunked-timeout",
+    "limit": 5000000,
+    "count": 348513,
+    "ms": 1073,
+    "yields": 100,
+    "method": "timeout",
+    "durationMs": 1073,
+    "frames": 65,
+    "longestGapMs": 24,
+    "longFrames": 0,
+    "longTasks": null
+   },
+   {
+    "mode": "worker",
+    "limit": 5000000,
+    "count": 348513,
+    "ms": 434,
+    "workerMs": 433,
+    "durationMs": 434,
+    "frames": 27,
+    "longestGapMs": 17,
+    "longFrames": 0,
+    "longTasks": null
+   },
+   {
+    "mode": "worker",
+    "limit": 5000000,
+    "count": 348513,
+    "ms": 433,
+    "workerMs": 432,
+    "durationMs": 433,
+    "frames": 27,
+    "longestGapMs": 17,
+    "longFrames": 0,
+    "longTasks": null
+   },
+   {
+    "mode": "worker",
+    "limit": 5000000,
+    "count": 348513,
+    "ms": 436,
+    "workerMs": 435,
+    "durationMs": 436,
+    "frames": 27,
+    "longestGapMs": 18,
+    "longFrames": 0,
+    "longTasks": null
+   }
+  ],
+  "messaging": [
+   {
+    "bytes": 0,
+    "mode": "copy",
+    "roundTripMs": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "bytes": 1048576,
+    "mode": "copy",
+    "roundTripMs": [
+     1,
+     2,
+     3,
+     1,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "bytes": 1048576,
+    "mode": "transfer",
+    "roundTripMs": [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "bytes": 16777216,
+    "mode": "copy",
+    "roundTripMs": [
+     21,
+     21,
+     14,
+     27,
+     26,
+     28,
+     26,
+     27,
+     20,
+     11
+    ]
+   },
+   {
+    "bytes": 16777216,
+    "mode": "transfer",
+    "roundTripMs": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "bytes": 67108864,
+    "mode": "copy",
+    "roundTripMs": [
+     102,
+     75,
+     102,
+     44,
+     43,
+     41,
+     42,
+     42,
+     40,
+     43
+    ]
+   },
+   {
+    "bytes": 67108864,
+    "mode": "transfer",
+    "roundTripMs": [
+     1,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "compute": {
+   "load": {
+    "id": 1,
+    "type": "result",
+    "compileMs": 2,
+    "instantiateMs": 41,
+    "streamed": true,
+    "simd": true
+   },
+   "primes": [
+    {
+     "engine": "js",
+     "limit": 1000000,
+     "count": 78498,
+     "ms": [
+      46,
+      46,
+      45
+     ]
+    },
+    {
+     "engine": "wasm",
+     "limit": 1000000,
+     "count": 78498,
+     "ms": [
+      46,
+      46,
+      46
+     ]
+    },
+    {
+     "engine": "js",
+     "limit": 5000000,
+     "count": 348513,
+     "ms": [
+      436,
+      432,
+      432
+     ]
+    },
+    {
+     "engine": "wasm",
+     "limit": 5000000,
+     "count": 348513,
+     "ms": [
+      432,
+      431,
+      430
+     ]
+    },
+    {
+     "engine": "js",
+     "limit": 10000000,
+     "count": 664579,
+     "ms": [
+      1150,
+      1147,
+      1145
+     ]
+    },
+    {
+     "engine": "wasm",
+     "limit": 10000000,
+     "count": 664579,
+     "ms": [
+      1141,
+      1147,
+      1140
+     ]
+    }
+   ],
+   "blur": [
+    {
+     "engine": "js",
+     "width": 512,
+     "height": 512,
+     "passes": 1,
+     "hash": "3c7bec89",
+     "inputHash": "d878b035",
+     "runs": [
+      {
+       "totalMs": 14,
+       "computeMs": 14
+      },
+      {
+       "totalMs": 15,
+       "computeMs": 15
+      },
+      {
+       "totalMs": 14,
+       "computeMs": 14
+      },
+      {
+       "totalMs": 14,
+       "computeMs": 14
+      },
+      {
+       "totalMs": 14,
+       "computeMs": 14
+      }
+     ]
+    },
+    {
+     "engine": "js-literal",
+     "width": 512,
+     "height": 512,
+     "passes": 1,
+     "hash": "3c7bec89",
+     "inputHash": "d878b035",
+     "runs": [
+      {
+       "totalMs": 12,
+       "computeMs": 12
+      },
+      {
+       "totalMs": 13,
+       "computeMs": 13
+      },
+      {
+       "totalMs": 13,
+       "computeMs": 13
+      },
+      {
+       "totalMs": 13,
+       "computeMs": 13
+      },
+      {
+       "totalMs": 13,
+       "computeMs": 13
+      }
+     ]
+    },
+    {
+     "engine": "wasm",
+     "width": 512,
+     "height": 512,
+     "passes": 1,
+     "hash": "3c7bec89",
+     "inputHash": "d878b035",
+     "runs": [
+      {
+       "totalMs": 9,
+       "copyInMs": 0,
+       "computeMs": 8,
+       "copyOutMs": 1
+      },
+      {
+       "totalMs": 7,
+       "copyInMs": 0,
+       "computeMs": 7,
+       "copyOutMs": 0
+      },
+      {
+       "totalMs": 8,
+       "copyInMs": 0,
+       "computeMs": 7,
+       "copyOutMs": 1
+      },
+      {
+       "totalMs": 7,
+       "copyInMs": 0,
+       "computeMs": 7,
+       "copyOutMs": 0
+      },
+      {
+       "totalMs": 7,
+       "copyInMs": 0,
+       "computeMs": 7,
+       "copyOutMs": 0
+      }
+     ]
+    },
+    {
+     "engine": "simd",
+     "width": 512,
+     "height": 512,
+     "passes": 1,
+     "hash": "3c7bec89",
+     "inputHash": "d878b035",
+     "runs": [
+      {
+       "totalMs": 1,
+       "copyInMs": 0,
+       "computeMs": 1,
+       "copyOutMs": 0
+      },
+      {
+       "totalMs": 1,
+       "copyInMs": 0,
+       "computeMs": 1,
+       "copyOutMs": 0
+      },
+      {
+       "totalMs": 2,
+       "copyInMs": 1,
+       "computeMs": 1,
+       "copyOutMs": 0
+      },
+      {
+       "totalMs": 2,
+       "copyInMs": 0,
+       "computeMs": 2,
+       "copyOutMs": 0
+      },
+      {
+       "totalMs": 2,
+       "copyInMs": 0,
+       "computeMs": 2,
+       "copyOutMs": 0
+      }
+     ]
+    },
+    {
+     "engine": "js",
+     "width": 1024,
+     "height": 1024,
+     "passes": 1,
+     "hash": "b114a4ac",
+     "inputHash": "b4673783",
+     "runs": [
+      {
+       "totalMs": 57,
+       "computeMs": 57
+      },
+      {
+       "totalMs": 57,
+       "computeMs": 57
+      },
+      {
+       "totalMs": 56,
+       "computeMs": 56
+      },
+      {
+       "totalMs": 56,
+       "computeMs": 56
+      },
+      {
+       "totalMs": 56,
+       "computeMs": 56
+      }
+     ]
+    },
+    {
+     "engine": "js-literal",
+     "width": 1024,
+     "height": 1024,
+     "passes": 1,
+     "hash": "b114a4ac",
+     "inputHash": "b4673783",
+     "runs": [
+      {
+       "totalMs": 53,
+       "computeMs": 53
+      },
+      {
+       "totalMs": 52,
+       "computeMs": 52
+      },
+      {
+       "totalMs": 52,
+       "computeMs": 52
+      },
+      {
+       "totalMs": 52,
+       "computeMs": 52
+      },
+      {
+       "totalMs": 52,
+       "computeMs": 52
+      }
+     ]
+    },
+    {
+     "engine": "wasm",
+     "width": 1024,
+     "height": 1024,
+     "passes": 1,
+     "hash": "b114a4ac",
+     "inputHash": "b4673783",
+     "runs": [
+      {
+       "totalMs": 28,
+       "copyInMs": 0,
+       "computeMs": 28,
+       "copyOutMs": 0
+      },
+      {
+       "totalMs": 28,
+       "copyInMs": 0,
+       "computeMs": 28,
+       "copyOutMs": 0
+      },
+      {
+       "totalMs": 29,
+       "copyInMs": 0,
+       "computeMs": 28,
+       "copyOutMs": 1
+      },
+      {
+       "totalMs": 31,
+       "copyInMs": 1,
+       "computeMs": 28,
+       "copyOutMs": 2
+      },
+      {
+       "totalMs": 28,
+       "copyInMs": 0,
+       "computeMs": 28,
+       "copyOutMs": 0
+      }
+     ]
+    },
+    {
+     "engine": "simd",
+     "width": 1024,
+     "height": 1024,
+     "passes": 1,
+     "hash": "b114a4ac",
+     "inputHash": "b4673783",
+     "runs": [
+      {
+       "totalMs": 7,
+       "copyInMs": 0,
+       "computeMs": 7,
+       "copyOutMs": 0
+      },
+      {
+       "totalMs": 7,
+       "copyInMs": 0,
+       "computeMs": 6,
+       "copyOutMs": 1
+      },
+      {
+       "totalMs": 7,
+       "copyInMs": 1,
+       "computeMs": 6,
+       "copyOutMs": 0
+      },
+      {
+       "totalMs": 7,
+       "copyInMs": 1,
+       "computeMs": 6,
+       "copyOutMs": 0
+      },
+      {
+       "totalMs": 7,
+       "copyInMs": 0,
+       "computeMs": 6,
+       "copyOutMs": 1
+      }
+     ]
+    },
+    {
+     "engine": "js",
+     "width": 2048,
+     "height": 2048,
+     "passes": 1,
+     "hash": "265d1136",
+     "inputHash": "797c1ed5",
+     "runs": [
+      {
+       "totalMs": 225,
+       "computeMs": 225
+      },
+      {
+       "totalMs": 229,
+       "computeMs": 229
+      },
+      {
+       "totalMs": 223,
+       "computeMs": 223
+      },
+      {
+       "totalMs": 225,
+       "computeMs": 225
+      },
+      {
+       "totalMs": 225,
+       "computeMs": 225
+      }
+     ]
+    },
+    {
+     "engine": "js-literal",
+     "width": 2048,
+     "height": 2048,
+     "passes": 1,
+     "hash": "265d1136",
+     "inputHash": "797c1ed5",
+     "runs": [
+      {
+       "totalMs": 206,
+       "computeMs": 206
+      },
+      {
+       "totalMs": 206,
+       "computeMs": 206
+      },
+      {
+       "totalMs": 209,
+       "computeMs": 209
+      },
+      {
+       "totalMs": 206,
+       "computeMs": 206
+      },
+      {
+       "totalMs": 212,
+       "computeMs": 212
+      }
+     ]
+    },
+    {
+     "engine": "wasm",
+     "width": 2048,
+     "height": 2048,
+     "passes": 1,
+     "hash": "265d1136",
+     "inputHash": "797c1ed5",
+     "runs": [
+      {
+       "totalMs": 126,
+       "copyInMs": 1,
+       "computeMs": 111,
+       "copyOutMs": 14
+      },
+      {
+       "totalMs": 115,
+       "copyInMs": 1,
+       "computeMs": 112,
+       "copyOutMs": 2
+      },
+      {
+       "totalMs": 114,
+       "copyInMs": 1,
+       "computeMs": 111,
+       "copyOutMs": 2
+      },
+      {
+       "totalMs": 125,
+       "copyInMs": 1,
+       "computeMs": 111,
+       "copyOutMs": 13
+      },
+      {
+       "totalMs": 125,
+       "copyInMs": 1,
+       "computeMs": 111,
+       "copyOutMs": 13
+      }
+     ]
+    },
+    {
+     "engine": "simd",
+     "width": 2048,
+     "height": 2048,
+     "passes": 1,
+     "hash": "265d1136",
+     "inputHash": "797c1ed5",
+     "runs": [
+      {
+       "totalMs": 29,
+       "copyInMs": 1,
+       "computeMs": 25,
+       "copyOutMs": 3
+      },
+      {
+       "totalMs": 30,
+       "copyInMs": 2,
+       "computeMs": 24,
+       "copyOutMs": 4
+      },
+      {
+       "totalMs": 29,
+       "copyInMs": 1,
+       "computeMs": 25,
+       "copyOutMs": 3
+      },
+      {
+       "totalMs": 39,
+       "copyInMs": 2,
+       "computeMs": 24,
+       "copyOutMs": 13
+      },
+      {
+       "totalMs": 29,
+       "copyInMs": 1,
+       "computeMs": 25,
+       "copyOutMs": 3
+      }
+     ]
+    }
+   ]
+  },
+  "gpu": {
+   "available": false,
+   "reason": "navigator.gpu is not defined on this page"
+  },
+  "sqlite": [
+   {
+    "memory": true,
+    "open": {
+     "id": 1,
+     "type": "result",
+     "rows": 0,
+     "created": "2026-12-22T21:24:49.510Z",
+     "bytes": 32768,
+     "indexed": false,
+     "persistent": false,
+     "vfs": "memory",
+     "version": "3.55.0",
+     "initMs": 28,
+     "openMs": 11,
+     "fallbackReason": "In memory, as requested"
+    },
+    "insert": {
+     "rows": 100000,
+     "ms": 604
+    },
+    "queries": {
+     "actions": {
+      "ms": [
+       32,
+       31,
+       32,
+       31,
+       31
+      ],
+      "plan": [
+       "SCAN events",
+       "USE TEMP B-TREE FOR GROUP BY",
+       "USE TEMP B-TREE FOR ORDER BY"
+      ]
+     },
+     "sites": {
+      "ms": [
+       13,
+       13,
+       12,
+       13,
+       14
+      ],
+      "plan": [
+       "SCAN events",
+       "USE TEMP B-TREE FOR GROUP BY",
+       "USE TEMP B-TREE FOR ORDER BY"
+      ]
+     },
+     "months": {
+      "ms": [
+       53,
+       52,
+       60,
+       52,
+       52
+      ],
+      "plan": [
+       "SCAN events",
+       "USE TEMP B-TREE FOR GROUP BY"
+      ]
+     },
+     "person": {
+      "ms": [
+       6,
+       6,
+       6,
+       6,
+       6
+      ],
+      "plan": [
+       "SCAN events",
+       "USE TEMP B-TREE FOR ORDER BY"
+      ]
+     },
+     "personIndexed": {
+      "ms": [
+       1,
+       0,
+       1,
+       0,
+       1
+      ],
+      "plan": [
+       "SEARCH events USING INDEX events_person (person=?)",
+       "USE TEMP B-TREE FOR ORDER BY"
+      ]
+     }
+    },
+    "index": 57,
+    "export": {
+     "bytes": 6782976,
+     "ms": 8
+    },
+    "facts": {
+     "id": 35,
+     "type": "result",
+     "rows": 100000,
+     "created": "2026-12-22T21:24:49.510Z",
+     "bytes": 6782976,
+     "indexed": true,
+     "persistent": false,
+     "vfs": "memory"
+    }
+   },
+   {
+    "memory": false,
+    "open": {
+     "id": 2,
+     "type": "result",
+     "rows": 0,
+     "created": "2026-12-22T21:24:50.903Z",
+     "bytes": 32768,
+     "indexed": false,
+     "persistent": true,
+     "vfs": "opfs-sahpool",
+     "version": "3.55.0",
+     "initMs": 26,
+     "openMs": 18,
+     "fallbackReason": null
+    },
+    "insert": {
+     "rows": 100000,
+     "ms": 606
+    },
+    "queries": {
+     "actions": {
+      "ms": [
+       31,
+       32,
+       32,
+       31,
+       31
+      ],
+      "plan": [
+       "SCAN events",
+       "USE TEMP B-TREE FOR GROUP BY",
+       "USE TEMP B-TREE FOR ORDER BY"
+      ]
+     },
+     "sites": {
+      "ms": [
+       13,
+       13,
+       13,
+       13,
+       13
+      ],
+      "plan": [
+       "SCAN events",
+       "USE TEMP B-TREE FOR GROUP BY",
+       "USE TEMP B-TREE FOR ORDER BY"
+      ]
+     },
+     "months": {
+      "ms": [
+       51,
+       52,
+       51,
+       52,
+       51
+      ],
+      "plan": [
+       "SCAN events",
+       "USE TEMP B-TREE FOR GROUP BY"
+      ]
+     },
+     "person": {
+      "ms": [
+       5,
+       6,
+       7,
+       7,
+       6
+      ],
+      "plan": [
+       "SCAN events",
+       "USE TEMP B-TREE FOR ORDER BY"
+      ]
+     },
+     "personIndexed": {
+      "ms": [
+       1,
+       0,
+       1,
+       0,
+       1
+      ],
+      "plan": [
+       "SEARCH events USING INDEX events_person (person=?)",
+       "USE TEMP B-TREE FOR ORDER BY"
+      ]
+     }
+    },
+    "index": 62,
+    "export": {
+     "bytes": 6782976,
+     "ms": 8
+    },
+    "facts": {
+     "id": 36,
+     "type": "result",
+     "rows": 100000,
+     "created": "2026-12-22T21:24:50.903Z",
+     "bytes": 6782976,
+     "indexed": true,
+     "persistent": true,
+     "vfs": "opfs-sahpool"
+    },
+    "wipe": {
+     "id": 37,
+     "type": "result",
+     "removed": true
+    }
+   }
+  ],
+  "image": {
+   "hash": "ccb134d4",
+   "runs": [
+    {
+     "workers": 1,
+     "width": 2048,
+     "height": 2048,
+     "filters": [
+      {
+       "name": "blur",
+       "passes": 2
+      },
+      {
+       "name": "sharpen"
+      },
+      {
+       "name": "edges"
+      }
+     ],
+     "runs": [
+      {
+       "totalMs": 602,
+       "copyMs": 22,
+       "strips": [
+        579
+       ]
+      },
+      {
+       "totalMs": 550,
+       "copyMs": 20,
+       "strips": [
+        528
+       ]
+      },
+      {
+       "totalMs": 545,
+       "copyMs": 10,
+       "strips": [
+        534
+       ]
+      }
+     ]
+    },
+    {
+     "workers": 2,
+     "width": 2048,
+     "height": 2048,
+     "filters": [
+      {
+       "name": "blur",
+       "passes": 2
+      },
+      {
+       "name": "sharpen"
+      },
+      {
+       "name": "edges"
+      }
+     ],
+     "runs": [
+      {
+       "totalMs": 316,
+       "copyMs": 15,
+       "strips": [
+        309,
+        281
+       ]
+      },
+      {
+       "totalMs": 284,
+       "copyMs": 13,
+       "strips": [
+        273,
+        274
+       ]
+      },
+      {
+       "totalMs": 284,
+       "copyMs": 12,
+       "strips": [
+        273,
+        275
+       ]
+      }
+     ]
+    },
+    {
+     "workers": 4,
+     "width": 2048,
+     "height": 2048,
+     "filters": [
+      {
+       "name": "blur",
+       "passes": 2
+      },
+      {
+       "name": "sharpen"
+      },
+      {
+       "name": "edges"
+      }
+     ],
+     "runs": [
+      {
+       "totalMs": 196,
+       "copyMs": 14,
+       "strips": [
+        191,
+        166,
+        177,
+        176
+       ]
+      },
+      {
+       "totalMs": 168,
+       "copyMs": 17,
+       "strips": [
+        158,
+        158,
+        158,
+        151
+       ]
+      },
+      {
+       "totalMs": 176,
+       "copyMs": 12,
+       "strips": [
+        153,
+        155,
+        155,
+        169
+       ]
+      }
+     ]
+    },
+    {
+     "workers": 8,
+     "width": 2048,
+     "height": 2048,
+     "filters": [
+      {
+       "name": "blur",
+       "passes": 2
+      },
+      {
+       "name": "sharpen"
+      },
+      {
+       "name": "edges"
+      }
+     ],
+     "runs": [
+      {
+       "totalMs": 225,
+       "copyMs": 21,
+       "strips": [
+        197,
+        130,
+        130,
+        219,
+        155,
+        217,
+        213,
+        159
+       ]
+      },
+      {
+       "totalMs": 137,
+       "copyMs": 15,
+       "strips": [
+        115,
+        102,
+        111,
+        103,
+        106,
+        111,
+        104,
+        127
+       ]
+      },
+      {
+       "totalMs": 105,
+       "copyMs": 18,
+       "strips": [
+        102,
+        95,
+        95,
+        94,
+        73,
+        78,
+        74,
+        72
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "errors": {},
+ "finishedAt": "2026-12-22T21:24:57.993Z",
+ "launcher": {
+  "browser": "webkit",
+  "name": "Playwright WebKit (not Safari)",
+  "version": "27.2",
+  "flags": [
+   "headless",
+   "persistent profile"
+  ],
+  "run": 3,
+  "mode": "ordinary",
+  "wallSeconds": 40.818,
+  "loadAverage1m": {
+   "before": 1.81,
+   "after": 1.78
+  }
+ },
+ "machine": {
+  "cpu": "AMD Ryzen 7 160 with Radeon Graphics",
+  "logicalCpus": 16,
+  "memoryGiB": 22,
+  "os": "Ubuntu 26.04.1 LTS",
+  "kernel": "7.0.0-48-generic",
+  "governor": "powersave",
+  "energyPreference": "balance_performance",
+  "onMains": true,
+  "node": "v22.23.5"
+ }
+}

@@ -1,0 +1,747 @@
+{
+ "schema": 1,
+ "label": "chrome-ordinary-3",
+ "startedAt": "2026-12-22T21:17:30.375Z",
+ "page": "http://127.0.0.1:8787/bench/",
+ "browser": {
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+  "brands": [
+   "Google Chrome 159",
+   "Not/A)Brand 8",
+   "Chromium 159"
+  ],
+  "platform": "Linux",
+  "hardwareConcurrency": 16
+ },
+ "context": {
+  "isSecureContext": true,
+  "crossOriginIsolated": false
+ },
+ "config": {
+  "suites": [
+   "capabilities",
+   "gpu"
+  ],
+  "samples": 5
+ },
+ "results": {
+  "capabilities": [
+   {
+    "group": "Computation",
+    "id": "wasm",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Computation",
+    "id": "wasm-streaming",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Computation",
+    "id": "wasm-simd",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Computation",
+    "id": "wasm-relaxed-simd",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Computation",
+    "id": "wasm-threads",
+    "status": "isolation",
+    "detail": "The engine runs threads, but this page cannot hand shared memory to a worker without cross-origin isolation"
+   },
+   {
+    "group": "Computation",
+    "id": "wasm-exceptions",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Computation",
+    "id": "wasm-tail-calls",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Computation",
+    "id": "wasm-gc",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Computation",
+    "id": "wasm-memory64",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Computation",
+    "id": "wasm-jspi",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Concurrency",
+    "id": "workers",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Concurrency",
+    "id": "module-workers",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Concurrency",
+    "id": "shared-workers",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Concurrency",
+    "id": "logical-processors",
+    "status": "available",
+    "detail": "16"
+   },
+   {
+    "group": "Concurrency",
+    "id": "sab",
+    "status": "isolation",
+    "detail": "Exposed only to cross-origin isolated pages"
+   },
+   {
+    "group": "Concurrency",
+    "id": "atomics-wait-async",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Concurrency",
+    "id": "offscreen-canvas",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Concurrency",
+    "id": "scheduler-yield",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Concurrency",
+    "id": "scheduler-post-task",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Concurrency",
+    "id": "long-tasks",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Concurrency",
+    "id": "long-animation-frames",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Graphics",
+    "id": "canvas-2d",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Graphics",
+    "id": "webgl",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Graphics",
+    "id": "webgl2",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Graphics",
+    "id": "webgpu",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Graphics",
+    "id": "webgpu-adapter",
+    "status": "available",
+    "detail": "max 1024 invocations per workgroup; 4096 MiB per storage binding; timestamp-query, shader-f16"
+   },
+   {
+    "group": "Storage",
+    "id": "indexeddb",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Storage",
+    "id": "cache-api",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Storage",
+    "id": "opfs",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Storage",
+    "id": "file-pickers",
+    "status": "permission",
+    "detail": "Each file or folder is chosen by the person"
+   },
+   {
+    "group": "Storage",
+    "id": "storage-estimate",
+    "status": "available",
+    "detail": "0.000 GiB used of 10.0 GiB offered to this origin"
+   },
+   {
+    "group": "Storage",
+    "id": "storage-persisted",
+    "status": "permission",
+    "detail": "Not granted: this origin’s data is best effort and can be evicted"
+   },
+   {
+    "group": "Network",
+    "id": "service-workers",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Network",
+    "id": "background-sync",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Network",
+    "id": "periodic-sync",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Network",
+    "id": "websocket",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Network",
+    "id": "websocket-stream",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Network",
+    "id": "webtransport",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Network",
+    "id": "online",
+    "status": "available",
+    "detail": "The browser believes a network is available"
+   },
+   {
+    "group": "Security",
+    "id": "secure-context",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Security",
+    "id": "cross-origin-isolated",
+    "status": "unavailable",
+    "detail": "This page is not served with COOP and COEP"
+   },
+   {
+    "group": "Security",
+    "id": "web-crypto",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Security",
+    "id": "memory-measurement",
+    "status": "unavailable",
+    "detail": ""
+   },
+   {
+    "group": "Security",
+    "id": "webusb",
+    "status": "permission",
+    "detail": "Each device is chosen by the person"
+   },
+   {
+    "group": "Security",
+    "id": "web-serial",
+    "status": "permission",
+    "detail": "Each port is chosen by the person"
+   },
+   {
+    "group": "Security",
+    "id": "webhid",
+    "status": "permission",
+    "detail": "Each device is chosen by the person"
+   },
+   {
+    "group": "Security",
+    "id": "web-bluetooth",
+    "status": "unavailable",
+    "detail": ""
+   },
+   {
+    "group": "Concurrency",
+    "id": "worker-offscreen",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Graphics",
+    "id": "worker-webgpu",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Storage",
+    "id": "opfs-sync",
+    "status": "available",
+    "detail": ""
+   }
+  ],
+  "gpu": {
+   "available": true,
+   "setup": {
+    "adapterMs": 43.299999999813735,
+    "deviceMs": 3.2000000001862645,
+    "pipelineMs": 4.2999999998137355,
+    "timestamps": true,
+    "adapter": {
+     "vendor": "amd",
+     "architecture": "rdna-2",
+     "description": "",
+     "fallback": false
+    },
+    "limits": {
+     "maxStorageBufferBindingSize": 4294967292,
+     "maxBufferSize": 4294967292
+    }
+   },
+   "runs": [
+    {
+     "engine": "gpu",
+     "width": 512,
+     "height": 512,
+     "passes": 1,
+     "hash": "3c7bec89",
+     "runs": [
+      {
+       "totalMs": 11.100000000558794,
+       "uploadMs": 1.2000000001862645,
+       "computeMs": 2.7999999998137355,
+       "readbackMs": 6.400000000372529,
+       "gpuMs": 0.2096
+      },
+      {
+       "totalMs": 9.700000000186265,
+       "uploadMs": 1.2999999998137355,
+       "computeMs": 2.6000000005587935,
+       "readbackMs": 5.599999999627471,
+       "gpuMs": 0.25794
+      },
+      {
+       "totalMs": 10,
+       "uploadMs": 1.2999999998137355,
+       "computeMs": 2.7000000001862645,
+       "readbackMs": 5.699999999254942,
+       "gpuMs": 0.2589
+      },
+      {
+       "totalMs": 9.799999999813735,
+       "uploadMs": 1.2999999998137355,
+       "computeMs": 2.7000000001862645,
+       "readbackMs": 5.400000000372529,
+       "gpuMs": 0.20392
+      },
+      {
+       "totalMs": 9.599999999627471,
+       "uploadMs": 1.2999999998137355,
+       "computeMs": 2.7000000001862645,
+       "readbackMs": 5.199999999254942,
+       "gpuMs": 0.26062
+      }
+     ]
+    },
+    {
+     "engine": "gpu",
+     "width": 1024,
+     "height": 1024,
+     "passes": 1,
+     "hash": "b114a4ac",
+     "runs": [
+      {
+       "totalMs": 25.90000000037253,
+       "uploadMs": 7.3999999994412065,
+       "computeMs": 3.400000000372529,
+       "readbackMs": 14.5,
+       "gpuMs": 0.43584
+      },
+      {
+       "totalMs": 22.300000000745058,
+       "uploadMs": 4.300000000745058,
+       "computeMs": 3.099999999627471,
+       "readbackMs": 14.400000000372529,
+       "gpuMs": 0.785
+      },
+      {
+       "totalMs": 20.799999999813735,
+       "uploadMs": 3.3999999994412065,
+       "computeMs": 3.400000000372529,
+       "readbackMs": 13.5,
+       "gpuMs": 0.43228
+      },
+      {
+       "totalMs": 21.799999999813735,
+       "uploadMs": 4,
+       "computeMs": 3.2000000001862645,
+       "readbackMs": 14.099999999627471,
+       "gpuMs": 0.43968
+      },
+      {
+       "totalMs": 21.5,
+       "uploadMs": 3.7999999998137355,
+       "computeMs": 3.2000000001862645,
+       "readbackMs": 13.900000000372529,
+       "gpuMs": 0.43012
+      }
+     ]
+    },
+    {
+     "engine": "gpu",
+     "width": 2048,
+     "height": 2048,
+     "passes": 1,
+     "hash": "265d1136",
+     "runs": [
+      {
+       "totalMs": 48.299999999813735,
+       "uploadMs": 26.59999999962747,
+       "computeMs": 3.7999999998137355,
+       "readbackMs": 15.5,
+       "gpuMs": 1.82452
+      },
+      {
+       "totalMs": 34.80000000074506,
+       "uploadMs": 14.899999999441206,
+       "computeMs": 2.7000000001862645,
+       "readbackMs": 16.600000000558794,
+       "gpuMs": 1.73712
+      },
+      {
+       "totalMs": 37.59999999962747,
+       "uploadMs": 14.799999999813735,
+       "computeMs": 2.900000000372529,
+       "readbackMs": 17,
+       "gpuMs": 1.74944
+      },
+      {
+       "totalMs": 34.39999999944121,
+       "uploadMs": 14.799999999813735,
+       "computeMs": 3.2999999998137355,
+       "readbackMs": 15.700000000186265,
+       "gpuMs": 1.8436
+      },
+      {
+       "totalMs": 37.60000000055879,
+       "uploadMs": 15.100000000558794,
+       "computeMs": 3.2000000001862645,
+       "readbackMs": 16.799999999813735,
+       "gpuMs": 1.88748
+      }
+     ]
+    },
+    {
+     "engine": "js",
+     "width": 1024,
+     "height": 1024,
+     "passes": 10,
+     "hash": "fcb16f12",
+     "runs": [
+      {
+       "totalMs": 828.5,
+       "computeMs": 828.5
+      },
+      {
+       "totalMs": 827.3000000007451,
+       "computeMs": 827.3000000007451
+      },
+      {
+       "totalMs": 828.5999999996275,
+       "computeMs": 828.5999999996275
+      }
+     ]
+    },
+    {
+     "engine": "wasm",
+     "width": 1024,
+     "height": 1024,
+     "passes": 10,
+     "hash": "fcb16f12",
+     "runs": [
+      {
+       "totalMs": 312.40000000037253,
+       "copyInMs": 0.6000000005587935,
+       "computeMs": 309.79999999981374,
+       "copyOutMs": 2
+      },
+      {
+       "totalMs": 309.20000000018626,
+       "copyInMs": 0.39999999944120646,
+       "computeMs": 306.80000000074506,
+       "copyOutMs": 2
+      },
+      {
+       "totalMs": 309.20000000018626,
+       "copyInMs": 0.40000000037252903,
+       "computeMs": 306.79999999981374,
+       "copyOutMs": 2
+      },
+      {
+       "totalMs": 309.29999999981374,
+       "copyInMs": 0.40000000037252903,
+       "computeMs": 306.70000000018626,
+       "copyOutMs": 2.199999999254942
+      },
+      {
+       "totalMs": 311.29999999981374,
+       "copyInMs": 0.40000000037252903,
+       "computeMs": 309,
+       "copyOutMs": 1.8999999994412065
+      }
+     ]
+    },
+    {
+     "engine": "simd",
+     "width": 1024,
+     "height": 1024,
+     "passes": 10,
+     "hash": "fcb16f12",
+     "runs": [
+      {
+       "totalMs": 55.90000000037253,
+       "copyInMs": 0.40000000037252903,
+       "computeMs": 53.59999999962747,
+       "copyOutMs": 1.900000000372529
+      },
+      {
+       "totalMs": 57.90000000037253,
+       "copyInMs": 0.40000000037252903,
+       "computeMs": 55.09999999962747,
+       "copyOutMs": 2.300000000745058
+      },
+      {
+       "totalMs": 56,
+       "copyInMs": 0.40000000037252903,
+       "computeMs": 53.40000000037253,
+       "copyOutMs": 2.099999999627471
+      },
+      {
+       "totalMs": 55,
+       "copyInMs": 0.2999999998137355,
+       "computeMs": 52.799999999813735,
+       "copyOutMs": 1.900000000372529
+      },
+      {
+       "totalMs": 56.59999999962747,
+       "copyInMs": 0.39999999944120646,
+       "computeMs": 54.10000000055879,
+       "copyOutMs": 2.099999999627471
+      }
+     ]
+    },
+    {
+     "engine": "gpu",
+     "width": 1024,
+     "height": 1024,
+     "passes": 10,
+     "hash": "fcb16f12",
+     "runs": [
+      {
+       "totalMs": 22.59999999962747,
+       "uploadMs": 3.599999999627471,
+       "computeMs": 6.5,
+       "readbackMs": 12.100000000558794,
+       "gpuMs": 4.62061
+      },
+      {
+       "totalMs": 21.5,
+       "uploadMs": 2.7999999998137355,
+       "computeMs": 5.900000000372529,
+       "readbackMs": 12.200000000186265,
+       "gpuMs": 3.32812
+      },
+      {
+       "totalMs": 22.600000000558794,
+       "uploadMs": 3.7999999998137355,
+       "computeMs": 5.900000000372529,
+       "readbackMs": 11.400000000372529,
+       "gpuMs": 3.23184
+      },
+      {
+       "totalMs": 21.90000000037253,
+       "uploadMs": 2.400000000372529,
+       "computeMs": 5.5,
+       "readbackMs": 13.299999999813735,
+       "gpuMs": 3.42672
+      },
+      {
+       "totalMs": 22.90000000037253,
+       "uploadMs": 3.7999999998137355,
+       "computeMs": 5.7000000001862645,
+       "readbackMs": 13,
+       "gpuMs": 3.19628
+      }
+     ]
+    },
+    {
+     "engine": "simd",
+     "width": 2048,
+     "height": 2048,
+     "passes": 10,
+     "hash": "e411198b",
+     "runs": [
+      {
+       "totalMs": 224.09999999962747,
+       "copyInMs": 3.099999999627471,
+       "computeMs": 212.6000000005588,
+       "copyOutMs": 8.399999999441206
+      },
+      {
+       "totalMs": 226.70000000018626,
+       "copyInMs": 3.1000000005587935,
+       "computeMs": 214.09999999962747,
+       "copyOutMs": 9.400000000372529
+      },
+      {
+       "totalMs": 224.40000000037253,
+       "copyInMs": 3.2000000001862645,
+       "computeMs": 212.70000000018626,
+       "copyOutMs": 8.399999999441206
+      },
+      {
+       "totalMs": 223.90000000037253,
+       "copyInMs": 3.1000000005587935,
+       "computeMs": 212.5,
+       "copyOutMs": 8.299999999813735
+      },
+      {
+       "totalMs": 224.20000000018626,
+       "copyInMs": 3.2000000001862645,
+       "computeMs": 212.79999999981374,
+       "copyOutMs": 8.200000000186265
+      }
+     ]
+    },
+    {
+     "engine": "gpu",
+     "width": 2048,
+     "height": 2048,
+     "passes": 10,
+     "hash": "e411198b",
+     "runs": [
+      {
+       "totalMs": 48.90000000037253,
+       "uploadMs": 15.099999999627471,
+       "computeMs": 15.5,
+       "readbackMs": 15.600000000558794,
+       "gpuMs": 13.45428
+      },
+      {
+       "totalMs": 44.5,
+       "uploadMs": 12.700000000186265,
+       "computeMs": 14.700000000186265,
+       "readbackMs": 16.59999999962747,
+       "gpuMs": 12.85311
+      },
+      {
+       "totalMs": 49.89999999944121,
+       "uploadMs": 16,
+       "computeMs": 15.099999999627471,
+       "readbackMs": 16.299999999813735,
+       "gpuMs": 13.26856
+      },
+      {
+       "totalMs": 43.5,
+       "uploadMs": 13.5,
+       "computeMs": 13.799999999813735,
+       "readbackMs": 15.799999999813735,
+       "gpuMs": 13.00588
+      },
+      {
+       "totalMs": 49.09999999962747,
+       "uploadMs": 15.5,
+       "computeMs": 14.900000000372529,
+       "readbackMs": 15.699999999254942,
+       "gpuMs": 12.8564
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "errors": {},
+ "finishedAt": "2026-12-22T21:17:39.886Z",
+ "launcher": {
+  "browser": "chrome",
+  "name": "Google Chrome",
+  "version": "Google Chrome 159.0.8154.112",
+  "flags": [
+   "--headless=new",
+   "--no-first-run",
+   "--no-default-browser-check",
+   "--disable-extensions",
+   "--disable-background-networking",
+   "--disable-sync",
+   "--disable-component-update",
+   "--enable-unsafe-webgpu",
+   "--enable-features=Vulkan",
+   "--enable-gpu"
+  ],
+  "run": 3,
+  "mode": "ordinary",
+  "wallSeconds": 9.824,
+  "loadAverage1m": {
+   "before": 1.27,
+   "after": 1.23
+  }
+ },
+ "machine": {
+  "cpu": "AMD Ryzen 7 160 with Radeon Graphics",
+  "logicalCpus": 16,
+  "memoryGiB": 22,
+  "os": "Ubuntu 26.04.1 LTS",
+  "kernel": "7.0.0-48-generic",
+  "governor": "powersave",
+  "energyPreference": "balance_performance",
+  "onMains": true,
+  "node": "v22.23.5"
+ }
+}

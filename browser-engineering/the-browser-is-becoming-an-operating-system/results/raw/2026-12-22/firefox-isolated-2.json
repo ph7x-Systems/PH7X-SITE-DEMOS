@@ -1,0 +1,461 @@
+{
+ "schema": 1,
+ "label": "firefox-isolated-2",
+ "startedAt": "2026-12-22T21:20:10.013Z",
+ "page": "http://127.0.0.1:8787/isolated/bench/",
+ "browser": {
+  "userAgent": "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0",
+  "brands": null,
+  "platform": null,
+  "hardwareConcurrency": 16
+ },
+ "context": {
+  "isSecureContext": true,
+  "crossOriginIsolated": true
+ },
+ "config": {
+  "suites": [
+   "capabilities",
+   "shared"
+  ],
+  "samples": 5
+ },
+ "results": {
+  "capabilities": [
+   {
+    "group": "Computation",
+    "id": "wasm",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Computation",
+    "id": "wasm-streaming",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Computation",
+    "id": "wasm-simd",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Computation",
+    "id": "wasm-relaxed-simd",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Computation",
+    "id": "wasm-threads",
+    "status": "available",
+    "detail": "Shared memory created and sendable to a worker"
+   },
+   {
+    "group": "Computation",
+    "id": "wasm-exceptions",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Computation",
+    "id": "wasm-tail-calls",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Computation",
+    "id": "wasm-gc",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Computation",
+    "id": "wasm-memory64",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Computation",
+    "id": "wasm-jspi",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Concurrency",
+    "id": "workers",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Concurrency",
+    "id": "module-workers",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Concurrency",
+    "id": "shared-workers",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Concurrency",
+    "id": "logical-processors",
+    "status": "available",
+    "detail": "16"
+   },
+   {
+    "group": "Concurrency",
+    "id": "sab",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Concurrency",
+    "id": "atomics-wait-async",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Concurrency",
+    "id": "offscreen-canvas",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Concurrency",
+    "id": "scheduler-yield",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Concurrency",
+    "id": "scheduler-post-task",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Concurrency",
+    "id": "long-tasks",
+    "status": "unavailable",
+    "detail": ""
+   },
+   {
+    "group": "Concurrency",
+    "id": "long-animation-frames",
+    "status": "unavailable",
+    "detail": ""
+   },
+   {
+    "group": "Graphics",
+    "id": "canvas-2d",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Graphics",
+    "id": "webgl",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Graphics",
+    "id": "webgl2",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Graphics",
+    "id": "webgpu",
+    "status": "unavailable",
+    "detail": "navigator.gpu is not defined"
+   },
+   {
+    "group": "Graphics",
+    "id": "webgpu-adapter",
+    "status": "unavailable",
+    "detail": "No WebGPU interface"
+   },
+   {
+    "group": "Storage",
+    "id": "indexeddb",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Storage",
+    "id": "cache-api",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Storage",
+    "id": "opfs",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Storage",
+    "id": "file-pickers",
+    "status": "unavailable",
+    "detail": ""
+   },
+   {
+    "group": "Storage",
+    "id": "storage-estimate",
+    "status": "available",
+    "detail": "0.000 GiB used of 10.0 GiB offered to this origin"
+   },
+   {
+    "group": "Storage",
+    "id": "storage-persisted",
+    "status": "permission",
+    "detail": "Not granted: this origin’s data is best effort and can be evicted"
+   },
+   {
+    "group": "Network",
+    "id": "service-workers",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Network",
+    "id": "background-sync",
+    "status": "unavailable",
+    "detail": ""
+   },
+   {
+    "group": "Network",
+    "id": "periodic-sync",
+    "status": "unavailable",
+    "detail": ""
+   },
+   {
+    "group": "Network",
+    "id": "websocket",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Network",
+    "id": "websocket-stream",
+    "status": "unavailable",
+    "detail": ""
+   },
+   {
+    "group": "Network",
+    "id": "webtransport",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Network",
+    "id": "online",
+    "status": "available",
+    "detail": "The browser believes a network is available"
+   },
+   {
+    "group": "Security",
+    "id": "secure-context",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Security",
+    "id": "cross-origin-isolated",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Security",
+    "id": "web-crypto",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Security",
+    "id": "memory-measurement",
+    "status": "unavailable",
+    "detail": ""
+   },
+   {
+    "group": "Security",
+    "id": "webusb",
+    "status": "unavailable",
+    "detail": ""
+   },
+   {
+    "group": "Security",
+    "id": "web-serial",
+    "status": "permission",
+    "detail": "Each port is chosen by the person"
+   },
+   {
+    "group": "Security",
+    "id": "webhid",
+    "status": "unavailable",
+    "detail": ""
+   },
+   {
+    "group": "Security",
+    "id": "web-bluetooth",
+    "status": "unavailable",
+    "detail": ""
+   },
+   {
+    "group": "Concurrency",
+    "id": "worker-offscreen",
+    "status": "available",
+    "detail": ""
+   },
+   {
+    "group": "Graphics",
+    "id": "worker-webgpu",
+    "status": "unavailable",
+    "detail": ""
+   },
+   {
+    "group": "Storage",
+    "id": "opfs-sync",
+    "status": "available",
+    "detail": ""
+   }
+  ],
+  "shared": {
+   "available": true,
+   "runs": [
+    {
+     "engine": "wasm",
+     "threads": 1,
+     "limit": 10000000,
+     "ms": [
+      1265.76,
+      1254.4200000000005,
+      1249.3400000000001
+     ]
+    },
+    {
+     "engine": "wasm",
+     "threads": 2,
+     "limit": 10000000,
+     "ms": [
+      653.9400000000005,
+      647.3800000000001,
+      640.7799999999988
+     ]
+    },
+    {
+     "engine": "wasm",
+     "threads": 4,
+     "limit": 10000000,
+     "ms": [
+      338.2399999999998,
+      343.4400000000005,
+      348.6800000000003
+     ]
+    },
+    {
+     "engine": "wasm",
+     "threads": 8,
+     "limit": 10000000,
+     "ms": [
+      205.1800000000003,
+      230.02000000000044,
+      232.07999999999993
+     ]
+    },
+    {
+     "engine": "wasm",
+     "threads": 16,
+     "limit": 10000000,
+     "ms": [
+      217.97999999999956,
+      216,
+      215.39999999999964
+     ]
+    },
+    {
+     "engine": "js",
+     "threads": 1,
+     "limit": 10000000,
+     "ms": [
+      1270.6400000000012,
+      1269.6000000000004,
+      1266.5400000000009
+     ]
+    },
+    {
+     "engine": "js",
+     "threads": 2,
+     "limit": 10000000,
+     "ms": [
+      656.5200000000004,
+      647.7199999999975,
+      642.5799999999981
+     ]
+    },
+    {
+     "engine": "js",
+     "threads": 4,
+     "limit": 10000000,
+     "ms": [
+      376.8600000000006,
+      400.7000000000007,
+      388.8199999999997
+     ]
+    },
+    {
+     "engine": "js",
+     "threads": 8,
+     "limit": 10000000,
+     "ms": [
+      254,
+      272.6999999999971,
+      247.23999999999796
+     ]
+    },
+    {
+     "engine": "js",
+     "threads": 16,
+     "limit": 10000000,
+     "ms": [
+      263.3600000000006,
+      275.8199999999997,
+      274.5400000000009
+     ]
+    }
+   ]
+  }
+ },
+ "errors": {},
+ "finishedAt": "2026-12-22T21:20:32.423Z",
+ "launcher": {
+  "browser": "firefox",
+  "name": "Mozilla Firefox",
+  "version": "Mozilla Firefox 162.0.1",
+  "flags": [
+   "--headless",
+   "--no-remote"
+  ],
+  "run": 2,
+  "mode": "isolated",
+  "wallSeconds": 23.983,
+  "loadAverage1m": {
+   "before": 2.54,
+   "after": 3.1
+  }
+ },
+ "machine": {
+  "cpu": "AMD Ryzen 7 160 with Radeon Graphics",
+  "logicalCpus": 16,
+  "memoryGiB": 22,
+  "os": "Ubuntu 26.04.1 LTS",
+  "kernel": "7.0.0-48-generic",
+  "governor": "powersave",
+  "energyPreference": "balance_performance",
+  "onMains": true,
+  "node": "v22.23.5"
+ }
+}

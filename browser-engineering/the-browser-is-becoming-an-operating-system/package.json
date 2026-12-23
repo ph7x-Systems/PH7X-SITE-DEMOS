@@ -1,0 +1,24 @@
+{
+  "name": "the-browser-is-becoming-an-operating-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Browser runtime laboratories: workers, WebAssembly, WebGPU, SQLite, OPFS, service workers and capability detection.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "build:wasm": "node tools/build-wasm.mjs",
+    "check:wasm": "node tools/build-wasm.mjs --check",
+    "test": "node tools/build-wasm.mjs --check && node tools/summarize.mjs --check && node --test --test-reporter=tap test/*.test.mjs",
+    "serve": "node bench/serve.mjs",
+    "bench": "node bench/run.mjs"
+  },
+  "dependencies": {
+    "@sqlite.org/sqlite-wasm": "3.55.0-build1"
+  },
+  "devDependencies": {
+    "wabt": "1.0.39"
+  }
+}

@@ -1,0 +1,5615 @@
+{
+ "schema": 1,
+ "source": "results/raw/2026-12-22",
+ "collected": "2026-12-22",
+ "machine": {
+  "cpu": "AMD Ryzen 7 160 with Radeon Graphics",
+  "logicalCpus": 16,
+  "memoryGiB": 22,
+  "os": "Ubuntu 26.04.1 LTS",
+  "kernel": "7.0.0-48-generic",
+  "governor": "powersave",
+  "energyPreference": "balance_performance",
+  "onMains": true,
+  "node": "v22.23.5"
+ },
+ "statistic": "Median of every sample of every launch, with minimum, maximum, sample count and the median of each launch.",
+ "browsers": {
+  "chrome": {
+   "name": "Google Chrome",
+   "version": "Google Chrome 159.0.8154.112",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+   "flags": [
+    "--headless=new",
+    "--no-first-run",
+    "--no-default-browser-check",
+    "--disable-extensions",
+    "--disable-background-networking",
+    "--disable-sync",
+    "--disable-component-update",
+    "--enable-gpu"
+   ],
+   "hardwareConcurrency": 16,
+   "launches": 3,
+   "files": [
+    "chrome-isolated-1.json",
+    "chrome-isolated-2.json",
+    "chrome-isolated-3.json",
+    "chrome-ordinary-1.json",
+    "chrome-ordinary-2.json",
+    "chrome-ordinary-3.json"
+   ]
+  },
+  "chrome-webgpu-flag": {
+   "name": "Google Chrome",
+   "version": "Google Chrome 159.0.8154.112",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+   "flags": [
+    "--headless=new",
+    "--no-first-run",
+    "--no-default-browser-check",
+    "--disable-extensions",
+    "--disable-background-networking",
+    "--disable-sync",
+    "--disable-component-update",
+    "--enable-unsafe-webgpu",
+    "--enable-features=Vulkan",
+    "--enable-gpu"
+   ],
+   "hardwareConcurrency": 16,
+   "launches": 3,
+   "files": [
+    "chrome-webgpu-flag-ordinary-1.json",
+    "chrome-webgpu-flag-ordinary-2.json",
+    "chrome-webgpu-flag-ordinary-3.json"
+   ]
+  },
+  "firefox": {
+   "name": "Mozilla Firefox",
+   "version": "Mozilla Firefox 162.0.1",
+   "userAgent": "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0",
+   "flags": [
+    "--headless",
+    "--no-remote"
+   ],
+   "hardwareConcurrency": 16,
+   "launches": 3,
+   "files": [
+    "firefox-isolated-1.json",
+    "firefox-isolated-2.json",
+    "firefox-isolated-3.json",
+    "firefox-ordinary-1.json",
+    "firefox-ordinary-2.json",
+    "firefox-ordinary-3.json"
+   ]
+  },
+  "webkit": {
+   "name": "Playwright WebKit (not Safari)",
+   "version": "27.2",
+   "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+   "flags": [
+    "headless",
+    "persistent profile"
+   ],
+   "hardwareConcurrency": 8,
+   "launches": 3,
+   "files": [
+    "webkit-isolated-1.json",
+    "webkit-isolated-2.json",
+    "webkit-isolated-3.json",
+    "webkit-ordinary-1.json",
+    "webkit-ordinary-2.json",
+    "webkit-ordinary-3.json"
+   ]
+  }
+ },
+ "responsiveness": [
+  {
+   "browser": "chrome",
+   "mode": "main",
+   "limit": 5000000,
+   "ms": {
+    "median": 438.8,
+    "min": 432.2,
+    "max": 443.5,
+    "n": 9,
+    "launches": [
+     434.8,
+     438.8,
+     443.4
+    ]
+   },
+   "longestGapMs": {
+    "median": 439,
+    "min": 432.5,
+    "max": 444,
+    "n": 9,
+    "launches": [
+     435.6,
+     439,
+     443.8
+    ]
+   },
+   "longFrames": {
+    "median": 1,
+    "min": 1,
+    "max": 1,
+    "n": 9,
+    "launches": [
+     1,
+     1,
+     1
+    ]
+   },
+   "frames": {
+    "median": 1,
+    "min": 0,
+    "max": 1,
+    "n": 9,
+    "launches": [
+     1,
+     1,
+     1
+    ]
+   },
+   "longTasks": {
+    "median": 1,
+    "min": 1,
+    "max": 1,
+    "n": 9,
+    "launches": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "browser": "chrome",
+   "mode": "chunked-scheduler",
+   "limit": 5000000,
+   "ms": {
+    "median": 439.6,
+    "min": 432.8,
+    "max": 443.1,
+    "n": 9,
+    "launches": [
+     433.6,
+     439.6,
+     441.6
+    ]
+   },
+   "longestGapMs": {
+    "median": 105.4,
+    "min": 104.4,
+    "max": 105.7,
+    "n": 9,
+    "launches": [
+     104.7,
+     105.4,
+     105
+    ]
+   },
+   "longFrames": {
+    "median": 4,
+    "min": 4,
+    "max": 4,
+    "n": 9,
+    "launches": [
+     4,
+     4,
+     4
+    ]
+   },
+   "frames": {
+    "median": 6,
+    "min": 4,
+    "max": 6,
+    "n": 9,
+    "launches": [
+     6,
+     5,
+     5
+    ]
+   },
+   "longTasks": {
+    "median": 0,
+    "min": 0,
+    "max": 0,
+    "n": 9,
+    "launches": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "browser": "chrome",
+   "mode": "chunked-message",
+   "limit": 5000000,
+   "ms": {
+    "median": 440.5,
+    "min": 436.1,
+    "max": 444.2,
+    "n": 9,
+    "launches": [
+     439.2,
+     441.3,
+     442.8
+    ]
+   },
+   "longestGapMs": {
+    "median": 20.5,
+    "min": 19.8,
+    "max": 22,
+    "n": 9,
+    "launches": [
+     21.7,
+     19.8,
+     20.5
+    ]
+   },
+   "longFrames": {
+    "median": 0,
+    "min": 0,
+    "max": 0,
+    "n": 9,
+    "launches": [
+     0,
+     0,
+     0
+    ]
+   },
+   "frames": {
+    "median": 27,
+    "min": 26,
+    "max": 27,
+    "n": 9,
+    "launches": [
+     27,
+     27,
+     27
+    ]
+   },
+   "longTasks": {
+    "median": 0,
+    "min": 0,
+    "max": 0,
+    "n": 9,
+    "launches": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "browser": "chrome",
+   "mode": "chunked-timeout",
+   "limit": 5000000,
+   "ms": {
+    "median": 921.2,
+    "min": 916.5,
+    "max": 928.2,
+    "n": 9,
+    "launches": [
+     921.2,
+     920.9,
+     922
+    ]
+   },
+   "longestGapMs": {
+    "median": 22.3,
+    "min": 21.9,
+    "max": 23.3,
+    "n": 9,
+    "launches": [
+     22.3,
+     21.9,
+     23.1
+    ]
+   },
+   "longFrames": {
+    "median": 0,
+    "min": 0,
+    "max": 0,
+    "n": 9,
+    "launches": [
+     0,
+     0,
+     0
+    ]
+   },
+   "frames": {
+    "median": 56,
+    "min": 55,
+    "max": 56,
+    "n": 9,
+    "launches": [
+     56,
+     56,
+     55
+    ]
+   },
+   "longTasks": {
+    "median": 0,
+    "min": 0,
+    "max": 0,
+    "n": 9,
+    "launches": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "browser": "chrome",
+   "mode": "worker",
+   "limit": 5000000,
+   "ms": {
+    "median": 437.3,
+    "min": 433.3,
+    "max": 441.1,
+    "n": 9,
+    "launches": [
+     433.9,
+     437.3,
+     439.7
+    ]
+   },
+   "longestGapMs": {
+    "median": 17.3,
+    "min": 16.9,
+    "max": 17.4,
+    "n": 9,
+    "launches": [
+     17.3,
+     17.2,
+     17.4
+    ]
+   },
+   "longFrames": {
+    "median": 0,
+    "min": 0,
+    "max": 0,
+    "n": 9,
+    "launches": [
+     0,
+     0,
+     0
+    ]
+   },
+   "frames": {
+    "median": 26,
+    "min": 26,
+    "max": 27,
+    "n": 9,
+    "launches": [
+     27,
+     26,
+     26
+    ]
+   },
+   "longTasks": {
+    "median": 0,
+    "min": 0,
+    "max": 0,
+    "n": 9,
+    "launches": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "browser": "firefox",
+   "mode": "main",
+   "limit": 5000000,
+   "ms": {
+    "median": 491,
+    "min": 465,
+    "max": 524,
+    "n": 9,
+    "launches": [
+     480,
+     491,
+     493
+    ]
+   },
+   "longestGapMs": {
+    "median": 491,
+    "min": 465,
+    "max": 525,
+    "n": 9,
+    "launches": [
+     480,
+     491,
+     494
+    ]
+   },
+   "longFrames": {
+    "median": 1,
+    "min": 1,
+    "max": 1,
+    "n": 9,
+    "launches": [
+     1,
+     1,
+     1
+    ]
+   },
+   "frames": {
+    "median": 2,
+    "min": 1,
+    "max": 3,
+    "n": 9,
+    "launches": [
+     2,
+     2,
+     1
+    ]
+   },
+   "longTasks": null
+  },
+  {
+   "browser": "firefox",
+   "mode": "chunked-scheduler",
+   "limit": 5000000,
+   "ms": {
+    "median": 481,
+    "min": 463,
+    "max": 494,
+    "n": 9,
+    "launches": [
+     471,
+     482,
+     487
+    ]
+   },
+   "longestGapMs": {
+    "median": 33,
+    "min": 21,
+    "max": 85,
+    "n": 9,
+    "launches": [
+     69,
+     33,
+     33
+    ]
+   },
+   "longFrames": {
+    "median": 0,
+    "min": 0,
+    "max": 5,
+    "n": 9,
+    "launches": [
+     3,
+     0,
+     0
+    ]
+   },
+   "frames": {
+    "median": 27,
+    "min": 12,
+    "max": 29,
+    "n": 9,
+    "launches": [
+     16,
+     27,
+     28
+    ]
+   },
+   "longTasks": null
+  },
+  {
+   "browser": "firefox",
+   "mode": "chunked-message",
+   "limit": 5000000,
+   "ms": {
+    "median": 486,
+    "min": 470,
+    "max": 491,
+    "n": 9,
+    "launches": [
+     472,
+     490,
+     489
+    ]
+   },
+   "longestGapMs": {
+    "median": 79,
+    "min": 63,
+    "max": 86,
+    "n": 9,
+    "launches": [
+     69,
+     85,
+     81
+    ]
+   },
+   "longFrames": {
+    "median": 4,
+    "min": 3,
+    "max": 5,
+    "n": 9,
+    "launches": [
+     3,
+     4,
+     4
+    ]
+   },
+   "frames": {
+    "median": 13,
+    "min": 11,
+    "max": 15,
+    "n": 9,
+    "launches": [
+     13,
+     12,
+     13
+    ]
+   },
+   "longTasks": null
+  },
+  {
+   "browser": "firefox",
+   "mode": "chunked-timeout",
+   "limit": 5000000,
+   "ms": {
+    "median": 962,
+    "min": 952,
+    "max": 971,
+    "n": 9,
+    "launches": [
+     954,
+     969,
+     966
+    ]
+   },
+   "longestGapMs": {
+    "median": 23,
+    "min": 22,
+    "max": 25,
+    "n": 9,
+    "launches": [
+     23,
+     24,
+     23
+    ]
+   },
+   "longFrames": {
+    "median": 0,
+    "min": 0,
+    "max": 0,
+    "n": 9,
+    "launches": [
+     0,
+     0,
+     0
+    ]
+   },
+   "frames": {
+    "median": 58,
+    "min": 58,
+    "max": 59,
+    "n": 9,
+    "launches": [
+     58,
+     58,
+     59
+    ]
+   },
+   "longTasks": null
+  },
+  {
+   "browser": "firefox",
+   "mode": "worker",
+   "limit": 5000000,
+   "ms": {
+    "median": 446,
+    "min": 440,
+    "max": 448,
+    "n": 9,
+    "launches": [
+     443,
+     447,
+     446
+    ]
+   },
+   "longestGapMs": {
+    "median": 18,
+    "min": 18,
+    "max": 19,
+    "n": 9,
+    "launches": [
+     18,
+     18,
+     18
+    ]
+   },
+   "longFrames": {
+    "median": 0,
+    "min": 0,
+    "max": 0,
+    "n": 9,
+    "launches": [
+     0,
+     0,
+     0
+    ]
+   },
+   "frames": {
+    "median": 27,
+    "min": 27,
+    "max": 27,
+    "n": 9,
+    "launches": [
+     27,
+     27,
+     27
+    ]
+   },
+   "longTasks": null
+  },
+  {
+   "browser": "webkit",
+   "mode": "main",
+   "limit": 5000000,
+   "ms": {
+    "median": 435,
+    "min": 433,
+    "max": 467,
+    "n": 9,
+    "launches": [
+     461,
+     434,
+     435
+    ]
+   },
+   "longestGapMs": {
+    "median": 435,
+    "min": 433,
+    "max": 467,
+    "n": 9,
+    "launches": [
+     461,
+     434,
+     435
+    ]
+   },
+   "longFrames": {
+    "median": 1,
+    "min": 1,
+    "max": 1,
+    "n": 9,
+    "launches": [
+     1,
+     1,
+     1
+    ]
+   },
+   "frames": {
+    "median": 2,
+    "min": 2,
+    "max": 2,
+    "n": 9,
+    "launches": [
+     2,
+     2,
+     2
+    ]
+   },
+   "longTasks": null
+  },
+  {
+   "browser": "webkit",
+   "mode": "chunked-message",
+   "limit": 5000000,
+   "ms": {
+    "median": 442,
+    "min": 440,
+    "max": 470,
+    "n": 9,
+    "launches": [
+     449,
+     442,
+     441
+    ]
+   },
+   "longestGapMs": {
+    "median": 21,
+    "min": 20,
+    "max": 22,
+    "n": 9,
+    "launches": [
+     20,
+     21,
+     21
+    ]
+   },
+   "longFrames": {
+    "median": 0,
+    "min": 0,
+    "max": 0,
+    "n": 9,
+    "launches": [
+     0,
+     0,
+     0
+    ]
+   },
+   "frames": {
+    "median": 27,
+    "min": 26,
+    "max": 29,
+    "n": 9,
+    "launches": [
+     27,
+     27,
+     27
+    ]
+   },
+   "longTasks": null
+  },
+  {
+   "browser": "webkit",
+   "mode": "chunked-timeout",
+   "limit": 5000000,
+   "ms": {
+    "median": 1073,
+    "min": 1055,
+    "max": 1085,
+    "n": 9,
+    "launches": [
+     1064,
+     1079,
+     1073
+    ]
+   },
+   "longestGapMs": {
+    "median": 24,
+    "min": 23,
+    "max": 24,
+    "n": 9,
+    "launches": [
+     23,
+     24,
+     24
+    ]
+   },
+   "longFrames": {
+    "median": 0,
+    "min": 0,
+    "max": 0,
+    "n": 9,
+    "launches": [
+     0,
+     0,
+     0
+    ]
+   },
+   "frames": {
+    "median": 65,
+    "min": 64,
+    "max": 66,
+    "n": 9,
+    "launches": [
+     64,
+     65,
+     65
+    ]
+   },
+   "longTasks": null
+  },
+  {
+   "browser": "webkit",
+   "mode": "worker",
+   "limit": 5000000,
+   "ms": {
+    "median": 436,
+    "min": 433,
+    "max": 441,
+    "n": 9,
+    "launches": [
+     438,
+     435,
+     434
+    ]
+   },
+   "longestGapMs": {
+    "median": 17,
+    "min": 17,
+    "max": 18,
+    "n": 9,
+    "launches": [
+     18,
+     17,
+     17
+    ]
+   },
+   "longFrames": {
+    "median": 0,
+    "min": 0,
+    "max": 0,
+    "n": 9,
+    "launches": [
+     0,
+     0,
+     0
+    ]
+   },
+   "frames": {
+    "median": 27,
+    "min": 27,
+    "max": 27,
+    "n": 9,
+    "launches": [
+     27,
+     27,
+     27
+    ]
+   },
+   "longTasks": null
+  }
+ ],
+ "messaging": [
+  {
+   "browser": "chrome",
+   "bytes": 0,
+   "mode": "copy",
+   "roundTripMs": {
+    "median": 0,
+    "min": 0,
+    "max": 0.2,
+    "n": 30,
+    "launches": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "browser": "chrome",
+   "bytes": 1048576,
+   "mode": "copy",
+   "roundTripMs": {
+    "median": 2.2,
+    "min": 1.9,
+    "max": 3.4,
+    "n": 30,
+    "launches": [
+     2.1,
+     2.2,
+     2.3
+    ]
+   }
+  },
+  {
+   "browser": "chrome",
+   "bytes": 1048576,
+   "mode": "transfer",
+   "roundTripMs": {
+    "median": 0,
+    "min": 0,
+    "max": 0.2,
+    "n": 30,
+    "launches": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "browser": "chrome",
+   "bytes": 16777216,
+   "mode": "copy",
+   "roundTripMs": {
+    "median": 43.5,
+    "min": 42.2,
+    "max": 46.9,
+    "n": 30,
+    "launches": [
+     43,
+     44.3,
+     43.25
+    ]
+   }
+  },
+  {
+   "browser": "chrome",
+   "bytes": 16777216,
+   "mode": "transfer",
+   "roundTripMs": {
+    "median": 0.05,
+    "min": 0,
+    "max": 8.5,
+    "n": 30,
+    "launches": [
+     0.05,
+     0.1,
+     0
+    ]
+   }
+  },
+  {
+   "browser": "chrome",
+   "bytes": 67108864,
+   "mode": "copy",
+   "roundTripMs": {
+    "median": 169.9,
+    "min": 163.2,
+    "max": 188.7,
+    "n": 30,
+    "launches": [
+     169.5,
+     170.7,
+     169.9
+    ]
+   }
+  },
+  {
+   "browser": "chrome",
+   "bytes": 67108864,
+   "mode": "transfer",
+   "roundTripMs": {
+    "median": 0,
+    "min": 0,
+    "max": 0.2,
+    "n": 30,
+    "launches": [
+     0,
+     0.05,
+     0
+    ]
+   }
+  },
+  {
+   "browser": "firefox",
+   "bytes": 0,
+   "mode": "copy",
+   "roundTripMs": {
+    "median": 0,
+    "min": 0,
+    "max": 0,
+    "n": 30,
+    "launches": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "browser": "firefox",
+   "bytes": 1048576,
+   "mode": "copy",
+   "roundTripMs": {
+    "median": 1,
+    "min": 1,
+    "max": 2,
+    "n": 30,
+    "launches": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "browser": "firefox",
+   "bytes": 1048576,
+   "mode": "transfer",
+   "roundTripMs": {
+    "median": 0,
+    "min": 0,
+    "max": 1,
+    "n": 30,
+    "launches": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "browser": "firefox",
+   "bytes": 16777216,
+   "mode": "copy",
+   "roundTripMs": {
+    "median": 36,
+    "min": 33,
+    "max": 41,
+    "n": 30,
+    "launches": [
+     35,
+     37,
+     35.5
+    ]
+   }
+  },
+  {
+   "browser": "firefox",
+   "bytes": 16777216,
+   "mode": "transfer",
+   "roundTripMs": {
+    "median": 0,
+    "min": 0,
+    "max": 1,
+    "n": 30,
+    "launches": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "browser": "firefox",
+   "bytes": 67108864,
+   "mode": "copy",
+   "roundTripMs": {
+    "median": 148,
+    "min": 143,
+    "max": 168,
+    "n": 30,
+    "launches": [
+     146,
+     147.5,
+     150
+    ]
+   }
+  },
+  {
+   "browser": "firefox",
+   "bytes": 67108864,
+   "mode": "transfer",
+   "roundTripMs": {
+    "median": 0,
+    "min": 0,
+    "max": 1,
+    "n": 30,
+    "launches": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "browser": "webkit",
+   "bytes": 0,
+   "mode": "copy",
+   "roundTripMs": {
+    "median": 0,
+    "min": 0,
+    "max": 1,
+    "n": 30,
+    "launches": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "browser": "webkit",
+   "bytes": 1048576,
+   "mode": "copy",
+   "roundTripMs": {
+    "median": 1,
+    "min": 0,
+    "max": 3,
+    "n": 30,
+    "launches": [
+     2,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "browser": "webkit",
+   "bytes": 1048576,
+   "mode": "transfer",
+   "roundTripMs": {
+    "median": 0,
+    "min": 0,
+    "max": 1,
+    "n": 30,
+    "launches": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "browser": "webkit",
+   "bytes": 16777216,
+   "mode": "copy",
+   "roundTripMs": {
+    "median": 25,
+    "min": 11,
+    "max": 28,
+    "n": 30,
+    "launches": [
+     26,
+     22,
+     23.5
+    ]
+   }
+  },
+  {
+   "browser": "webkit",
+   "bytes": 16777216,
+   "mode": "transfer",
+   "roundTripMs": {
+    "median": 0,
+    "min": 0,
+    "max": 1,
+    "n": 30,
+    "launches": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "browser": "webkit",
+   "bytes": 67108864,
+   "mode": "copy",
+   "roundTripMs": {
+    "median": 43,
+    "min": 40,
+    "max": 105,
+    "n": 30,
+    "launches": [
+     42.5,
+     44,
+     43
+    ]
+   }
+  },
+  {
+   "browser": "webkit",
+   "bytes": 67108864,
+   "mode": "transfer",
+   "roundTripMs": {
+    "median": 0,
+    "min": 0,
+    "max": 1,
+    "n": 30,
+    "launches": [
+     0,
+     0,
+     0
+    ]
+   }
+  }
+ ],
+ "compute": {
+  "load": [
+   {
+    "browser": "chrome",
+    "compileMs": {
+     "median": 1.6,
+     "min": 1.4,
+     "max": 1.6,
+     "n": 3,
+     "launches": [
+      1.6,
+      1.6,
+      1.4
+     ]
+    },
+    "instantiateMs": {
+     "median": 0.1,
+     "min": 0.1,
+     "max": 0.1,
+     "n": 3,
+     "launches": [
+      0.1,
+      0.1,
+      0.1
+     ]
+    },
+    "streamed": true,
+    "simd": true
+   },
+   {
+    "browser": "firefox",
+    "compileMs": {
+     "median": 1,
+     "min": 1,
+     "max": 2,
+     "n": 3,
+     "launches": [
+      1,
+      1,
+      2
+     ]
+    },
+    "instantiateMs": {
+     "median": 0,
+     "min": 0,
+     "max": 0,
+     "n": 3,
+     "launches": [
+      0,
+      0,
+      0
+     ]
+    },
+    "streamed": true,
+    "simd": true
+   },
+   {
+    "browser": "webkit",
+    "compileMs": {
+     "median": 2,
+     "min": 1,
+     "max": 2,
+     "n": 3,
+     "launches": [
+      1,
+      2,
+      2
+     ]
+    },
+    "instantiateMs": {
+     "median": 0,
+     "min": 0,
+     "max": 41,
+     "n": 3,
+     "launches": [
+      0,
+      0,
+      41
+     ]
+    },
+    "streamed": true,
+    "simd": true
+   }
+  ],
+  "primes": [
+   {
+    "browser": "chrome",
+    "engine": "js",
+    "limit": 1000000,
+    "count": 78498,
+    "ms": {
+     "median": 48.3,
+     "min": 47.9,
+     "max": 59.3,
+     "n": 9,
+     "launches": [
+      56.1,
+      48.2,
+      48.2
+     ]
+    }
+   },
+   {
+    "browser": "chrome",
+    "engine": "wasm",
+    "limit": 1000000,
+    "count": 78498,
+    "ms": {
+     "median": 47.5,
+     "min": 46.6,
+     "max": 47.9,
+     "n": 9,
+     "launches": [
+      47.8,
+      47,
+      47.2
+     ]
+    }
+   },
+   {
+    "browser": "chrome",
+    "engine": "js",
+    "limit": 5000000,
+    "count": 348513,
+    "ms": {
+     "median": 437.7,
+     "min": 434.8,
+     "max": 439.5,
+     "n": 9,
+     "launches": [
+      438.3,
+      437.7,
+      437.7
+     ]
+    }
+   },
+   {
+    "browser": "chrome",
+    "engine": "wasm",
+    "limit": 5000000,
+    "count": 348513,
+    "ms": {
+     "median": 430.1,
+     "min": 428.9,
+     "max": 432.9,
+     "n": 9,
+     "launches": [
+      429,
+      430.3,
+      432.1
+     ]
+    }
+   },
+   {
+    "browser": "chrome",
+    "engine": "js",
+    "limit": 10000000,
+    "count": 664579,
+    "ms": {
+     "median": 1157.9,
+     "min": 1155.8,
+     "max": 1159.6,
+     "n": 9,
+     "launches": [
+      1157.9,
+      1158.2,
+      1157.6
+     ]
+    }
+   },
+   {
+    "browser": "chrome",
+    "engine": "wasm",
+    "limit": 10000000,
+    "count": 664579,
+    "ms": {
+     "median": 1142.7,
+     "min": 1139.9,
+     "max": 1145.7,
+     "n": 9,
+     "launches": [
+      1145.5,
+      1142.7,
+      1141.9
+     ]
+    }
+   },
+   {
+    "browser": "firefox",
+    "engine": "js",
+    "limit": 1000000,
+    "count": 78498,
+    "ms": {
+     "median": 48,
+     "min": 46,
+     "max": 49,
+     "n": 9,
+     "launches": [
+      48,
+      47,
+      48
+     ]
+    }
+   },
+   {
+    "browser": "firefox",
+    "engine": "wasm",
+    "limit": 1000000,
+    "count": 78498,
+    "ms": {
+     "median": 45,
+     "min": 44,
+     "max": 47,
+     "n": 9,
+     "launches": [
+      45,
+      46,
+      45
+     ]
+    }
+   },
+   {
+    "browser": "firefox",
+    "engine": "js",
+    "limit": 5000000,
+    "count": 348513,
+    "ms": {
+     "median": 446,
+     "min": 442,
+     "max": 454,
+     "n": 9,
+     "launches": [
+      443,
+      447,
+      446
+     ]
+    }
+   },
+   {
+    "browser": "firefox",
+    "engine": "wasm",
+    "limit": 5000000,
+    "count": 348513,
+    "ms": {
+     "median": 434,
+     "min": 432,
+     "max": 460,
+     "n": 9,
+     "launches": [
+      433,
+      434,
+      439
+     ]
+    }
+   },
+   {
+    "browser": "firefox",
+    "engine": "js",
+    "limit": 10000000,
+    "count": 664579,
+    "ms": {
+     "median": 1295,
+     "min": 1258,
+     "max": 1329,
+     "n": 9,
+     "launches": [
+      1292,
+      1295,
+      1307
+     ]
+    }
+   },
+   {
+    "browser": "firefox",
+    "engine": "wasm",
+    "limit": 10000000,
+    "count": 664579,
+    "ms": {
+     "median": 1186,
+     "min": 1153,
+     "max": 1228,
+     "n": 9,
+     "launches": [
+      1201,
+      1186,
+      1185
+     ]
+    }
+   },
+   {
+    "browser": "webkit",
+    "engine": "js",
+    "limit": 1000000,
+    "count": 78498,
+    "ms": {
+     "median": 46,
+     "min": 45,
+     "max": 47,
+     "n": 9,
+     "launches": [
+      46,
+      46,
+      46
+     ]
+    }
+   },
+   {
+    "browser": "webkit",
+    "engine": "wasm",
+    "limit": 1000000,
+    "count": 78498,
+    "ms": {
+     "median": 46,
+     "min": 45,
+     "max": 46,
+     "n": 9,
+     "launches": [
+      46,
+      45,
+      46
+     ]
+    }
+   },
+   {
+    "browser": "webkit",
+    "engine": "js",
+    "limit": 5000000,
+    "count": 348513,
+    "ms": {
+     "median": 435,
+     "min": 432,
+     "max": 437,
+     "n": 9,
+     "launches": [
+      437,
+      434,
+      432
+     ]
+    }
+   },
+   {
+    "browser": "webkit",
+    "engine": "wasm",
+    "limit": 5000000,
+    "count": 348513,
+    "ms": {
+     "median": 431,
+     "min": 430,
+     "max": 434,
+     "n": 9,
+     "launches": [
+      434,
+      431,
+      431
+     ]
+    }
+   },
+   {
+    "browser": "webkit",
+    "engine": "js",
+    "limit": 10000000,
+    "count": 664579,
+    "ms": {
+     "median": 1150,
+     "min": 1145,
+     "max": 1167,
+     "n": 9,
+     "launches": [
+      1160,
+      1150,
+      1147
+     ]
+    }
+   },
+   {
+    "browser": "webkit",
+    "engine": "wasm",
+    "limit": 10000000,
+    "count": 664579,
+    "ms": {
+     "median": 1146,
+     "min": 1140,
+     "max": 1156,
+     "n": 9,
+     "launches": [
+      1152,
+      1145,
+      1141
+     ]
+    }
+   }
+  ],
+  "blur": [
+   {
+    "browser": "chrome",
+    "engine": "js",
+    "size": 512,
+    "passes": 1,
+    "totalMs": {
+     "median": 21.5,
+     "min": 21.2,
+     "max": 24.2,
+     "n": 15,
+     "launches": [
+      21.7,
+      21.4,
+      21.7
+     ]
+    },
+    "computeMs": {
+     "median": 21.5,
+     "min": 21.2,
+     "max": 24.2,
+     "n": 15,
+     "launches": [
+      21.7,
+      21.4,
+      21.7
+     ]
+    }
+   },
+   {
+    "browser": "chrome",
+    "engine": "js-literal",
+    "size": 512,
+    "passes": 1,
+    "totalMs": {
+     "median": 51.1,
+     "min": 50.8,
+     "max": 53.6,
+     "n": 15,
+     "launches": [
+      51.3,
+      51.3,
+      51.1
+     ]
+    },
+    "computeMs": {
+     "median": 51.1,
+     "min": 50.8,
+     "max": 53.6,
+     "n": 15,
+     "launches": [
+      51.3,
+      51.3,
+      51.1
+     ]
+    }
+   },
+   {
+    "browser": "chrome",
+    "engine": "wasm",
+    "size": 512,
+    "passes": 1,
+    "totalMs": {
+     "median": 8.2,
+     "min": 8.1,
+     "max": 8.3,
+     "n": 15,
+     "launches": [
+      8.2,
+      8.3,
+      8.2
+     ]
+    },
+    "computeMs": {
+     "median": 7.7,
+     "min": 7.6,
+     "max": 7.8,
+     "n": 15,
+     "launches": [
+      7.6,
+      7.7,
+      7.6
+     ]
+    }
+   },
+   {
+    "browser": "chrome",
+    "engine": "simd",
+    "size": 512,
+    "passes": 1,
+    "totalMs": {
+     "median": 1.9,
+     "min": 1.8,
+     "max": 2,
+     "n": 15,
+     "launches": [
+      1.9,
+      1.8,
+      1.9
+     ]
+    },
+    "computeMs": {
+     "median": 1.3,
+     "min": 1.2,
+     "max": 1.4,
+     "n": 15,
+     "launches": [
+      1.3,
+      1.3,
+      1.3
+     ]
+    }
+   },
+   {
+    "browser": "chrome",
+    "engine": "js",
+    "size": 1024,
+    "passes": 1,
+    "totalMs": {
+     "median": 86.2,
+     "min": 85.2,
+     "max": 91.5,
+     "n": 15,
+     "launches": [
+      86.2,
+      85.9,
+      85.7
+     ]
+    },
+    "computeMs": {
+     "median": 86.2,
+     "min": 85.2,
+     "max": 91.5,
+     "n": 15,
+     "launches": [
+      86.2,
+      85.9,
+      85.7
+     ]
+    }
+   },
+   {
+    "browser": "chrome",
+    "engine": "js-literal",
+    "size": 1024,
+    "passes": 1,
+    "totalMs": {
+     "median": 205.2,
+     "min": 202.1,
+     "max": 208.6,
+     "n": 15,
+     "launches": [
+      205.9,
+      204.8,
+      204.8
+     ]
+    },
+    "computeMs": {
+     "median": 205.2,
+     "min": 202.1,
+     "max": 208.6,
+     "n": 15,
+     "launches": [
+      205.9,
+      204.8,
+      204.8
+     ]
+    }
+   },
+   {
+    "browser": "chrome",
+    "engine": "wasm",
+    "size": 1024,
+    "passes": 1,
+    "totalMs": {
+     "median": 33.4,
+     "min": 33,
+     "max": 34.7,
+     "n": 15,
+     "launches": [
+      33.7,
+      33.4,
+      33.3
+     ]
+    },
+    "computeMs": {
+     "median": 30.7,
+     "min": 30.5,
+     "max": 31.4,
+     "n": 15,
+     "launches": [
+      30.9,
+      30.7,
+      30.5
+     ]
+    }
+   },
+   {
+    "browser": "chrome",
+    "engine": "simd",
+    "size": 1024,
+    "passes": 1,
+    "totalMs": {
+     "median": 7.8,
+     "min": 7.6,
+     "max": 8.2,
+     "n": 15,
+     "launches": [
+      7.9,
+      7.8,
+      7.8
+     ]
+    },
+    "computeMs": {
+     "median": 5.3,
+     "min": 5.2,
+     "max": 5.4,
+     "n": 15,
+     "launches": [
+      5.3,
+      5.3,
+      5.3
+     ]
+    }
+   },
+   {
+    "browser": "chrome",
+    "engine": "js",
+    "size": 2048,
+    "passes": 1,
+    "totalMs": {
+     "median": 347.6,
+     "min": 340.6,
+     "max": 357,
+     "n": 15,
+     "launches": [
+      347.7,
+      343.2,
+      344.4
+     ]
+    },
+    "computeMs": {
+     "median": 347.6,
+     "min": 340.6,
+     "max": 357,
+     "n": 15,
+     "launches": [
+      347.7,
+      343.2,
+      344.4
+     ]
+    }
+   },
+   {
+    "browser": "chrome",
+    "engine": "js-literal",
+    "size": 2048,
+    "passes": 1,
+    "totalMs": {
+     "median": 865.8,
+     "min": 850.9,
+     "max": 874,
+     "n": 15,
+     "launches": [
+      871.9,
+      865.8,
+      857.1
+     ]
+    },
+    "computeMs": {
+     "median": 865.8,
+     "min": 850.9,
+     "max": 874,
+     "n": 15,
+     "launches": [
+      871.9,
+      865.8,
+      857.1
+     ]
+    }
+   },
+   {
+    "browser": "chrome",
+    "engine": "wasm",
+    "size": 2048,
+    "passes": 1,
+    "totalMs": {
+     "median": 135,
+     "min": 134,
+     "max": 136.6,
+     "n": 15,
+     "launches": [
+      135.5,
+      134.4,
+      134.8
+     ]
+    },
+    "computeMs": {
+     "median": 123.4,
+     "min": 122.6,
+     "max": 124.5,
+     "n": 15,
+     "launches": [
+      124.3,
+      123,
+      123
+     ]
+    }
+   },
+   {
+    "browser": "chrome",
+    "engine": "simd",
+    "size": 2048,
+    "passes": 1,
+    "totalMs": {
+     "median": 32.5,
+     "min": 32.3,
+     "max": 33.6,
+     "n": 15,
+     "launches": [
+      32.9,
+      32.5,
+      32.5
+     ]
+    },
+    "computeMs": {
+     "median": 21.2,
+     "min": 21,
+     "max": 22.1,
+     "n": 15,
+     "launches": [
+      21.3,
+      21.1,
+      21.1
+     ]
+    }
+   },
+   {
+    "browser": "firefox",
+    "engine": "js",
+    "size": 512,
+    "passes": 1,
+    "totalMs": {
+     "median": 24,
+     "min": 20,
+     "max": 27,
+     "n": 15,
+     "launches": [
+      21,
+      24,
+      25
+     ]
+    },
+    "computeMs": {
+     "median": 23,
+     "min": 20,
+     "max": 27,
+     "n": 15,
+     "launches": [
+      21,
+      24,
+      25
+     ]
+    }
+   },
+   {
+    "browser": "firefox",
+    "engine": "js-literal",
+    "size": 512,
+    "passes": 1,
+    "totalMs": {
+     "median": 25,
+     "min": 24,
+     "max": 27,
+     "n": 15,
+     "launches": [
+      25,
+      25,
+      25
+     ]
+    },
+    "computeMs": {
+     "median": 25,
+     "min": 24,
+     "max": 27,
+     "n": 15,
+     "launches": [
+      25,
+      25,
+      25
+     ]
+    }
+   },
+   {
+    "browser": "firefox",
+    "engine": "wasm",
+    "size": 512,
+    "passes": 1,
+    "totalMs": {
+     "median": 8,
+     "min": 7,
+     "max": 8,
+     "n": 15,
+     "launches": [
+      8,
+      7,
+      8
+     ]
+    },
+    "computeMs": {
+     "median": 7,
+     "min": 7,
+     "max": 8,
+     "n": 15,
+     "launches": [
+      7,
+      7,
+      7
+     ]
+    }
+   },
+   {
+    "browser": "firefox",
+    "engine": "simd",
+    "size": 512,
+    "passes": 1,
+    "totalMs": {
+     "median": 2,
+     "min": 1,
+     "max": 3,
+     "n": 15,
+     "launches": [
+      2,
+      2,
+      2
+     ]
+    },
+    "computeMs": {
+     "median": 1,
+     "min": 1,
+     "max": 2,
+     "n": 15,
+     "launches": [
+      1,
+      2,
+      2
+     ]
+    }
+   },
+   {
+    "browser": "firefox",
+    "engine": "js",
+    "size": 1024,
+    "passes": 1,
+    "totalMs": {
+     "median": 85,
+     "min": 82,
+     "max": 92,
+     "n": 15,
+     "launches": [
+      84,
+      85,
+      86
+     ]
+    },
+    "computeMs": {
+     "median": 85,
+     "min": 82,
+     "max": 92,
+     "n": 15,
+     "launches": [
+      84,
+      85,
+      86
+     ]
+    }
+   },
+   {
+    "browser": "firefox",
+    "engine": "js-literal",
+    "size": 1024,
+    "passes": 1,
+    "totalMs": {
+     "median": 95,
+     "min": 93,
+     "max": 102,
+     "n": 15,
+     "launches": [
+      95,
+      95,
+      96
+     ]
+    },
+    "computeMs": {
+     "median": 95,
+     "min": 93,
+     "max": 102,
+     "n": 15,
+     "launches": [
+      95,
+      95,
+      96
+     ]
+    }
+   },
+   {
+    "browser": "firefox",
+    "engine": "wasm",
+    "size": 1024,
+    "passes": 1,
+    "totalMs": {
+     "median": 32,
+     "min": 31,
+     "max": 33,
+     "n": 15,
+     "launches": [
+      32,
+      32,
+      32
+     ]
+    },
+    "computeMs": {
+     "median": 29,
+     "min": 29,
+     "max": 30,
+     "n": 15,
+     "launches": [
+      29,
+      30,
+      29
+     ]
+    }
+   },
+   {
+    "browser": "firefox",
+    "engine": "simd",
+    "size": 1024,
+    "passes": 1,
+    "totalMs": {
+     "median": 8,
+     "min": 8,
+     "max": 10,
+     "n": 15,
+     "launches": [
+      9,
+      8,
+      8
+     ]
+    },
+    "computeMs": {
+     "median": 6,
+     "min": 6,
+     "max": 7,
+     "n": 15,
+     "launches": [
+      6,
+      6,
+      6
+     ]
+    }
+   },
+   {
+    "browser": "firefox",
+    "engine": "js",
+    "size": 2048,
+    "passes": 1,
+    "totalMs": {
+     "median": 355,
+     "min": 353,
+     "max": 366,
+     "n": 15,
+     "launches": [
+      355,
+      355,
+      355
+     ]
+    },
+    "computeMs": {
+     "median": 355,
+     "min": 353,
+     "max": 366,
+     "n": 15,
+     "launches": [
+      355,
+      355,
+      355
+     ]
+    }
+   },
+   {
+    "browser": "firefox",
+    "engine": "js-literal",
+    "size": 2048,
+    "passes": 1,
+    "totalMs": {
+     "median": 378,
+     "min": 368,
+     "max": 399,
+     "n": 15,
+     "launches": [
+      378,
+      390,
+      370
+     ]
+    },
+    "computeMs": {
+     "median": 378,
+     "min": 368,
+     "max": 399,
+     "n": 15,
+     "launches": [
+      378,
+      390,
+      370
+     ]
+    }
+   },
+   {
+    "browser": "firefox",
+    "engine": "wasm",
+    "size": 2048,
+    "passes": 1,
+    "totalMs": {
+     "median": 130,
+     "min": 127,
+     "max": 131,
+     "n": 15,
+     "launches": [
+      129,
+      130,
+      130
+     ]
+    },
+    "computeMs": {
+     "median": 118,
+     "min": 116,
+     "max": 119,
+     "n": 15,
+     "launches": [
+      117,
+      118,
+      118
+     ]
+    }
+   },
+   {
+    "browser": "firefox",
+    "engine": "simd",
+    "size": 2048,
+    "passes": 1,
+    "totalMs": {
+     "median": 36,
+     "min": 35,
+     "max": 46,
+     "n": 15,
+     "launches": [
+      36,
+      37,
+      36
+     ]
+    },
+    "computeMs": {
+     "median": 24,
+     "min": 23,
+     "max": 33,
+     "n": 15,
+     "launches": [
+      23,
+      25,
+      24
+     ]
+    }
+   },
+   {
+    "browser": "webkit",
+    "engine": "js",
+    "size": 512,
+    "passes": 1,
+    "totalMs": {
+     "median": 14,
+     "min": 14,
+     "max": 15,
+     "n": 15,
+     "launches": [
+      14,
+      14,
+      14
+     ]
+    },
+    "computeMs": {
+     "median": 14,
+     "min": 14,
+     "max": 15,
+     "n": 15,
+     "launches": [
+      14,
+      14,
+      14
+     ]
+    }
+   },
+   {
+    "browser": "webkit",
+    "engine": "js-literal",
+    "size": 512,
+    "passes": 1,
+    "totalMs": {
+     "median": 13,
+     "min": 12,
+     "max": 13,
+     "n": 15,
+     "launches": [
+      13,
+      13,
+      13
+     ]
+    },
+    "computeMs": {
+     "median": 13,
+     "min": 12,
+     "max": 13,
+     "n": 15,
+     "launches": [
+      13,
+      13,
+      13
+     ]
+    }
+   },
+   {
+    "browser": "webkit",
+    "engine": "wasm",
+    "size": 512,
+    "passes": 1,
+    "totalMs": {
+     "median": 7,
+     "min": 7,
+     "max": 9,
+     "n": 15,
+     "launches": [
+      7,
+      7,
+      7
+     ]
+    },
+    "computeMs": {
+     "median": 7,
+     "min": 7,
+     "max": 8,
+     "n": 15,
+     "launches": [
+      7,
+      7,
+      7
+     ]
+    }
+   },
+   {
+    "browser": "webkit",
+    "engine": "simd",
+    "size": 512,
+    "passes": 1,
+    "totalMs": {
+     "median": 2,
+     "min": 1,
+     "max": 3,
+     "n": 15,
+     "launches": [
+      2,
+      2,
+      2
+     ]
+    },
+    "computeMs": {
+     "median": 2,
+     "min": 1,
+     "max": 2,
+     "n": 15,
+     "launches": [
+      2,
+      2,
+      1
+     ]
+    }
+   },
+   {
+    "browser": "webkit",
+    "engine": "js",
+    "size": 1024,
+    "passes": 1,
+    "totalMs": {
+     "median": 57,
+     "min": 56,
+     "max": 57,
+     "n": 15,
+     "launches": [
+      57,
+      57,
+      56
+     ]
+    },
+    "computeMs": {
+     "median": 57,
+     "min": 56,
+     "max": 57,
+     "n": 15,
+     "launches": [
+      57,
+      57,
+      56
+     ]
+    }
+   },
+   {
+    "browser": "webkit",
+    "engine": "js-literal",
+    "size": 1024,
+    "passes": 1,
+    "totalMs": {
+     "median": 52,
+     "min": 51,
+     "max": 54,
+     "n": 15,
+     "launches": [
+      52,
+      52,
+      52
+     ]
+    },
+    "computeMs": {
+     "median": 52,
+     "min": 51,
+     "max": 54,
+     "n": 15,
+     "launches": [
+      52,
+      52,
+      52
+     ]
+    }
+   },
+   {
+    "browser": "webkit",
+    "engine": "wasm",
+    "size": 1024,
+    "passes": 1,
+    "totalMs": {
+     "median": 29,
+     "min": 28,
+     "max": 32,
+     "n": 15,
+     "launches": [
+      29,
+      29,
+      28
+     ]
+    },
+    "computeMs": {
+     "median": 28,
+     "min": 27,
+     "max": 28,
+     "n": 15,
+     "launches": [
+      28,
+      28,
+      28
+     ]
+    }
+   },
+   {
+    "browser": "webkit",
+    "engine": "simd",
+    "size": 1024,
+    "passes": 1,
+    "totalMs": {
+     "median": 7,
+     "min": 7,
+     "max": 8,
+     "n": 15,
+     "launches": [
+      8,
+      7,
+      7
+     ]
+    },
+    "computeMs": {
+     "median": 6,
+     "min": 6,
+     "max": 7,
+     "n": 15,
+     "launches": [
+      6,
+      6,
+      6
+     ]
+    }
+   },
+   {
+    "browser": "webkit",
+    "engine": "js",
+    "size": 2048,
+    "passes": 1,
+    "totalMs": {
+     "median": 225,
+     "min": 223,
+     "max": 229,
+     "n": 15,
+     "launches": [
+      227,
+      225,
+      225
+     ]
+    },
+    "computeMs": {
+     "median": 225,
+     "min": 223,
+     "max": 229,
+     "n": 15,
+     "launches": [
+      227,
+      225,
+      225
+     ]
+    }
+   },
+   {
+    "browser": "webkit",
+    "engine": "js-literal",
+    "size": 2048,
+    "passes": 1,
+    "totalMs": {
+     "median": 207,
+     "min": 206,
+     "max": 213,
+     "n": 15,
+     "launches": [
+      208,
+      207,
+      206
+     ]
+    },
+    "computeMs": {
+     "median": 207,
+     "min": 206,
+     "max": 213,
+     "n": 15,
+     "launches": [
+      208,
+      207,
+      206
+     ]
+    }
+   },
+   {
+    "browser": "webkit",
+    "engine": "wasm",
+    "size": 2048,
+    "passes": 1,
+    "totalMs": {
+     "median": 125,
+     "min": 114,
+     "max": 133,
+     "n": 15,
+     "launches": [
+      126,
+      124,
+      125
+     ]
+    },
+    "computeMs": {
+     "median": 111,
+     "min": 111,
+     "max": 112,
+     "n": 15,
+     "launches": [
+      111,
+      111,
+      111
+     ]
+    }
+   },
+   {
+    "browser": "webkit",
+    "engine": "simd",
+    "size": 2048,
+    "passes": 1,
+    "totalMs": {
+     "median": 30,
+     "min": 29,
+     "max": 39,
+     "n": 15,
+     "launches": [
+      30,
+      32,
+      29
+     ]
+    },
+    "computeMs": {
+     "median": 25,
+     "min": 24,
+     "max": 27,
+     "n": 15,
+     "launches": [
+      25,
+      25,
+      25
+     ]
+    }
+   }
+  ]
+ },
+ "gpu": {
+  "setup": {
+   "adapter": {
+    "vendor": "amd",
+    "architecture": "rdna-2",
+    "description": "",
+    "fallback": false
+   },
+   "timestamps": true,
+   "limits": {
+    "maxStorageBufferBindingSize": 4294967292,
+    "maxBufferSize": 4294967292
+   },
+   "adapterMs": {
+    "median": 43.3,
+    "min": 42.7,
+    "max": 45.8,
+    "n": 3,
+    "launches": [
+     43.3
+    ]
+   },
+   "deviceMs": {
+    "median": 3.2,
+    "min": 3,
+    "max": 3.3,
+    "n": 3,
+    "launches": [
+     3.2
+    ]
+   },
+   "pipelineMs": {
+    "median": 4.3,
+    "min": 4.3,
+    "max": 4.5,
+    "n": 3,
+    "launches": [
+     4.3
+    ]
+   }
+  },
+  "runs": [
+   {
+    "browser": "chrome-webgpu-flag",
+    "engine": "gpu",
+    "size": 512,
+    "passes": 1,
+    "totalMs": {
+     "median": 10.3,
+     "min": 9.5,
+     "max": 11.5,
+     "n": 15,
+     "launches": [
+      10.8,
+      10.9,
+      9.8
+     ]
+    },
+    "uploadMs": {
+     "median": 1.3,
+     "min": 0.9,
+     "max": 1.5,
+     "n": 15,
+     "launches": [
+      1,
+      1.3,
+      1.3
+     ]
+    },
+    "computeMs": {
+     "median": 2.7,
+     "min": 2.5,
+     "max": 3,
+     "n": 15,
+     "launches": [
+      2.8,
+      2.6,
+      2.7
+     ]
+    },
+    "readbackMs": {
+     "median": 6.2,
+     "min": 5.2,
+     "max": 7.1,
+     "n": 15,
+     "launches": [
+      6.2,
+      6.4,
+      5.6
+     ]
+    },
+    "gpuMs": {
+     "median": 0.229,
+     "min": 0.202,
+     "max": 0.261,
+     "n": 15,
+     "launches": [
+      0.207,
+      0.229,
+      0.258
+     ]
+    }
+   },
+   {
+    "browser": "chrome-webgpu-flag",
+    "engine": "gpu",
+    "size": 1024,
+    "passes": 1,
+    "totalMs": {
+     "median": 22.3,
+     "min": 20.8,
+     "max": 27.1,
+     "n": 15,
+     "launches": [
+      22.3,
+      22.5,
+      21.8
+     ]
+    },
+    "uploadMs": {
+     "median": 3.8,
+     "min": 2.7,
+     "max": 8.2,
+     "n": 15,
+     "launches": [
+      3.8,
+      3.7,
+      4
+     ]
+    },
+    "computeMs": {
+     "median": 3.2,
+     "min": 2.9,
+     "max": 3.6,
+     "n": 15,
+     "launches": [
+      3.2,
+      3.2,
+      3.2
+     ]
+    },
+    "readbackMs": {
+     "median": 14.4,
+     "min": 13.5,
+     "max": 15.7,
+     "n": 15,
+     "launches": [
+      15.1,
+      14.4,
+      14.1
+     ]
+    },
+    "gpuMs": {
+     "median": 0.44,
+     "min": 0.416,
+     "max": 0.785,
+     "n": 15,
+     "launches": [
+      0.772,
+      0.428,
+      0.436
+     ]
+    }
+   },
+   {
+    "browser": "chrome-webgpu-flag",
+    "engine": "gpu",
+    "size": 2048,
+    "passes": 1,
+    "totalMs": {
+     "median": 36.5,
+     "min": 33.7,
+     "max": 50.8,
+     "n": 15,
+     "launches": [
+      36.5,
+      36,
+      37.6
+     ]
+    },
+    "uploadMs": {
+     "median": 14.8,
+     "min": 13.8,
+     "max": 31.1,
+     "n": 15,
+     "launches": [
+      14.4,
+      14.6,
+      14.9
+     ]
+    },
+    "computeMs": {
+     "median": 3,
+     "min": 2.7,
+     "max": 3.9,
+     "n": 15,
+     "launches": [
+      3,
+      3.3,
+      3.2
+     ]
+    },
+    "readbackMs": {
+     "median": 16.2,
+     "min": 15.5,
+     "max": 17.2,
+     "n": 15,
+     "launches": [
+      16.6,
+      15.8,
+      16.6
+     ]
+    },
+    "gpuMs": {
+     "median": 1.783,
+     "min": 1.716,
+     "max": 1.887,
+     "n": 15,
+     "launches": [
+      1.783,
+      1.743,
+      1.825
+     ]
+    }
+   },
+   {
+    "browser": "chrome-webgpu-flag",
+    "engine": "js",
+    "size": 1024,
+    "passes": 10,
+    "totalMs": {
+     "median": 829.1,
+     "min": 827.3,
+     "max": 835.4,
+     "n": 9,
+     "launches": [
+      833.6,
+      829.1,
+      828.5
+     ]
+    },
+    "computeMs": {
+     "median": 829.1,
+     "min": 827.3,
+     "max": 835.4,
+     "n": 9,
+     "launches": [
+      833.6,
+      829.1,
+      828.5
+     ]
+    }
+   },
+   {
+    "browser": "chrome-webgpu-flag",
+    "engine": "wasm",
+    "size": 1024,
+    "passes": 10,
+    "totalMs": {
+     "median": 311.1,
+     "min": 308.9,
+     "max": 317.2,
+     "n": 15,
+     "launches": [
+      311.1,
+      311.7,
+      309.3
+     ]
+    },
+    "copyInMs": {
+     "median": 0.4,
+     "min": 0.3,
+     "max": 0.6,
+     "n": 15,
+     "launches": [
+      0.4,
+      0.4,
+      0.4
+     ]
+    },
+    "computeMs": {
+     "median": 308.7,
+     "min": 306.7,
+     "max": 314.7,
+     "n": 15,
+     "launches": [
+      308.7,
+      309.3,
+      306.8
+     ]
+    },
+    "copyOutMs": {
+     "median": 2,
+     "min": 1.8,
+     "max": 2.2,
+     "n": 15,
+     "launches": [
+      2,
+      1.9,
+      2
+     ]
+    }
+   },
+   {
+    "browser": "chrome-webgpu-flag",
+    "engine": "simd",
+    "size": 1024,
+    "passes": 10,
+    "totalMs": {
+     "median": 55.9,
+     "min": 55,
+     "max": 57.9,
+     "n": 15,
+     "launches": [
+      55.2,
+      55.7,
+      56
+     ]
+    },
+    "copyInMs": {
+     "median": 0.4,
+     "min": 0.3,
+     "max": 0.5,
+     "n": 15,
+     "launches": [
+      0.4,
+      0.5,
+      0.4
+     ]
+    },
+    "computeMs": {
+     "median": 53.3,
+     "min": 52.6,
+     "max": 55.1,
+     "n": 15,
+     "launches": [
+      52.8,
+      53,
+      53.6
+     ]
+    },
+    "copyOutMs": {
+     "median": 2.1,
+     "min": 1.9,
+     "max": 2.7,
+     "n": 15,
+     "launches": [
+      2,
+      2.2,
+      2.1
+     ]
+    }
+   },
+   {
+    "browser": "chrome-webgpu-flag",
+    "engine": "gpu",
+    "size": 1024,
+    "passes": 10,
+    "totalMs": {
+     "median": 22.6,
+     "min": 20.1,
+     "max": 23.8,
+     "n": 15,
+     "launches": [
+      22.6,
+      21.1,
+      22.6
+     ]
+    },
+    "uploadMs": {
+     "median": 3.2,
+     "min": 2.4,
+     "max": 4.3,
+     "n": 15,
+     "launches": [
+      3.2,
+      3.7,
+      3.6
+     ]
+    },
+    "computeMs": {
+     "median": 5.8,
+     "min": 5,
+     "max": 6.8,
+     "n": 15,
+     "launches": [
+      5.8,
+      5.7,
+      5.9
+     ]
+    },
+    "readbackMs": {
+     "median": 11.9,
+     "min": 11.3,
+     "max": 13.3,
+     "n": 15,
+     "launches": [
+      12.3,
+      11.6,
+      12.2
+     ]
+    },
+    "gpuMs": {
+     "median": 3.427,
+     "min": 3.169,
+     "max": 4.621,
+     "n": 15,
+     "launches": [
+      3.862,
+      3.718,
+      3.328
+     ]
+    }
+   },
+   {
+    "browser": "chrome-webgpu-flag",
+    "engine": "simd",
+    "size": 2048,
+    "passes": 10,
+    "totalMs": {
+     "median": 225.6,
+     "min": 223.9,
+     "max": 226.8,
+     "n": 15,
+     "launches": [
+      225.6,
+      226.3,
+      224.2
+     ]
+    },
+    "copyInMs": {
+     "median": 3.2,
+     "min": 3.1,
+     "max": 3.3,
+     "n": 15,
+     "launches": [
+      3.1,
+      3.2,
+      3.1
+     ]
+    },
+    "computeMs": {
+     "median": 213.6,
+     "min": 212.5,
+     "max": 215,
+     "n": 15,
+     "launches": [
+      214.1,
+      214,
+      212.7
+     ]
+    },
+    "copyOutMs": {
+     "median": 8.4,
+     "min": 8.2,
+     "max": 9.6,
+     "n": 15,
+     "launches": [
+      8.4,
+      8.5,
+      8.4
+     ]
+    }
+   },
+   {
+    "browser": "chrome-webgpu-flag",
+    "engine": "gpu",
+    "size": 2048,
+    "passes": 10,
+    "totalMs": {
+     "median": 47.5,
+     "min": 43.5,
+     "max": 52,
+     "n": 15,
+     "launches": [
+      46.7,
+      47.5,
+      48.9
+     ]
+    },
+    "uploadMs": {
+     "median": 14.6,
+     "min": 12.3,
+     "max": 17.2,
+     "n": 15,
+     "launches": [
+      14.3,
+      14.9,
+      15.1
+     ]
+    },
+    "computeMs": {
+     "median": 15.1,
+     "min": 13.7,
+     "max": 15.9,
+     "n": 15,
+     "launches": [
+      15.5,
+      15.1,
+      14.9
+     ]
+    },
+    "readbackMs": {
+     "median": 15.8,
+     "min": 15.1,
+     "max": 16.7,
+     "n": 15,
+     "launches": [
+      16.5,
+      15.6,
+      15.8
+     ]
+    },
+    "gpuMs": {
+     "median": 13.269,
+     "min": 12.853,
+     "max": 13.998,
+     "n": 15,
+     "launches": [
+      13.506,
+      13.441,
+      13.006
+     ]
+    }
+   }
+  ],
+  "unavailable": [
+   {
+    "browser": "chrome",
+    "reason": "GpuUnavailable: requestAdapter() returned no adapter"
+   },
+   {
+    "browser": "firefox",
+    "reason": "navigator.gpu is not defined on this page"
+   },
+   {
+    "browser": "webkit",
+    "reason": "navigator.gpu is not defined on this page"
+   }
+  ]
+ },
+ "sqlite": [
+  {
+   "browser": "chrome",
+   "requested": "memory",
+   "vfs": "memory",
+   "version": "3.55.0",
+   "fallbackReason": null,
+   "initMs": {
+    "median": 17,
+    "min": 16.5,
+    "max": 17.2,
+    "n": 3,
+    "launches": [
+     17
+    ]
+   },
+   "insert100kMs": {
+    "median": 984.8,
+    "min": 966.7,
+    "max": 987.9,
+    "n": 3,
+    "launches": [
+     984.8
+    ]
+   },
+   "queries": {
+    "actions": {
+     "ms": {
+      "median": 30,
+      "min": 29.2,
+      "max": 33.9,
+      "n": 15,
+      "launches": [
+       30.4,
+       29.9,
+       29.6
+      ]
+     },
+     "plan": [
+      "SCAN events",
+      "USE TEMP B-TREE FOR GROUP BY",
+      "USE TEMP B-TREE FOR ORDER BY"
+     ]
+    },
+    "sites": {
+     "ms": {
+      "median": 12.5,
+      "min": 12.1,
+      "max": 12.9,
+      "n": 15,
+      "launches": [
+       12.6,
+       12.5,
+       12.4
+      ]
+     },
+     "plan": [
+      "SCAN events",
+      "USE TEMP B-TREE FOR GROUP BY",
+      "USE TEMP B-TREE FOR ORDER BY"
+     ]
+    },
+    "months": {
+     "ms": {
+      "median": 51.1,
+      "min": 50.5,
+      "max": 51.7,
+      "n": 15,
+      "launches": [
+       51.5,
+       50.6,
+       51.1
+      ]
+     },
+     "plan": [
+      "SCAN events",
+      "USE TEMP B-TREE FOR GROUP BY"
+     ]
+    },
+    "person": {
+     "ms": {
+      "median": 5.7,
+      "min": 5.5,
+      "max": 6,
+      "n": 15,
+      "launches": [
+       5.7,
+       5.6,
+       5.7
+      ]
+     },
+     "plan": [
+      "SCAN events",
+      "USE TEMP B-TREE FOR ORDER BY"
+     ]
+    },
+    "personIndexed": {
+     "ms": {
+      "median": 0.2,
+      "min": 0.1,
+      "max": 0.3,
+      "n": 15,
+      "launches": [
+       0.2,
+       0.2,
+       0.2
+      ]
+     },
+     "plan": [
+      "SEARCH events USING INDEX events_person (person=?)",
+      "USE TEMP B-TREE FOR ORDER BY"
+     ]
+    }
+   },
+   "indexMs": {
+    "median": 50.8,
+    "min": 50.6,
+    "max": 60.8,
+    "n": 3,
+    "launches": [
+     50.8
+    ]
+   },
+   "exportBytes": 6782976,
+   "exportMs": {
+    "median": 7.4,
+    "min": 7.2,
+    "max": 7.5,
+    "n": 3,
+    "launches": [
+     7.4
+    ]
+   }
+  },
+  {
+   "browser": "chrome",
+   "requested": "opfs-sahpool",
+   "vfs": "opfs-sahpool",
+   "version": "3.55.0",
+   "fallbackReason": null,
+   "initMs": {
+    "median": 17,
+    "min": 16.9,
+    "max": 18.7,
+    "n": 3,
+    "launches": [
+     17
+    ]
+   },
+   "insert100kMs": {
+    "median": 913.6,
+    "min": 905.6,
+    "max": 914.7,
+    "n": 3,
+    "launches": [
+     913.6
+    ]
+   },
+   "queries": {
+    "actions": {
+     "ms": {
+      "median": 30.1,
+      "min": 29.4,
+      "max": 34.6,
+      "n": 15,
+      "launches": [
+       30.5,
+       30,
+       29.9
+      ]
+     },
+     "plan": [
+      "SCAN events",
+      "USE TEMP B-TREE FOR GROUP BY",
+      "USE TEMP B-TREE FOR ORDER BY"
+     ]
+    },
+    "sites": {
+     "ms": {
+      "median": 12.3,
+      "min": 12.1,
+      "max": 12.7,
+      "n": 15,
+      "launches": [
+       12.5,
+       12.2,
+       12.3
+      ]
+     },
+     "plan": [
+      "SCAN events",
+      "USE TEMP B-TREE FOR GROUP BY",
+      "USE TEMP B-TREE FOR ORDER BY"
+     ]
+    },
+    "months": {
+     "ms": {
+      "median": 51.1,
+      "min": 49.6,
+      "max": 54.5,
+      "n": 15,
+      "launches": [
+       50.8,
+       51.4,
+       51.1
+      ]
+     },
+     "plan": [
+      "SCAN events",
+      "USE TEMP B-TREE FOR GROUP BY"
+     ]
+    },
+    "person": {
+     "ms": {
+      "median": 5.6,
+      "min": 5.5,
+      "max": 5.9,
+      "n": 15,
+      "launches": [
+       5.7,
+       5.6,
+       5.6
+      ]
+     },
+     "plan": [
+      "SCAN events",
+      "USE TEMP B-TREE FOR ORDER BY"
+     ]
+    },
+    "personIndexed": {
+     "ms": {
+      "median": 0.2,
+      "min": 0.1,
+      "max": 0.5,
+      "n": 15,
+      "launches": [
+       0.2,
+       0.2,
+       0.3
+      ]
+     },
+     "plan": [
+      "SEARCH events USING INDEX events_person (person=?)",
+      "USE TEMP B-TREE FOR ORDER BY"
+     ]
+    }
+   },
+   "indexMs": {
+    "median": 54.9,
+    "min": 54.7,
+    "max": 55.6,
+    "n": 3,
+    "launches": [
+     54.9
+    ]
+   },
+   "exportBytes": 6782976,
+   "exportMs": {
+    "median": 7.3,
+    "min": 7.1,
+    "max": 7.5,
+    "n": 3,
+    "launches": [
+     7.3
+    ]
+   }
+  },
+  {
+   "browser": "firefox",
+   "requested": "memory",
+   "vfs": "memory",
+   "version": "3.55.0",
+   "fallbackReason": null,
+   "initMs": {
+    "median": 25,
+    "min": 24,
+    "max": 25,
+    "n": 3,
+    "launches": [
+     25
+    ]
+   },
+   "insert100kMs": {
+    "median": 598,
+    "min": 580,
+    "max": 599,
+    "n": 3,
+    "launches": [
+     598
+    ]
+   },
+   "queries": {
+    "actions": {
+     "ms": {
+      "median": 44,
+      "min": 43,
+      "max": 45,
+      "n": 15,
+      "launches": [
+       43,
+       45,
+       44
+      ]
+     },
+     "plan": [
+      "SCAN events",
+      "USE TEMP B-TREE FOR GROUP BY",
+      "USE TEMP B-TREE FOR ORDER BY"
+     ]
+    },
+    "sites": {
+     "ms": {
+      "median": 19,
+      "min": 18,
+      "max": 20,
+      "n": 15,
+      "launches": [
+       18,
+       19,
+       19
+      ]
+     },
+     "plan": [
+      "SCAN events",
+      "USE TEMP B-TREE FOR GROUP BY",
+      "USE TEMP B-TREE FOR ORDER BY"
+     ]
+    },
+    "months": {
+     "ms": {
+      "median": 71,
+      "min": 69,
+      "max": 73,
+      "n": 15,
+      "launches": [
+       71,
+       71,
+       72
+      ]
+     },
+     "plan": [
+      "SCAN events",
+      "USE TEMP B-TREE FOR GROUP BY"
+     ]
+    },
+    "person": {
+     "ms": {
+      "median": 9,
+      "min": 7,
+      "max": 9,
+      "n": 15,
+      "launches": [
+       8,
+       8,
+       9
+      ]
+     },
+     "plan": [
+      "SCAN events",
+      "USE TEMP B-TREE FOR ORDER BY"
+     ]
+    },
+    "personIndexed": {
+     "ms": {
+      "median": 0,
+      "min": 0,
+      "max": 1,
+      "n": 15,
+      "launches": [
+       0,
+       0,
+       0
+      ]
+     },
+     "plan": [
+      "SEARCH events USING INDEX events_person (person=?)",
+      "USE TEMP B-TREE FOR ORDER BY"
+     ]
+    }
+   },
+   "indexMs": {
+    "median": 75,
+    "min": 74,
+    "max": 75,
+    "n": 3,
+    "launches": [
+     75
+    ]
+   },
+   "exportBytes": 6782976,
+   "exportMs": {
+    "median": 7,
+    "min": 7,
+    "max": 8,
+    "n": 3,
+    "launches": [
+     7
+    ]
+   }
+  },
+  {
+   "browser": "firefox",
+   "requested": "opfs-sahpool",
+   "vfs": "opfs-sahpool",
+   "version": "3.55.0",
+   "fallbackReason": null,
+   "initMs": {
+    "median": 23,
+    "min": 22,
+    "max": 27,
+    "n": 3,
+    "launches": [
+     23
+    ]
+   },
+   "insert100kMs": {
+    "median": 640,
+    "min": 618,
+    "max": 641,
+    "n": 3,
+    "launches": [
+     640
+    ]
+   },
+   "queries": {
+    "actions": {
+     "ms": {
+      "median": 44,
+      "min": 43,
+      "max": 46,
+      "n": 15,
+      "launches": [
+       44,
+       45,
+       44
+      ]
+     },
+     "plan": [
+      "SCAN events",
+      "USE TEMP B-TREE FOR GROUP BY",
+      "USE TEMP B-TREE FOR ORDER BY"
+     ]
+    },
+    "sites": {
+     "ms": {
+      "median": 19,
+      "min": 17,
+      "max": 20,
+      "n": 15,
+      "launches": [
+       19,
+       19,
+       18
+      ]
+     },
+     "plan": [
+      "SCAN events",
+      "USE TEMP B-TREE FOR GROUP BY",
+      "USE TEMP B-TREE FOR ORDER BY"
+     ]
+    },
+    "months": {
+     "ms": {
+      "median": 72,
+      "min": 70,
+      "max": 74,
+      "n": 15,
+      "launches": [
+       72,
+       72,
+       71
+      ]
+     },
+     "plan": [
+      "SCAN events",
+      "USE TEMP B-TREE FOR GROUP BY"
+     ]
+    },
+    "person": {
+     "ms": {
+      "median": 8,
+      "min": 7,
+      "max": 10,
+      "n": 15,
+      "launches": [
+       8,
+       8,
+       9
+      ]
+     },
+     "plan": [
+      "SCAN events",
+      "USE TEMP B-TREE FOR ORDER BY"
+     ]
+    },
+    "personIndexed": {
+     "ms": {
+      "median": 0,
+      "min": 0,
+      "max": 1,
+      "n": 15,
+      "launches": [
+       0,
+       1,
+       0
+      ]
+     },
+     "plan": [
+      "SEARCH events USING INDEX events_person (person=?)",
+      "USE TEMP B-TREE FOR ORDER BY"
+     ]
+    }
+   },
+   "indexMs": {
+    "median": 116,
+    "min": 115,
+    "max": 119,
+    "n": 3,
+    "launches": [
+     116
+    ]
+   },
+   "exportBytes": 6782976,
+   "exportMs": {
+    "median": 7,
+    "min": 7,
+    "max": 8,
+    "n": 3,
+    "launches": [
+     7
+    ]
+   }
+  },
+  {
+   "browser": "webkit",
+   "requested": "memory",
+   "vfs": "memory",
+   "version": "3.55.0",
+   "fallbackReason": null,
+   "initMs": {
+    "median": 37,
+    "min": 28,
+    "max": 37,
+    "n": 3,
+    "launches": [
+     37
+    ]
+   },
+   "insert100kMs": {
+    "median": 604,
+    "min": 599,
+    "max": 620,
+    "n": 3,
+    "launches": [
+     604
+    ]
+   },
+   "queries": {
+    "actions": {
+     "ms": {
+      "median": 31,
+      "min": 30,
+      "max": 32,
+      "n": 15,
+      "launches": [
+       32,
+       31,
+       31
+      ]
+     },
+     "plan": [
+      "SCAN events",
+      "USE TEMP B-TREE FOR GROUP BY",
+      "USE TEMP B-TREE FOR ORDER BY"
+     ]
+    },
+    "sites": {
+     "ms": {
+      "median": 13,
+      "min": 12,
+      "max": 16,
+      "n": 15,
+      "launches": [
+       13,
+       13,
+       13
+      ]
+     },
+     "plan": [
+      "SCAN events",
+      "USE TEMP B-TREE FOR GROUP BY",
+      "USE TEMP B-TREE FOR ORDER BY"
+     ]
+    },
+    "months": {
+     "ms": {
+      "median": 53,
+      "min": 51,
+      "max": 60,
+      "n": 15,
+      "launches": [
+       53,
+       53,
+       52
+      ]
+     },
+     "plan": [
+      "SCAN events",
+      "USE TEMP B-TREE FOR GROUP BY"
+     ]
+    },
+    "person": {
+     "ms": {
+      "median": 6,
+      "min": 5,
+      "max": 7,
+      "n": 15,
+      "launches": [
+       6,
+       6,
+       6
+      ]
+     },
+     "plan": [
+      "SCAN events",
+      "USE TEMP B-TREE FOR ORDER BY"
+     ]
+    },
+    "personIndexed": {
+     "ms": {
+      "median": 0,
+      "min": 0,
+      "max": 1,
+      "n": 15,
+      "launches": [
+       0,
+       0,
+       1
+      ]
+     },
+     "plan": [
+      "SEARCH events USING INDEX events_person (person=?)",
+      "USE TEMP B-TREE FOR ORDER BY"
+     ]
+    }
+   },
+   "indexMs": {
+    "median": 57,
+    "min": 57,
+    "max": 58,
+    "n": 3,
+    "launches": [
+     57
+    ]
+   },
+   "exportBytes": 6782976,
+   "exportMs": {
+    "median": 8,
+    "min": 8,
+    "max": 8,
+    "n": 3,
+    "launches": [
+     8
+    ]
+   }
+  },
+  {
+   "browser": "webkit",
+   "requested": "opfs-sahpool",
+   "vfs": "opfs-sahpool",
+   "version": "3.55.0",
+   "fallbackReason": null,
+   "initMs": {
+    "median": 28,
+    "min": 26,
+    "max": 29,
+    "n": 3,
+    "launches": [
+     28
+    ]
+   },
+   "insert100kMs": {
+    "median": 597,
+    "min": 593,
+    "max": 606,
+    "n": 3,
+    "launches": [
+     597
+    ]
+   },
+   "queries": {
+    "actions": {
+     "ms": {
+      "median": 32,
+      "min": 31,
+      "max": 33,
+      "n": 15,
+      "launches": [
+       33,
+       31,
+       31
+      ]
+     },
+     "plan": [
+      "SCAN events",
+      "USE TEMP B-TREE FOR GROUP BY",
+      "USE TEMP B-TREE FOR ORDER BY"
+     ]
+    },
+    "sites": {
+     "ms": {
+      "median": 13,
+      "min": 13,
+      "max": 13,
+      "n": 15,
+      "launches": [
+       13,
+       13,
+       13
+      ]
+     },
+     "plan": [
+      "SCAN events",
+      "USE TEMP B-TREE FOR GROUP BY",
+      "USE TEMP B-TREE FOR ORDER BY"
+     ]
+    },
+    "months": {
+     "ms": {
+      "median": 52,
+      "min": 51,
+      "max": 54,
+      "n": 15,
+      "launches": [
+       53,
+       53,
+       51
+      ]
+     },
+     "plan": [
+      "SCAN events",
+      "USE TEMP B-TREE FOR GROUP BY"
+     ]
+    },
+    "person": {
+     "ms": {
+      "median": 6,
+      "min": 5,
+      "max": 7,
+      "n": 15,
+      "launches": [
+       6,
+       6,
+       6
+      ]
+     },
+     "plan": [
+      "SCAN events",
+      "USE TEMP B-TREE FOR ORDER BY"
+     ]
+    },
+    "personIndexed": {
+     "ms": {
+      "median": 1,
+      "min": 0,
+      "max": 1,
+      "n": 15,
+      "launches": [
+       1,
+       0,
+       1
+      ]
+     },
+     "plan": [
+      "SEARCH events USING INDEX events_person (person=?)",
+      "USE TEMP B-TREE FOR ORDER BY"
+     ]
+    }
+   },
+   "indexMs": {
+    "median": 62,
+    "min": 60,
+    "max": 62,
+    "n": 3,
+    "launches": [
+     62
+    ]
+   },
+   "exportBytes": 6782976,
+   "exportMs": {
+    "median": 8,
+    "min": 8,
+    "max": 8,
+    "n": 3,
+    "launches": [
+     8
+    ]
+   }
+  }
+ ],
+ "image": [
+  {
+   "browser": "chrome",
+   "workers": 1,
+   "width": 2048,
+   "height": 2048,
+   "filters": [
+    {
+     "name": "blur",
+     "passes": 2
+    },
+    {
+     "name": "sharpen"
+    },
+    {
+     "name": "edges"
+    }
+   ],
+   "totalMs": {
+    "median": 580.7,
+    "min": 568.7,
+    "max": 590.5,
+    "n": 9,
+    "launches": [
+     586.7,
+     575,
+     571.9
+    ]
+   },
+   "copyMs": {
+    "median": 17.8,
+    "min": 17.3,
+    "max": 19.5,
+    "n": 9,
+    "launches": [
+     17.9,
+     17.4,
+     17.4
+    ]
+   },
+   "slowestStripMs": {
+    "median": 561.6,
+    "min": 550,
+    "max": 571.5,
+    "n": 9,
+    "launches": [
+     567.9,
+     557,
+     552.9
+    ]
+   }
+  },
+  {
+   "browser": "chrome",
+   "workers": 2,
+   "width": 2048,
+   "height": 2048,
+   "filters": [
+    {
+     "name": "blur",
+     "passes": 2
+    },
+    {
+     "name": "sharpen"
+    },
+    {
+     "name": "edges"
+    }
+   ],
+   "totalMs": {
+    "median": 313,
+    "min": 304.9,
+    "max": 327.6,
+    "n": 9,
+    "launches": [
+     317.8,
+     309.4,
+     312.8
+    ]
+   },
+   "copyMs": {
+    "median": 18.4,
+    "min": 17.2,
+    "max": 19,
+    "n": 9,
+    "launches": [
+     18.8,
+     17.9,
+     18.3
+    ]
+   },
+   "slowestStripMs": {
+    "median": 298.4,
+    "min": 291.4,
+    "max": 312.9,
+    "n": 9,
+    "launches": [
+     303.3,
+     298.4,
+     298.2
+    ]
+   }
+  },
+  {
+   "browser": "chrome",
+   "workers": 4,
+   "width": 2048,
+   "height": 2048,
+   "filters": [
+    {
+     "name": "blur",
+     "passes": 2
+    },
+    {
+     "name": "sharpen"
+    },
+    {
+     "name": "edges"
+    }
+   ],
+   "totalMs": {
+    "median": 198.9,
+    "min": 183,
+    "max": 253.4,
+    "n": 9,
+    "launches": [
+     198.9,
+     198,
+     199.3
+    ]
+   },
+   "copyMs": {
+    "median": 20.6,
+    "min": 19.9,
+    "max": 21.8,
+    "n": 9,
+    "launches": [
+     20.4,
+     20.6,
+     21.4
+    ]
+   },
+   "slowestStripMs": {
+    "median": 185.5,
+    "min": 172.6,
+    "max": 240.4,
+    "n": 9,
+    "launches": [
+     186.8,
+     184.4,
+     185.5
+    ]
+   }
+  },
+  {
+   "browser": "chrome",
+   "workers": 8,
+   "width": 2048,
+   "height": 2048,
+   "filters": [
+    {
+     "name": "blur",
+     "passes": 2
+    },
+    {
+     "name": "sharpen"
+    },
+    {
+     "name": "edges"
+    }
+   ],
+   "totalMs": {
+    "median": 125.2,
+    "min": 116.3,
+    "max": 175.3,
+    "n": 9,
+    "launches": [
+     124.1,
+     125.2,
+     127.1
+    ]
+   },
+   "copyMs": {
+    "median": 24.2,
+    "min": 22.7,
+    "max": 26,
+    "n": 9,
+    "launches": [
+     23.4,
+     24.2,
+     24.4
+    ]
+   },
+   "slowestStripMs": {
+    "median": 118.5,
+    "min": 107,
+    "max": 168.5,
+    "n": 9,
+    "launches": [
+     113.4,
+     119.6,
+     118.5
+    ]
+   }
+  },
+  {
+   "browser": "firefox",
+   "workers": 1,
+   "width": 2048,
+   "height": 2048,
+   "filters": [
+    {
+     "name": "blur",
+     "passes": 2
+    },
+    {
+     "name": "sharpen"
+    },
+    {
+     "name": "edges"
+    }
+   ],
+   "totalMs": {
+    "median": 795,
+    "min": 781,
+    "max": 805,
+    "n": 9,
+    "launches": [
+     791,
+     802,
+     803
+    ]
+   },
+   "copyMs": {
+    "median": 17,
+    "min": 16,
+    "max": 19,
+    "n": 9,
+    "launches": [
+     17,
+     17,
+     18
+    ]
+   },
+   "slowestStripMs": {
+    "median": 777,
+    "min": 765,
+    "max": 787,
+    "n": 9,
+    "launches": [
+     775,
+     784,
+     784
+    ]
+   }
+  },
+  {
+   "browser": "firefox",
+   "workers": 2,
+   "width": 2048,
+   "height": 2048,
+   "filters": [
+    {
+     "name": "blur",
+     "passes": 2
+    },
+    {
+     "name": "sharpen"
+    },
+    {
+     "name": "edges"
+    }
+   ],
+   "totalMs": {
+    "median": 423,
+    "min": 418,
+    "max": 441,
+    "n": 9,
+    "launches": [
+     419,
+     423,
+     425
+    ]
+   },
+   "copyMs": {
+    "median": 18,
+    "min": 17,
+    "max": 18,
+    "n": 9,
+    "launches": [
+     18,
+     18,
+     18
+    ]
+   },
+   "slowestStripMs": {
+    "median": 410,
+    "min": 404,
+    "max": 431,
+    "n": 9,
+    "launches": [
+     407,
+     410,
+     411
+    ]
+   }
+  },
+  {
+   "browser": "firefox",
+   "workers": 4,
+   "width": 2048,
+   "height": 2048,
+   "filters": [
+    {
+     "name": "blur",
+     "passes": 2
+    },
+    {
+     "name": "sharpen"
+    },
+    {
+     "name": "edges"
+    }
+   ],
+   "totalMs": {
+    "median": 241,
+    "min": 234,
+    "max": 246,
+    "n": 9,
+    "launches": [
+     241,
+     235,
+     242
+    ]
+   },
+   "copyMs": {
+    "median": 20,
+    "min": 17,
+    "max": 23,
+    "n": 9,
+    "launches": [
+     21,
+     20,
+     18
+    ]
+   },
+   "slowestStripMs": {
+    "median": 230,
+    "min": 222,
+    "max": 238,
+    "n": 9,
+    "launches": [
+     230,
+     224,
+     233
+    ]
+   }
+  },
+  {
+   "browser": "firefox",
+   "workers": 8,
+   "width": 2048,
+   "height": 2048,
+   "filters": [
+    {
+     "name": "blur",
+     "passes": 2
+    },
+    {
+     "name": "sharpen"
+    },
+    {
+     "name": "edges"
+    }
+   ],
+   "totalMs": {
+    "median": 204,
+    "min": 192,
+    "max": 225,
+    "n": 9,
+    "launches": [
+     209,
+     199,
+     203
+    ]
+   },
+   "copyMs": {
+    "median": 26,
+    "min": 23,
+    "max": 35,
+    "n": 9,
+    "launches": [
+     24,
+     25,
+     28
+    ]
+   },
+   "slowestStripMs": {
+    "median": 193,
+    "min": 182,
+    "max": 212,
+    "n": 9,
+    "launches": [
+     199,
+     187,
+     193
+    ]
+   }
+  },
+  {
+   "browser": "webkit",
+   "workers": 1,
+   "width": 2048,
+   "height": 2048,
+   "filters": [
+    {
+     "name": "blur",
+     "passes": 2
+    },
+    {
+     "name": "sharpen"
+    },
+    {
+     "name": "edges"
+    }
+   ],
+   "totalMs": {
+    "median": 550,
+    "min": 528,
+    "max": 604,
+    "n": 9,
+    "launches": [
+     551,
+     548,
+     550
+    ]
+   },
+   "copyMs": {
+    "median": 21,
+    "min": 9,
+    "max": 22,
+    "n": 9,
+    "launches": [
+     22,
+     21,
+     20
+    ]
+   },
+   "slowestStripMs": {
+    "median": 529,
+    "min": 518,
+    "max": 582,
+    "n": 9,
+    "launches": [
+     529,
+     526,
+     534
+    ]
+   }
+  },
+  {
+   "browser": "webkit",
+   "workers": 2,
+   "width": 2048,
+   "height": 2048,
+   "filters": [
+    {
+     "name": "blur",
+     "passes": 2
+    },
+    {
+     "name": "sharpen"
+    },
+    {
+     "name": "edges"
+    }
+   ],
+   "totalMs": {
+    "median": 288,
+    "min": 284,
+    "max": 333,
+    "n": 9,
+    "launches": [
+     293,
+     287,
+     284
+    ]
+   },
+   "copyMs": {
+    "median": 13,
+    "min": 10,
+    "max": 20,
+    "n": 9,
+    "launches": [
+     13,
+     16,
+     13
+    ]
+   },
+   "slowestStripMs": {
+    "median": 279,
+    "min": 274,
+    "max": 324,
+    "n": 9,
+    "launches": [
+     282,
+     277,
+     275
+    ]
+   }
+  },
+  {
+   "browser": "webkit",
+   "workers": 4,
+   "width": 2048,
+   "height": 2048,
+   "filters": [
+    {
+     "name": "blur",
+     "passes": 2
+    },
+    {
+     "name": "sharpen"
+    },
+    {
+     "name": "edges"
+    }
+   ],
+   "totalMs": {
+    "median": 170,
+    "min": 163,
+    "max": 196,
+    "n": 9,
+    "launches": [
+     170,
+     166,
+     176
+    ]
+   },
+   "copyMs": {
+    "median": 12,
+    "min": 11,
+    "max": 17,
+    "n": 9,
+    "launches": [
+     12,
+     12,
+     14
+    ]
+   },
+   "slowestStripMs": {
+    "median": 164,
+    "min": 155,
+    "max": 191,
+    "n": 9,
+    "launches": [
+     164,
+     159,
+     169
+    ]
+   }
+  },
+  {
+   "browser": "webkit",
+   "workers": 8,
+   "width": 2048,
+   "height": 2048,
+   "filters": [
+    {
+     "name": "blur",
+     "passes": 2
+    },
+    {
+     "name": "sharpen"
+    },
+    {
+     "name": "edges"
+    }
+   ],
+   "totalMs": {
+    "median": 137,
+    "min": 105,
+    "max": 256,
+    "n": 9,
+    "launches": [
+     126,
+     140,
+     137
+    ]
+   },
+   "copyMs": {
+    "median": 18,
+    "min": 15,
+    "max": 21,
+    "n": 9,
+    "launches": [
+     15,
+     18,
+     18
+    ]
+   },
+   "slowestStripMs": {
+    "median": 127,
+    "min": 102,
+    "max": 251,
+    "n": 9,
+    "launches": [
+     123,
+     136,
+     127
+    ]
+   }
+  }
+ ],
+ "shared": [
+  {
+   "browser": "chrome",
+   "engine": "wasm",
+   "threads": 1,
+   "limit": 10000000,
+   "ms": {
+    "median": 1157.45,
+    "min": 1152.265,
+    "max": 1161.91,
+    "n": 9,
+    "launches": [
+     1161.245,
+     1153.495,
+     1156.165
+    ]
+   }
+  },
+  {
+   "browser": "chrome",
+   "engine": "wasm",
+   "threads": 2,
+   "limit": 10000000,
+   "ms": {
+    "median": 598.6,
+    "min": 596.63,
+    "max": 602.95,
+    "n": 9,
+    "launches": [
+     600.555,
+     598.6,
+     597.575
+    ]
+   }
+  },
+  {
+   "browser": "chrome",
+   "engine": "wasm",
+   "threads": 4,
+   "limit": 10000000,
+   "ms": {
+    "median": 316.74,
+    "min": 314.415,
+    "max": 317.92,
+    "n": 9,
+    "launches": [
+     317.01,
+     315.645,
+     316.58
+    ]
+   }
+  },
+  {
+   "browser": "chrome",
+   "engine": "wasm",
+   "threads": 8,
+   "limit": 10000000,
+   "ms": {
+    "median": 188.92,
+    "min": 184.71,
+    "max": 195.665,
+    "n": 9,
+    "launches": [
+     188.92,
+     189.025,
+     187.785
+    ]
+   }
+  },
+  {
+   "browser": "chrome",
+   "engine": "wasm",
+   "threads": 16,
+   "limit": 10000000,
+   "ms": {
+    "median": 196.26,
+    "min": 194.545,
+    "max": 198.41,
+    "n": 9,
+    "launches": [
+     195.51,
+     196.26,
+     196.685
+    ]
+   }
+  },
+  {
+   "browser": "chrome",
+   "engine": "js",
+   "threads": 1,
+   "limit": 10000000,
+   "ms": {
+    "median": 1205.88,
+    "min": 1173.62,
+    "max": 1276.01,
+    "n": 9,
+    "launches": [
+     1184.89,
+     1205.88,
+     1210.275
+    ]
+   }
+  },
+  {
+   "browser": "chrome",
+   "engine": "js",
+   "threads": 2,
+   "limit": 10000000,
+   "ms": {
+    "median": 609.18,
+    "min": 607.36,
+    "max": 611.015,
+    "n": 9,
+    "launches": [
+     609.925,
+     607.64,
+     608.49
+    ]
+   }
+  },
+  {
+   "browser": "chrome",
+   "engine": "js",
+   "threads": 4,
+   "limit": 10000000,
+   "ms": {
+    "median": 332.88,
+    "min": 329.83,
+    "max": 334.93,
+    "n": 9,
+    "launches": [
+     333.32,
+     331.955,
+     331.325
+    ]
+   }
+  },
+  {
+   "browser": "chrome",
+   "engine": "js",
+   "threads": 8,
+   "limit": 10000000,
+   "ms": {
+    "median": 206.925,
+    "min": 202.255,
+    "max": 212.065,
+    "n": 9,
+    "launches": [
+     204.45,
+     208.56,
+     206.925
+    ]
+   }
+  },
+  {
+   "browser": "chrome",
+   "engine": "js",
+   "threads": 16,
+   "limit": 10000000,
+   "ms": {
+    "median": 223.865,
+    "min": 218.45,
+    "max": 229.795,
+    "n": 9,
+    "launches": [
+     223.93,
+     220.535,
+     229.035
+    ]
+   }
+  },
+  {
+   "browser": "firefox",
+   "engine": "wasm",
+   "threads": 1,
+   "limit": 10000000,
+   "ms": {
+    "median": 1254.42,
+    "min": 1249.34,
+    "max": 1265.76,
+    "n": 9,
+    "launches": [
+     1254.16,
+     1254.42,
+     1255.26
+    ]
+   }
+  },
+  {
+   "browser": "firefox",
+   "engine": "wasm",
+   "threads": 2,
+   "limit": 10000000,
+   "ms": {
+    "median": 647.38,
+    "min": 640.78,
+    "max": 657.98,
+    "n": 9,
+    "launches": [
+     647.04,
+     647.38,
+     648.46
+    ]
+   }
+  },
+  {
+   "browser": "firefox",
+   "engine": "wasm",
+   "threads": 4,
+   "limit": 10000000,
+   "ms": {
+    "median": 343.2,
+    "min": 334.76,
+    "max": 348.68,
+    "n": 9,
+    "launches": [
+     343.96,
+     343.44,
+     338.62
+    ]
+   }
+  },
+  {
+   "browser": "firefox",
+   "engine": "wasm",
+   "threads": 8,
+   "limit": 10000000,
+   "ms": {
+    "median": 227.18,
+    "min": 202.72,
+    "max": 232.66,
+    "n": 9,
+    "launches": [
+     205.58,
+     230.02,
+     227.32
+    ]
+   }
+  },
+  {
+   "browser": "firefox",
+   "engine": "wasm",
+   "threads": 16,
+   "limit": 10000000,
+   "ms": {
+    "median": 215.4,
+    "min": 212.48,
+    "max": 231.86,
+    "n": 9,
+    "launches": [
+     214.92,
+     216,
+     213.7
+    ]
+   }
+  },
+  {
+   "browser": "firefox",
+   "engine": "js",
+   "threads": 1,
+   "limit": 10000000,
+   "ms": {
+    "median": 1269.58,
+    "min": 1265.68,
+    "max": 1278.64,
+    "n": 9,
+    "launches": [
+     1266.78,
+     1269.6,
+     1269.58
+    ]
+   }
+  },
+  {
+   "browser": "firefox",
+   "engine": "js",
+   "threads": 2,
+   "limit": 10000000,
+   "ms": {
+    "median": 656.52,
+    "min": 642.58,
+    "max": 663.94,
+    "n": 9,
+    "launches": [
+     661.96,
+     647.72,
+     651.46
+    ]
+   }
+  },
+  {
+   "browser": "firefox",
+   "engine": "js",
+   "threads": 4,
+   "limit": 10000000,
+   "ms": {
+    "median": 385.72,
+    "min": 370.86,
+    "max": 406.12,
+    "n": 9,
+    "launches": [
+     383.38,
+     388.82,
+     385.72
+    ]
+   }
+  },
+  {
+   "browser": "firefox",
+   "engine": "js",
+   "threads": 8,
+   "limit": 10000000,
+   "ms": {
+    "median": 258.6,
+    "min": 247.24,
+    "max": 272.7,
+    "n": 9,
+    "launches": [
+     265.86,
+     254,
+     258.6
+    ]
+   }
+  },
+  {
+   "browser": "firefox",
+   "engine": "js",
+   "threads": 16,
+   "limit": 10000000,
+   "ms": {
+    "median": 272.78,
+    "min": 263.36,
+    "max": 275.82,
+    "n": 9,
+    "launches": [
+     270.38,
+     274.54,
+     272.78
+    ]
+   }
+  },
+  {
+   "browser": "webkit",
+   "engine": "wasm",
+   "threads": 1,
+   "limit": 10000000,
+   "ms": {
+    "median": 1155.78,
+    "min": 1152.12,
+    "max": 1158.74,
+    "n": 9,
+    "launches": [
+     1157,
+     1152.9,
+     1154
+    ]
+   }
+  },
+  {
+   "browser": "webkit",
+   "engine": "wasm",
+   "threads": 2,
+   "limit": 10000000,
+   "ms": {
+    "median": 596.34,
+    "min": 592.88,
+    "max": 598.54,
+    "n": 9,
+    "launches": [
+     597.84,
+     596.34,
+     594.72
+    ]
+   }
+  },
+  {
+   "browser": "webkit",
+   "engine": "wasm",
+   "threads": 4,
+   "limit": 10000000,
+   "ms": {
+    "median": 312.28,
+    "min": 309.9,
+    "max": 313.14,
+    "n": 9,
+    "launches": [
+     312.62,
+     312.04,
+     311.54
+    ]
+   }
+  },
+  {
+   "browser": "webkit",
+   "engine": "wasm",
+   "threads": 8,
+   "limit": 10000000,
+   "ms": {
+    "median": 183.08,
+    "min": 176.48,
+    "max": 192.2,
+    "n": 9,
+    "launches": [
+     188.26,
+     182.62,
+     183.36
+    ]
+   }
+  },
+  {
+   "browser": "webkit",
+   "engine": "js",
+   "threads": 1,
+   "limit": 10000000,
+   "ms": {
+    "median": 1162.76,
+    "min": 1158.24,
+    "max": 1169.66,
+    "n": 9,
+    "launches": [
+     1164.78,
+     1162.68,
+     1161.06
+    ]
+   }
+  },
+  {
+   "browser": "webkit",
+   "engine": "js",
+   "threads": 2,
+   "limit": 10000000,
+   "ms": {
+    "median": 600.7,
+    "min": 597.8,
+    "max": 602.38,
+    "n": 9,
+    "launches": [
+     600.76,
+     598.4,
+     599.2
+    ]
+   }
+  },
+  {
+   "browser": "webkit",
+   "engine": "js",
+   "threads": 4,
+   "limit": 10000000,
+   "ms": {
+    "median": 314.98,
+    "min": 313.82,
+    "max": 316.4,
+    "n": 9,
+    "launches": [
+     316.06,
+     314.7,
+     314.4
+    ]
+   }
+  },
+  {
+   "browser": "webkit",
+   "engine": "js",
+   "threads": 8,
+   "limit": 10000000,
+   "ms": {
+    "median": 186.9,
+    "min": 183.38,
+    "max": 188.18,
+    "n": 9,
+    "launches": [
+     185.96,
+     187.3,
+     186.92
+    ]
+   }
+  }
+ ],
+ "capabilities": {
+  "rows": [
+   {
+    "group": "Computation",
+    "id": "wasm"
+   },
+   {
+    "group": "Computation",
+    "id": "wasm-streaming"
+   },
+   {
+    "group": "Computation",
+    "id": "wasm-simd"
+   },
+   {
+    "group": "Computation",
+    "id": "wasm-relaxed-simd"
+   },
+   {
+    "group": "Computation",
+    "id": "wasm-threads"
+   },
+   {
+    "group": "Computation",
+    "id": "wasm-exceptions"
+   },
+   {
+    "group": "Computation",
+    "id": "wasm-tail-calls"
+   },
+   {
+    "group": "Computation",
+    "id": "wasm-gc"
+   },
+   {
+    "group": "Computation",
+    "id": "wasm-memory64"
+   },
+   {
+    "group": "Computation",
+    "id": "wasm-jspi"
+   },
+   {
+    "group": "Concurrency",
+    "id": "workers"
+   },
+   {
+    "group": "Concurrency",
+    "id": "module-workers"
+   },
+   {
+    "group": "Concurrency",
+    "id": "shared-workers"
+   },
+   {
+    "group": "Concurrency",
+    "id": "logical-processors"
+   },
+   {
+    "group": "Concurrency",
+    "id": "sab"
+   },
+   {
+    "group": "Concurrency",
+    "id": "atomics-wait-async"
+   },
+   {
+    "group": "Concurrency",
+    "id": "offscreen-canvas"
+   },
+   {
+    "group": "Concurrency",
+    "id": "scheduler-yield"
+   },
+   {
+    "group": "Concurrency",
+    "id": "scheduler-post-task"
+   },
+   {
+    "group": "Concurrency",
+    "id": "long-tasks"
+   },
+   {
+    "group": "Concurrency",
+    "id": "long-animation-frames"
+   },
+   {
+    "group": "Graphics",
+    "id": "canvas-2d"
+   },
+   {
+    "group": "Graphics",
+    "id": "webgl"
+   },
+   {
+    "group": "Graphics",
+    "id": "webgl2"
+   },
+   {
+    "group": "Graphics",
+    "id": "webgpu"
+   },
+   {
+    "group": "Graphics",
+    "id": "webgpu-adapter"
+   },
+   {
+    "group": "Storage",
+    "id": "indexeddb"
+   },
+   {
+    "group": "Storage",
+    "id": "cache-api"
+   },
+   {
+    "group": "Storage",
+    "id": "opfs"
+   },
+   {
+    "group": "Storage",
+    "id": "file-pickers"
+   },
+   {
+    "group": "Storage",
+    "id": "storage-estimate"
+   },
+   {
+    "group": "Storage",
+    "id": "storage-persisted"
+   },
+   {
+    "group": "Network",
+    "id": "service-workers"
+   },
+   {
+    "group": "Network",
+    "id": "background-sync"
+   },
+   {
+    "group": "Network",
+    "id": "periodic-sync"
+   },
+   {
+    "group": "Network",
+    "id": "websocket"
+   },
+   {
+    "group": "Network",
+    "id": "websocket-stream"
+   },
+   {
+    "group": "Network",
+    "id": "webtransport"
+   },
+   {
+    "group": "Network",
+    "id": "online"
+   },
+   {
+    "group": "Security",
+    "id": "secure-context"
+   },
+   {
+    "group": "Security",
+    "id": "cross-origin-isolated"
+   },
+   {
+    "group": "Security",
+    "id": "web-crypto"
+   },
+   {
+    "group": "Security",
+    "id": "memory-measurement"
+   },
+   {
+    "group": "Security",
+    "id": "webusb"
+   },
+   {
+    "group": "Security",
+    "id": "web-serial"
+   },
+   {
+    "group": "Security",
+    "id": "webhid"
+   },
+   {
+    "group": "Security",
+    "id": "web-bluetooth"
+   },
+   {
+    "group": "Concurrency",
+    "id": "worker-offscreen"
+   },
+   {
+    "group": "Graphics",
+    "id": "worker-webgpu"
+   },
+   {
+    "group": "Storage",
+    "id": "opfs-sync"
+   }
+  ],
+  "ordinary": {
+   "chrome": {
+    "wasm": "available",
+    "wasm-streaming": "available",
+    "wasm-simd": "available",
+    "wasm-relaxed-simd": "available",
+    "wasm-threads": "isolation",
+    "wasm-exceptions": "available",
+    "wasm-tail-calls": "available",
+    "wasm-gc": "available",
+    "wasm-memory64": "available",
+    "wasm-jspi": "available",
+    "workers": "available",
+    "module-workers": "available",
+    "shared-workers": "available",
+    "logical-processors": "available",
+    "sab": "isolation",
+    "atomics-wait-async": "available",
+    "offscreen-canvas": "available",
+    "scheduler-yield": "available",
+    "scheduler-post-task": "available",
+    "long-tasks": "available",
+    "long-animation-frames": "available",
+    "canvas-2d": "available",
+    "webgl": "available",
+    "webgl2": "available",
+    "webgpu": "available",
+    "webgpu-adapter": "unavailable",
+    "indexeddb": "available",
+    "cache-api": "available",
+    "opfs": "available",
+    "file-pickers": "permission",
+    "storage-estimate": "available",
+    "storage-persisted": "permission",
+    "service-workers": "available",
+    "background-sync": "available",
+    "periodic-sync": "available",
+    "websocket": "available",
+    "websocket-stream": "available",
+    "webtransport": "available",
+    "online": "available",
+    "secure-context": "available",
+    "cross-origin-isolated": "unavailable",
+    "web-crypto": "available",
+    "memory-measurement": "unavailable",
+    "webusb": "permission",
+    "web-serial": "permission",
+    "webhid": "permission",
+    "web-bluetooth": "unavailable",
+    "worker-offscreen": "available",
+    "worker-webgpu": "available",
+    "opfs-sync": "available"
+   },
+   "chrome-webgpu-flag": {
+    "wasm": "available",
+    "wasm-streaming": "available",
+    "wasm-simd": "available",
+    "wasm-relaxed-simd": "available",
+    "wasm-threads": "isolation",
+    "wasm-exceptions": "available",
+    "wasm-tail-calls": "available",
+    "wasm-gc": "available",
+    "wasm-memory64": "available",
+    "wasm-jspi": "available",
+    "workers": "available",
+    "module-workers": "available",
+    "shared-workers": "available",
+    "logical-processors": "available",
+    "sab": "isolation",
+    "atomics-wait-async": "available",
+    "offscreen-canvas": "available",
+    "scheduler-yield": "available",
+    "scheduler-post-task": "available",
+    "long-tasks": "available",
+    "long-animation-frames": "available",
+    "canvas-2d": "available",
+    "webgl": "available",
+    "webgl2": "available",
+    "webgpu": "available",
+    "webgpu-adapter": "available",
+    "indexeddb": "available",
+    "cache-api": "available",
+    "opfs": "available",
+    "file-pickers": "permission",
+    "storage-estimate": "available",
+    "storage-persisted": "permission",
+    "service-workers": "available",
+    "background-sync": "available",
+    "periodic-sync": "available",
+    "websocket": "available",
+    "websocket-stream": "available",
+    "webtransport": "available",
+    "online": "available",
+    "secure-context": "available",
+    "cross-origin-isolated": "unavailable",
+    "web-crypto": "available",
+    "memory-measurement": "unavailable",
+    "webusb": "permission",
+    "web-serial": "permission",
+    "webhid": "permission",
+    "web-bluetooth": "unavailable",
+    "worker-offscreen": "available",
+    "worker-webgpu": "available",
+    "opfs-sync": "available"
+   },
+   "firefox": {
+    "wasm": "available",
+    "wasm-streaming": "available",
+    "wasm-simd": "available",
+    "wasm-relaxed-simd": "available",
+    "wasm-threads": "isolation",
+    "wasm-exceptions": "available",
+    "wasm-tail-calls": "available",
+    "wasm-gc": "available",
+    "wasm-memory64": "available",
+    "wasm-jspi": "available",
+    "workers": "available",
+    "module-workers": "available",
+    "shared-workers": "available",
+    "logical-processors": "available",
+    "sab": "isolation",
+    "atomics-wait-async": "available",
+    "offscreen-canvas": "available",
+    "scheduler-yield": "available",
+    "scheduler-post-task": "available",
+    "long-tasks": "unavailable",
+    "long-animation-frames": "unavailable",
+    "canvas-2d": "available",
+    "webgl": "available",
+    "webgl2": "available",
+    "webgpu": "unavailable",
+    "webgpu-adapter": "unavailable",
+    "indexeddb": "available",
+    "cache-api": "available",
+    "opfs": "available",
+    "file-pickers": "unavailable",
+    "storage-estimate": "available",
+    "storage-persisted": "permission",
+    "service-workers": "available",
+    "background-sync": "unavailable",
+    "periodic-sync": "unavailable",
+    "websocket": "available",
+    "websocket-stream": "unavailable",
+    "webtransport": "available",
+    "online": "available",
+    "secure-context": "available",
+    "cross-origin-isolated": "unavailable",
+    "web-crypto": "available",
+    "memory-measurement": "unavailable",
+    "webusb": "unavailable",
+    "web-serial": "permission",
+    "webhid": "unavailable",
+    "web-bluetooth": "unavailable",
+    "worker-offscreen": "available",
+    "worker-webgpu": "unavailable",
+    "opfs-sync": "available"
+   },
+   "webkit": {
+    "wasm": "available",
+    "wasm-streaming": "available",
+    "wasm-simd": "available",
+    "wasm-relaxed-simd": "available",
+    "wasm-threads": "isolation",
+    "wasm-exceptions": "available",
+    "wasm-tail-calls": "available",
+    "wasm-gc": "available",
+    "wasm-memory64": "available",
+    "wasm-jspi": "available",
+    "workers": "available",
+    "module-workers": "available",
+    "shared-workers": "available",
+    "logical-processors": "available",
+    "sab": "isolation",
+    "atomics-wait-async": "available",
+    "offscreen-canvas": "available",
+    "scheduler-yield": "unavailable",
+    "scheduler-post-task": "unavailable",
+    "long-tasks": "unavailable",
+    "long-animation-frames": "unavailable",
+    "canvas-2d": "available",
+    "webgl": "available",
+    "webgl2": "available",
+    "webgpu": "unavailable",
+    "webgpu-adapter": "unavailable",
+    "indexeddb": "available",
+    "cache-api": "available",
+    "opfs": "available",
+    "file-pickers": "unavailable",
+    "storage-estimate": "available",
+    "storage-persisted": "permission",
+    "service-workers": "available",
+    "background-sync": "unavailable",
+    "periodic-sync": "unavailable",
+    "websocket": "available",
+    "websocket-stream": "unavailable",
+    "webtransport": "unavailable",
+    "online": "available",
+    "secure-context": "available",
+    "cross-origin-isolated": "unavailable",
+    "web-crypto": "available",
+    "memory-measurement": "unavailable",
+    "webusb": "unavailable",
+    "web-serial": "unavailable",
+    "webhid": "unavailable",
+    "web-bluetooth": "unavailable",
+    "worker-offscreen": "available",
+    "worker-webgpu": "unavailable",
+    "opfs-sync": "available"
+   }
+  },
+  "isolated": {
+   "chrome": {
+    "wasm": "available",
+    "wasm-streaming": "available",
+    "wasm-simd": "available",
+    "wasm-relaxed-simd": "available",
+    "wasm-threads": "available",
+    "wasm-exceptions": "available",
+    "wasm-tail-calls": "available",
+    "wasm-gc": "available",
+    "wasm-memory64": "available",
+    "wasm-jspi": "available",
+    "workers": "available",
+    "module-workers": "available",
+    "shared-workers": "available",
+    "logical-processors": "available",
+    "sab": "available",
+    "atomics-wait-async": "available",
+    "offscreen-canvas": "available",
+    "scheduler-yield": "available",
+    "scheduler-post-task": "available",
+    "long-tasks": "available",
+    "long-animation-frames": "available",
+    "canvas-2d": "available",
+    "webgl": "available",
+    "webgl2": "available",
+    "webgpu": "available",
+    "webgpu-adapter": "unavailable",
+    "indexeddb": "available",
+    "cache-api": "available",
+    "opfs": "available",
+    "file-pickers": "permission",
+    "storage-estimate": "available",
+    "storage-persisted": "permission",
+    "service-workers": "available",
+    "background-sync": "available",
+    "periodic-sync": "available",
+    "websocket": "available",
+    "websocket-stream": "available",
+    "webtransport": "available",
+    "online": "available",
+    "secure-context": "available",
+    "cross-origin-isolated": "available",
+    "web-crypto": "available",
+    "memory-measurement": "available",
+    "webusb": "permission",
+    "web-serial": "permission",
+    "webhid": "permission",
+    "web-bluetooth": "unavailable",
+    "worker-offscreen": "available",
+    "worker-webgpu": "available",
+    "opfs-sync": "available"
+   },
+   "firefox": {
+    "wasm": "available",
+    "wasm-streaming": "available",
+    "wasm-simd": "available",
+    "wasm-relaxed-simd": "available",
+    "wasm-threads": "available",
+    "wasm-exceptions": "available",
+    "wasm-tail-calls": "available",
+    "wasm-gc": "available",
+    "wasm-memory64": "available",
+    "wasm-jspi": "available",
+    "workers": "available",
+    "module-workers": "available",
+    "shared-workers": "available",
+    "logical-processors": "available",
+    "sab": "available",
+    "atomics-wait-async": "available",
+    "offscreen-canvas": "available",
+    "scheduler-yield": "available",
+    "scheduler-post-task": "available",
+    "long-tasks": "unavailable",
+    "long-animation-frames": "unavailable",
+    "canvas-2d": "available",
+    "webgl": "available",
+    "webgl2": "available",
+    "webgpu": "unavailable",
+    "webgpu-adapter": "unavailable",
+    "indexeddb": "available",
+    "cache-api": "available",
+    "opfs": "available",
+    "file-pickers": "unavailable",
+    "storage-estimate": "available",
+    "storage-persisted": "permission",
+    "service-workers": "available",
+    "background-sync": "unavailable",
+    "periodic-sync": "unavailable",
+    "websocket": "available",
+    "websocket-stream": "unavailable",
+    "webtransport": "available",
+    "online": "available",
+    "secure-context": "available",
+    "cross-origin-isolated": "available",
+    "web-crypto": "available",
+    "memory-measurement": "unavailable",
+    "webusb": "unavailable",
+    "web-serial": "permission",
+    "webhid": "unavailable",
+    "web-bluetooth": "unavailable",
+    "worker-offscreen": "available",
+    "worker-webgpu": "unavailable",
+    "opfs-sync": "available"
+   },
+   "webkit": {
+    "wasm": "available",
+    "wasm-streaming": "available",
+    "wasm-simd": "available",
+    "wasm-relaxed-simd": "available",
+    "wasm-threads": "available",
+    "wasm-exceptions": "available",
+    "wasm-tail-calls": "available",
+    "wasm-gc": "available",
+    "wasm-memory64": "available",
+    "wasm-jspi": "available",
+    "workers": "available",
+    "module-workers": "available",
+    "shared-workers": "available",
+    "logical-processors": "available",
+    "sab": "available",
+    "atomics-wait-async": "available",
+    "offscreen-canvas": "available",
+    "scheduler-yield": "unavailable",
+    "scheduler-post-task": "unavailable",
+    "long-tasks": "unavailable",
+    "long-animation-frames": "unavailable",
+    "canvas-2d": "available",
+    "webgl": "available",
+    "webgl2": "available",
+    "webgpu": "unavailable",
+    "webgpu-adapter": "unavailable",
+    "indexeddb": "available",
+    "cache-api": "available",
+    "opfs": "available",
+    "file-pickers": "unavailable",
+    "storage-estimate": "available",
+    "storage-persisted": "permission",
+    "service-workers": "available",
+    "background-sync": "unavailable",
+    "periodic-sync": "unavailable",
+    "websocket": "available",
+    "websocket-stream": "unavailable",
+    "webtransport": "unavailable",
+    "online": "available",
+    "secure-context": "available",
+    "cross-origin-isolated": "available",
+    "web-crypto": "available",
+    "memory-measurement": "unavailable",
+    "webusb": "unavailable",
+    "web-serial": "unavailable",
+    "webhid": "unavailable",
+    "web-bluetooth": "unavailable",
+    "worker-offscreen": "available",
+    "worker-webgpu": "unavailable",
+    "opfs-sync": "available"
+   }
+  }
+ },
+ "agreement": {
+  "blurHashes": {
+   "1024x1024x1": "b114a4ac",
+   "1024x1024x10": "fcb16f12",
+   "2048x2048x1": "265d1136",
+   "2048x2048x10": "e411198b",
+   "512x512x1": "3c7bec89"
+  },
+  "imageHash": "ccb134d4",
+  "primesMatchPublished": true
+ }
+}
