@@ -20,7 +20,7 @@ The MIT licence covers original example code. Third-party components retain thei
 
 ## Browser Engineering
 
-- [The Browser Is Becoming an Operating System](browser-engineering/the-browser-is-becoming-an-operating-system/) · Reproducible laboratories and measurements
+- [The Browser Is Becoming an Operating System](browser-engineering/the-browser-is-becoming-an-operating-system/) · [Article](https://ph7x.com/blog/the-browser-is-becoming-an-operating-system/)
 
 ## Distributed Systems
 
