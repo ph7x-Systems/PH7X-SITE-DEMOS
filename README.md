@@ -18,6 +18,10 @@ The MIT licence covers original example code. Third-party components retain thei
 
 - [Azure Functions with .NET 10: What Production Requires](azure/azure-functions-dotnet/) · [Article](https://ph7x.com/blog/azure-functions-dotnet-what-production-requires/)
 
+## Browser Engineering
+
+- [The Browser Is Becoming an Operating System](browser-engineering/the-browser-is-becoming-an-operating-system/) · Reproducible laboratories and measurements
+
 ## Distributed Systems
 
 - [The System That Killed Itself](distributed-systems/the-system-that-killed-itself/) · Reproducible laboratory and measurements

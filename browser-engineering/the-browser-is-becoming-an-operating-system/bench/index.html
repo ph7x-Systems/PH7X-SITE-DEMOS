@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Browser runtime bench</title>
+  <style>
+    body { font: 15px/1.5 system-ui, sans-serif; margin: 2rem auto; max-width: 64rem; padding: 0 1rem; }
+    pre { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 12px; }
+    #status { font-weight: 600; }
+    fieldset { border: 1px solid #8884; border-radius: 6px; }
+  </style>
+</head>
+<body>
+  <h1>Browser runtime bench</h1>
+  <p>Runs the measurements behind the article on this browser, locally. Nothing is sent anywhere unless the page was
+    opened by <code>bench/run.mjs</code>, which receives the report on this same server.</p>
+  <form id="form">
+    <fieldset>
+      <legend>Suites</legend>
+      <label><input type="checkbox" name="suite" value="capabilities" checked> Capabilities</label>
+      <label><input type="checkbox" name="suite" value="responsiveness" checked> Main thread and worker</label>
+      <label><input type="checkbox" name="suite" value="messaging" checked> Messages: copy and transfer</label>
+      <label><input type="checkbox" name="suite" value="compute" checked> JavaScript and WebAssembly</label>
+      <label><input type="checkbox" name="suite" value="gpu" checked> WebGPU</label>
+      <label><input type="checkbox" name="suite" value="sqlite" checked> SQLite</label>
+      <label><input type="checkbox" name="suite" value="image" checked> Image strips</label>
+      <label><input type="checkbox" name="suite" value="shared" checked> Shared memory (isolated pages only)</label>
+    </fieldset>
+    <p><label>Samples <input name="samples" type="number" min="1" max="20" value="5"></label>
+      <button type="submit">Run</button> <button type="button" id="download" disabled>Download JSON</button></p>
+  </form>
+  <p id="status" role="status" aria-live="polite">Ready. Nothing runs until you press Run.</p>
+  <pre id="log"></pre>
+  <script type="module" src="./bench.js"></script>
+</body>
+</html>
