@@ -10,7 +10,8 @@ reports which of those the browser offers, by trying each one.
 The article quotes this code by region (`// #region name` ... `// #endregion`); every quoted
 block is the region as it stands here. The site renders its own interface around these modules;
 the computation, the workers, the WebAssembly, the shader and the service worker are the files
-below.
+below. Each laboratory runs on a page of its own in the site's
+[Engineering Labs](https://ph7x.com/labs/), in the reader's browser.
 
 Nothing here sends data anywhere. The bench posts its report to the server it was loaded from,
 on 127.0.0.1, and that server writes it to `results/raw/`. No laboratory reads the user agent
@@ -123,7 +124,7 @@ npm test
 ```
 
 This checks the built WebAssembly against a fresh build, recomputes the summary and
-`SHA256SUMS` from the raw reports and compares them with the committed files, then runs 24
+`SHA256SUMS` from the raw reports and compares them with the committed files, then runs 37
 `node:test` tests:
 
 - 13 on the kernels: JavaScript trial division against a sieve and the published counts,
@@ -133,7 +134,14 @@ This checks the built WebAssembly against a fresh build, recomputes the summary 
 - 8 on the audit log, against the real SQLite WebAssembly build in Node.js: rows, inserts, the
   insert limits, the fixed queries, the bound identifier, the plan change an index makes, and an
   export that reopens with the same rows;
-- 3 on WebAssembly threads in Node.js workers over one shared memory.
+- 3 on WebAssembly threads in Node.js workers over one shared memory;
+- 12 on the offline notebook: the files it keeps are the page and what the page rendered,
+  never what its scripts fetched, and a page can leave out a file it must not hold, such as
+  a signed-in reader's picture; asking for the notes does not create their database, whether
+  the browser lists its databases or the notebook has to open one to ask, and a browser that
+  refuses is reported rather than read as no notes; removing everything says whether the
+  database was deleted, never there, or waiting for another tab to let go of it;
+- 1 on the capability inspector: a storage amount is written in the unit it is counted in.
 
 The tests prove that the code computes what it should. They prove nothing about how fast a
 browser runs it, which is what the bench measures.
