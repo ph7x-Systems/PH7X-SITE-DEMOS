@@ -20,6 +20,13 @@ const g = globalThis;
 const yes = (detail = '') => ({ status: 'available', detail });
 const no = (detail = '') => ({ status: 'unavailable', detail });
 const validate = (bytes) => typeof WebAssembly === 'object' && WebAssembly.validate(bytes);
+/** An amount of storage in the binary unit it is counted in: a use of a few kilobytes read 0.000 GiB. */
+export function size(n) {
+  const units = ['bytes', 'KiB', 'MiB', 'GiB', 'TiB'];
+  let i = 0;
+  while (n >= 1024 && i < units.length - 1) { n /= 1024; i++; }
+  return i ? `${n.toFixed(n < 10 ? 1 : 0)} ${units[i]}` : `${n} bytes`;
+}
 
 function workerProbe(create, timeout = 5000) {
   return new Promise((resolve) => {
@@ -130,8 +137,7 @@ export const CHECKS = [
     async () => {
       if (!g.navigator?.storage?.estimate) return no();
       const { quota, usage } = await g.navigator.storage.estimate();
-      const gib = (n) => (n / 1073741824).toFixed(n < 1073741824 ? 3 : 1) + ' GiB';
-      return yes(`${gib(usage ?? 0)} used of ${gib(quota ?? 0)} offered to this origin`);
+      return yes(`${size(usage ?? 0)} used of ${size(quota ?? 0)} offered to this origin`);
     }],
   ['Storage', 'storage-persisted', 'Persistent storage', 'await navigator.storage.persisted()',
     async () => {

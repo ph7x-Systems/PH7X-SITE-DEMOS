@@ -19,7 +19,34 @@ function request(r) {
 function openDb() {
   const r = indexedDB.open(DB_NAME, 1);
   r.onupgradeneeded = () => r.result.createObjectStore(STORE, { keyPath: 'id', autoIncrement: true });
-  return request(r);
+  // A deletion another tab of the site asks for waits for every open connection: this one lets go.
+  return request(r).then((db) => { db.onversionchange = () => db.close(); return db; });
+}
+
+/**
+ * Whether this browser holds the notes, asked without creating their database, because opening one
+ * creates it. Where the browser lists its databases, the list answers. Elsewhere the database is
+ * opened with no version: one that exists opens as it is, and one that does not is created at its
+ * first version, so that creation is aborted, and an aborted first version leaves no database
+ * (observed in Chrome, Firefox and WebKit). The error the abort raises is the answer no; any other is
+ * the browser refusing, which is reported rather than read as an empty notebook. A database without
+ * the notes store holds no notes.
+ */
+async function held() {
+  if (typeof indexedDB.databases === 'function') {
+    const known = await indexedDB.databases().catch(() => null);
+    if (known) return known.some((d) => d.name === DB_NAME);
+  }
+  return new Promise((resolve, reject) => {
+    const r = indexedDB.open(DB_NAME);
+    r.onupgradeneeded = () => r.transaction?.abort();
+    r.onsuccess = () => { const db = r.result, has = db.objectStoreNames.contains(STORE); db.close(); resolve(has); };
+    r.onerror = (e) => {
+      if (r.error?.name !== 'AbortError') return reject(r.error);
+      e.preventDefault?.();
+      resolve(false);
+    };
+  });
 }
 
 async function store(mode, fn) {
@@ -35,7 +62,8 @@ async function store(mode, fn) {
 }
 
 export const notes = {
-  list: () => store('readonly', (s) => request(s.getAll())),
+  // Asking what is kept must not bring back an empty database after removeEverything().
+  list: async () => ((await held()) ? store('readonly', (s) => request(s.getAll())) : []),
   async add(text) {
     const body = String(text).trim().slice(0, MAX_NOTE);
     if (!body) throw new Error('Write something first');
@@ -53,16 +81,29 @@ export async function registration(scope) {
   return (await navigator.serviceWorker.getRegistration(scope)) ?? null;
 }
 
-/** Register the worker for `scope` and hand it the page's own same-origin files to keep. */
-export async function install(scriptUrl, scope) {
+/**
+ * What the page needs to render again: the page and the same-origin files it loaded. What its
+ * scripts fetched is left out: a fetch() or XMLHttpRequest answer is data rather than the page, and
+ * keeping it would hold a session check's answer, a name and an email, on the device; a beacon is a
+ * report sent away. An image a script puts on the page is a file the page loaded like any other, a
+ * signed-in reader's picture included, so `keep(url)` lets a page leave out what it must not hold.
+ */
+export function pageFiles(href, entries, keep = () => true) {
+  const origin = new URL(href).origin;
+  return [href.split('#')[0], ...entries
+    .filter((e) => !['fetch', 'xmlhttprequest', 'beacon'].includes(e.initiatorType))
+    .map((e) => e.name).filter((u) => new URL(u).origin === origin && keep(u))];
+}
+
+/** Register the worker for `scope` and hand it what the page needs to render to keep (see pageFiles). */
+export async function install(scriptUrl, scope, { keep } = {}) {
   if (!('serviceWorker' in navigator)) throw new Error('This browser has no service workers');
   const reg = await navigator.serviceWorker.register(scriptUrl, { scope, updateViaCache: 'none' });
   const worker = reg.installing ?? reg.waiting ?? reg.active;
   if (worker.state !== 'activated') {
     await new Promise((resolve) => worker.addEventListener('statechange', () => worker.state === 'activated' && resolve()));
   }
-  const urls = [location.href.split('#')[0],
-    ...performance.getEntriesByType('resource').map((e) => e.name).filter((u) => new URL(u).origin === location.origin)];
+  const urls = pageFiles(location.href, performance.getEntriesByType('resource'), keep);
   const answer = await ask(reg.active, { type: 'keep', urls });
   return { registration: reg, ...answer };
 }
@@ -89,16 +130,27 @@ export async function probe(url = location.href.split('#')[0]) {
   }
 }
 
-/** Unregister the worker, delete its cache and delete the notes database. */
+/**
+ * Unregister the worker, delete its cache and delete the notes database. `database` says what became
+ * of the database: `deleted`; `absent`, when this browser held none, which a deletion answers as a
+ * success all the same; `waiting`, when another tab of the site holds it open, and the browser deletes
+ * it once that tab lets go, so the next open would wait behind the deletion and create it again; or
+ * `failed`. `settled` resolves with the final answer, `waiting` excluded. `databaseDeleted` is true
+ * when the database is gone, deleted or never there.
+ */
 export async function removeEverything(scope) {
   const reg = await registration(scope);
   const unregistered = reg ? await reg.unregister() : false;
   const cacheDeleted = 'caches' in self ? await caches.delete(CACHE_NAME) : false;
-  const databaseDeleted = await new Promise((resolve) => {
+  let blocked;
+  const waiting = new Promise((resolve) => { blocked = () => resolve('waiting'); });
+  const settled = new Promise((resolve) => {
     const r = indexedDB.deleteDatabase(DB_NAME);
-    r.onsuccess = () => resolve(true);
-    r.onerror = () => resolve(false);
-    r.onblocked = () => resolve(false);
+    // The version the database had before: 0 for one that did not exist.
+    r.onsuccess = (e) => resolve(e.oldVersion === 0 ? 'absent' : 'deleted');
+    r.onerror = () => resolve('failed');
+    r.onblocked = () => blocked();
   });
-  return { unregistered, cacheDeleted, databaseDeleted };
+  const database = await Promise.race([settled, waiting]);
+  return { unregistered, cacheDeleted, database, databaseDeleted: database === 'deleted' || database === 'absent', settled };
 }

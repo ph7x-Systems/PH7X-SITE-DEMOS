@@ -36,7 +36,9 @@ const handlers = {
     // #region opfs-or-memory
     if (!db && !memory) {
       try {
-        pool = await sqlite3.installOpfsSAHPoolVfs({ ...POOL, clearOnInit: false });
+        // A pool that cannot open, held by another tab say, is left as it is: by default sqlite-wasm
+        // answers that failure by trying to delete the pool's storage (preserveOnInitFailure, 3.55.0).
+        pool = await sqlite3.installOpfsSAHPoolVfs({ ...POOL, clearOnInit: false, preserveOnInitFailure: true });
         db = new pool.OpfsSAHPoolDb(FILE);
         persistent = true;
       } catch (error) {
