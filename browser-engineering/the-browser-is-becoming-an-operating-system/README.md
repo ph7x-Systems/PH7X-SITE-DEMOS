@@ -44,7 +44,7 @@ the tests were run with Node.js 22.23.5 and 26.15.1.
 | `src/gpu/blur.js` | the WebGPU blur: adapter, device, WGSL shader, timed phases |
 | `src/workers/` | the dedicated workers: compute, image strips, shared memory, SQLite, capability checks |
 | `src/lab/` | the logic of each laboratory, free of any interface: responsiveness, the audit log, the notebook, parallel image strips, shared primes |
-| `src/offline/sw.js` | the offline notebook's service worker, confined to its folder |
+| `src/offline/sw.js` | the offline notebook's service worker, confined to its folder; it keeps only what the page names, fetched without the reader's cookies, and never a response marked `no-store` or `private` |
 | `src/capabilities.js` | the capability inspector |
 | `bench/` | the bench page, its static server and the script that runs it in each browser |
 | `tools/` | the WebAssembly build and the summary of the raw reports |
@@ -124,7 +124,7 @@ npm test
 ```
 
 This checks the built WebAssembly against a fresh build, recomputes the summary and
-`SHA256SUMS` from the raw reports and compares them with the committed files, then runs 37
+`SHA256SUMS` from the raw reports and compares them with the committed files, then runs 68
 `node:test` tests:
 
 - 13 on the kernels: JavaScript trial division against a sieve and the published counts,
@@ -134,14 +134,33 @@ This checks the built WebAssembly against a fresh build, recomputes the summary 
 - 8 on the audit log, against the real SQLite WebAssembly build in Node.js: rows, inserts, the
   insert limits, the fixed queries, the bound identifier, the plan change an index makes, and an
   export that reopens with the same rows;
+- 1 on the SQLite worker: a pool another tab holds, which this tab cannot open, is left as it
+  is, and the library installed reads the option that says so;
 - 3 on WebAssembly threads in Node.js workers over one shared memory;
-- 12 on the offline notebook: the files it keeps are the page and what the page rendered,
+- 28 on the offline notebook: the files it keeps are the page and what the page rendered,
   never what its scripts fetched, and a page can leave out a file it must not hold, such as
-  a signed-in reader's picture; asking for the notes does not create their database, whether
-  the browser lists its databases or the notebook has to open one to ask, and a browser that
-  refuses is reported rather than read as no notes; removing everything says whether the
-  database was deleted, never there, or waiting for another tab to let go of it;
-- 1 on the capability inspector: a storage amount is written in the unit it is counted in.
+  a signed-in reader's picture; reading the notes, or deleting one, never creates their
+  database, whether the browser lists its databases or the notebook has to open one to ask,
+  and a browser that refuses is reported rather than read as no notes; a note is deleted only
+  if it is still the one shown, so a note another tab saved under the same number after
+  removing the notebook stays; every connection lets go when another tab deletes the database;
+  what the cache holds is counted without opening it; removing everything asks for one
+  deletion, deletes every cache the notebook made and no other, a cache a worker makes while
+  it activates included, and says whether the database was deleted, never there, waiting for
+  another tab to let go of it, which a deletion queued behind another tab's is too, or failed,
+  the worker and the cache removed even then; a later version's cache is left alone; a worker
+  that fails to install is reported rather than waited for;
+- 13 on the notebook's service worker, run in Node.js against a cache and a network of their
+  own: it keeps what the page names, fetched without the reader's cookies, and never a file
+  its server marks `no-store` or `private`; answering a request never writes its cache, and
+  counting what it keeps opens none, so a cache the page removed is not made again; offline
+  it answers from what it kept; a second keep replaces the first; activating carries an older
+  version's files, without what this version never keeps, then deletes that version's cache
+  and touches no other, a later version's included; and a cache the older worker writes again
+  while it finishes a request is deleted by the next request, or, after the last one, once
+  that worker has given up on every request it was answering;
+- 2 on the capability inspector: a storage amount is written in the unit it is counted in, and
+  so is what the storage check reports.
 
 The tests prove that the code computes what it should. They prove nothing about how fast a
 browser runs it, which is what the bench measures.
@@ -159,7 +178,9 @@ them, with four conditions:
   Isolation stops cross-origin resources that do not opt in from loading and cuts the page off
   from popup windows, which breaks popup sign-in.
 - The service worker must be registered with the scope of the notebook's own folder, and served
-  from that folder.
+  from that folder. It never keeps a response marked `Cache-Control: no-store` or `private`,
+  and fetches what it keeps without the reader's cookies, so an answer that names its reader,
+  such as a session check's, must carry one of those, as it should for any cache.
 - A content security policy that restricts scripts must allow `'wasm-unsafe-eval'` and the
   workers' origin in `worker-src`.
 
